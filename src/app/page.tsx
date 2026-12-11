@@ -1,5 +1,6 @@
 import Navbar from "@/components/layout/Navbar";
 import HeroSection from "@/components/sections/HeroSection";
+import LineupSection from "@/components/sections/LineupSection";
 import TelemetrySection from "@/components/sections/TelemetrySection";
 
 export default function HomePage() {
@@ -8,6 +9,7 @@ export default function HomePage() {
       <Navbar />
       <main>
         <HeroSection />
+        <LineupSection />
         <TelemetrySection />
       </main>
     </div>

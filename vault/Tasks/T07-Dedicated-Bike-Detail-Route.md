@@ -3,7 +3,7 @@ title: T07 — Dedicated Bike Detail Route (/bikes/[slug])
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M3 - Catalog & Details
 priority: 1
 area: Frontend

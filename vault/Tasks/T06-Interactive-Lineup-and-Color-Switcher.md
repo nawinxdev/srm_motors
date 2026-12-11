@@ -3,7 +3,7 @@ title: T06 — Interactive Lineup & Color Switcher
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M3 - Catalog & Details
 priority: 1
 area: Frontend

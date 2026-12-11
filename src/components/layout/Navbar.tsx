@@ -14,7 +14,7 @@ const MENU_ITEMS: StaggeredMenuItem[] = [
   { label: "Telemetry", ariaLabel: "Performance telemetry", link: "/#telemetry" },
   { label: "About", ariaLabel: "About SRM Motors", link: "/#about" },
   { label: "Service", ariaLabel: "Yamaha service center", link: "/#service" },
-  { label: "Quote", ariaLabel: "Request showroom quote", link: "/#quote" },
+  { label: "Contact Us", ariaLabel: "Contact SRM Motors", link: "/#quote" },
 ];
 
 const SOCIAL_ITEMS: StaggeredMenuSocialItem[] = [

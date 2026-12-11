@@ -7,9 +7,11 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
-    "sync:bikes": "node -e \"const fs=require('fs');fs.cpSync('bikes','public/bikes',{recursive:true,force:true});console.log('Synced bikes/ -> public/bikes/');\""
+    "sync:bikes": "node scripts/sync-bikes.mjs"
   },
   "dependencies": {
+    "@hugeicons/core-free-icons": "^4.5.0",
+    "@hugeicons/react": "^1.1.11",
     "@react-three/drei": "^10.0.4",
     "@react-three/fiber": "^9.0.4",
     "framer-motion": "^12.4.7",

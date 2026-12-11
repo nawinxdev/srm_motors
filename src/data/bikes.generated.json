@@ -1,0 +1,5323 @@
+[
+  {
+    "slug": "yamaha-r2",
+    "name": "Yamaha R2",
+    "code": "YZF-R2",
+    "tagline": "204cc Liquid-Cooled Aero-Sculpted Supersport",
+    "overview": "The new Yamaha R2 is a powerful, 200cc+ liquid-cooled sports bike, starting at Rs 2,30,000. Check the R2 price, mileage, images, colours, features and detailed specifications.",
+    "category": "Supersport",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "204 cc",
+    "featured": true,
+    "heroFlagship": true,
+    "exShowroomPrice": 256000,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-r2.html",
+    "spin360": {
+      "folder": "/bikes_360/R2",
+      "frames": [
+        "/bikes_360/R2/01.webp",
+        "/bikes_360/R2/02.webp",
+        "/bikes_360/R2/03.webp",
+        "/bikes_360/R2/04.webp",
+        "/bikes_360/R2/05.webp",
+        "/bikes_360/R2/06.webp",
+        "/bikes_360/R2/07.webp",
+        "/bikes_360/R2/08.webp",
+        "/bikes_360/R2/09.webp",
+        "/bikes_360/R2/10.webp",
+        "/bikes_360/R2/11.webp",
+        "/bikes_360/R2/12.webp",
+        "/bikes_360/R2/13.webp",
+        "/bikes_360/R2/14.webp",
+        "/bikes_360/R2/15.webp",
+        "/bikes_360/R2/16.webp",
+        "/bikes_360/R2/17.webp",
+        "/bikes_360/R2/18.webp",
+        "/bikes_360/R2/19.webp",
+        "/bikes_360/R2/20.webp",
+        "/bikes_360/R2/21.webp",
+        "/bikes_360/R2/22.webp",
+        "/bikes_360/R2/23.webp",
+        "/bikes_360/R2/24.webp",
+        "/bikes_360/R2/25.webp",
+        "/bikes_360/R2/26.webp",
+        "/bikes_360/R2/27.webp",
+        "/bikes_360/R2/28.webp",
+        "/bikes_360/R2/29.webp",
+        "/bikes_360/R2/30.webp",
+        "/bikes_360/R2/31.webp",
+        "/bikes_360/R2/32.webp",
+        "/bikes_360/R2/33.webp",
+        "/bikes_360/R2/34.webp",
+        "/bikes_360/R2/35.webp",
+        "/bikes_360/R2/36.webp",
+        "/bikes_360/R2/37.webp",
+        "/bikes_360/R2/38.webp",
+        "/bikes_360/R2/39.webp",
+        "/bikes_360/R2/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid cooled, 4-stroke, DOHC, 4-Valve",
+      "displacementCc": 204,
+      "maxPower": "26.5PS (19.5kW)/10000r/min",
+      "maxTorque": "19.1N・m(1.9kgf・m)/8000r/min",
+      "transmission": "Constant mesh, 6-speed",
+      "kerbWeightKg": 149,
+      "fuelCapacityL": 12,
+      "abs": "Dual Channel"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid cooled, 4-stroke, DOHC, 4-Valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "204 cm3"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "66.0 × 59.6 mm"
+          },
+          {
+            "label": "Maximum Horsepower",
+            "value": "26.5PS (19.5kW)/10000r/min"
+          },
+          {
+            "label": "Maximum Torque",
+            "value": "19.1N・m(1.9kgf・m)/8000r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, multiple-disc"
+          },
+          {
+            "label": "Starting System",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Transmission",
+            "value": "Constant mesh, 6-speed"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame Type",
+            "value": "Backbone (Steel Tube Diamond Frame)"
+          },
+          {
+            "label": "Front Suspension",
+            "value": "Telescopic Upside Down Fork (USD Fork)"
+          },
+          {
+            "label": "Front Fork Inner Tube Diameter",
+            "value": "37.0 mm"
+          },
+          {
+            "label": "Rear Suspension",
+            "value": "Linked-Type Monocross Suspension"
+          },
+          {
+            "label": "Front Disc Brake",
+            "value": "282 mm"
+          },
+          {
+            "label": "Rear Disc Brake",
+            "value": "220 mm"
+          },
+          {
+            "label": "Tyre size(Front)",
+            "value": "100/80-17M/C 52S Tubeless"
+          },
+          {
+            "label": "Tyre size(Rear)",
+            "value": "140/70R17M/C 66H Tubeless"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual Channel"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length",
+            "value": "1980 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "700 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1140 mm"
+          },
+          {
+            "label": "Seat Height",
+            "value": "810 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1340 mm"
+          },
+          {
+            "label": "Minimum Ground Clearance",
+            "value": "170mm (At Unladen {Kerb} Vehicle Weight)145mm (At Laden* Vehicle Weight)"
+          },
+          {
+            "label": "Kerb Weight",
+            "value": "149kg/150kg#"
+          },
+          {
+            "label": "Fuel Tank Capacity",
+            "value": "12 L"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Instrumentation & Display",
+            "value": "TFT"
+          },
+          {
+            "label": "Connectivity & Convenience",
+            "value": "Y-Connect"
+          },
+          {
+            "label": "Riding Modes",
+            "value": "3 Riding Modes"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 92,
+      "torque": 86,
+      "agility": 95,
+      "tech": 94
+    },
+    "highlights": [
+      "204 cc Liquid-Cooled Engine — Experience responsive performance from the 204 cc liquid-cooled engine, engineered to deliver an exhilarating riding experience.",
+      "Steel Tube Diamond Frame — The steel tube diamond frame is engineered to provide a balanced combination of rigidity, stability and agile handling.",
+      "Tuned Induction Sound — Every twist of the throttle is accompanied by a tuned induction sound, adding to the engaging character of the riding experience.",
+      "Up and Down Quick Shifter - Segment First — Shift up or down with minimal effort using the Up and Down quick shifter, enabling smoother and faster gear changes.",
+      "USD Front Forks — Engineered for confident handling, the USD Front Forks setup offers a balance of stability, control and responsive performance.",
+      "Y-Connect — Stay connected even on the move. Y-Connect is Yamaha’s latest innovation that lets you link your smartphone directly to your Yamaha motorcycle.",
+      "Traction Control System — Stay in control with this dedicated electronic system. It reduces the chances of wheelspin and offers a stable ride.",
+      "Adjustable Footpegs — Find your ideal riding position with adjustable footpegs that offer enhanced ergonomics and greater control."
+    ],
+    "colors": [
+      {
+        "name": "Racing Blue",
+        "hex": "#0033FF",
+        "image": "/bikes/R2/racing-blue.webp"
+      },
+      {
+        "name": "Matte White Pearl",
+        "hex": "#E2E8F0",
+        "image": "/bikes/R2/matte-white-pearl.webp"
+      },
+      {
+        "name": "Metallic Black",
+        "hex": "#111827",
+        "image": "/bikes/R2/metallic-black.webp"
+      },
+      {
+        "name": "Dark Bluish Gray",
+        "hex": "#334155",
+        "image": "/bikes/R2/dark-bluish-gray.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-r2m",
+    "name": "Yamaha R2M",
+    "code": "YZF-R2M",
+    "tagline": "Factory-Spec Track Telemetry Edition",
+    "overview": "The new Yamaha R2 is a powerful, 200cc+ liquid-cooled sports bike, starting at Rs 2,30,000. Check the R2 price, mileage, images, colours, features and detailed specifications.",
+    "category": "Supersport",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "204 cc",
+    "featured": true,
+    "heroFlagship": true,
+    "exShowroomPrice": 256001,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-r2.html",
+    "spin360": {
+      "folder": "/bikes_360/R2M",
+      "frames": [
+        "/bikes_360/R2M/01.webp",
+        "/bikes_360/R2M/02.webp",
+        "/bikes_360/R2M/03.webp",
+        "/bikes_360/R2M/04.webp",
+        "/bikes_360/R2M/05.webp",
+        "/bikes_360/R2M/06.webp",
+        "/bikes_360/R2M/07.webp",
+        "/bikes_360/R2M/08.webp",
+        "/bikes_360/R2M/09.webp",
+        "/bikes_360/R2M/10.webp",
+        "/bikes_360/R2M/11.webp",
+        "/bikes_360/R2M/12.webp",
+        "/bikes_360/R2M/13.webp",
+        "/bikes_360/R2M/14.webp",
+        "/bikes_360/R2M/15.webp",
+        "/bikes_360/R2M/16.webp",
+        "/bikes_360/R2M/17.webp",
+        "/bikes_360/R2M/18.webp",
+        "/bikes_360/R2M/19.webp",
+        "/bikes_360/R2M/20.webp",
+        "/bikes_360/R2M/21.webp",
+        "/bikes_360/R2M/22.webp",
+        "/bikes_360/R2M/23.webp",
+        "/bikes_360/R2M/24.webp",
+        "/bikes_360/R2M/25.webp",
+        "/bikes_360/R2M/26.webp",
+        "/bikes_360/R2M/27.webp",
+        "/bikes_360/R2M/28.webp",
+        "/bikes_360/R2M/29.webp",
+        "/bikes_360/R2M/30.webp",
+        "/bikes_360/R2M/31.webp",
+        "/bikes_360/R2M/32.webp",
+        "/bikes_360/R2M/33.webp",
+        "/bikes_360/R2M/34.webp",
+        "/bikes_360/R2M/35.webp",
+        "/bikes_360/R2M/36.webp",
+        "/bikes_360/R2M/37.webp",
+        "/bikes_360/R2M/38.webp",
+        "/bikes_360/R2M/39.webp",
+        "/bikes_360/R2M/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid cooled, 4-stroke, DOHC, 4-Valve",
+      "displacementCc": 204,
+      "maxPower": "26.5PS (19.5kW)/10000r/min",
+      "maxTorque": "19.1N・m(1.9kgf・m)/8000r/min",
+      "transmission": "Constant mesh, 6-speed",
+      "kerbWeightKg": 149,
+      "fuelCapacityL": 12,
+      "abs": "Dual Channel"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid cooled, 4-stroke, DOHC, 4-Valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "204 cm3"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "66.0 × 59.6 mm"
+          },
+          {
+            "label": "Maximum Horsepower",
+            "value": "26.5PS (19.5kW)/10000r/min"
+          },
+          {
+            "label": "Maximum Torque",
+            "value": "19.1N・m(1.9kgf・m)/8000r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, multiple-disc"
+          },
+          {
+            "label": "Starting System",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Transmission",
+            "value": "Constant mesh, 6-speed"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame Type",
+            "value": "Backbone (Steel Tube Diamond Frame)"
+          },
+          {
+            "label": "Front Suspension",
+            "value": "Telescopic Upside Down Fork (USD Fork)"
+          },
+          {
+            "label": "Front Fork Inner Tube Diameter",
+            "value": "37.0 mm"
+          },
+          {
+            "label": "Rear Suspension",
+            "value": "Linked-Type Monocross Suspension"
+          },
+          {
+            "label": "Front Disc Brake",
+            "value": "282 mm"
+          },
+          {
+            "label": "Rear Disc Brake",
+            "value": "220 mm"
+          },
+          {
+            "label": "Tyre size(Front)",
+            "value": "100/80-17M/C 52S Tubeless"
+          },
+          {
+            "label": "Tyre size(Rear)",
+            "value": "140/70R17M/C 66H Tubeless"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual Channel"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length",
+            "value": "1980 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "700 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1140 mm"
+          },
+          {
+            "label": "Seat Height",
+            "value": "810 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1340 mm"
+          },
+          {
+            "label": "Minimum Ground Clearance",
+            "value": "170mm (At Unladen {Kerb} Vehicle Weight)145mm (At Laden* Vehicle Weight)"
+          },
+          {
+            "label": "Kerb Weight",
+            "value": "149kg/150kg#"
+          },
+          {
+            "label": "Fuel Tank Capacity",
+            "value": "12 L"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Instrumentation & Display",
+            "value": "TFT"
+          },
+          {
+            "label": "Connectivity & Convenience",
+            "value": "Y-Connect"
+          },
+          {
+            "label": "Riding Modes",
+            "value": "3 Riding Modes"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 94,
+      "torque": 88,
+      "agility": 97,
+      "tech": 98
+    },
+    "highlights": [
+      "204 cc Liquid-Cooled Engine — Experience responsive performance from the 204 cc liquid-cooled engine, engineered to deliver an exhilarating riding experience.",
+      "Steel Tube Diamond Frame — The steel tube diamond frame is engineered to provide a balanced combination of rigidity, stability and agile handling.",
+      "Tuned Induction Sound — Every twist of the throttle is accompanied by a tuned induction sound, adding to the engaging character of the riding experience.",
+      "Up and Down Quick Shifter - Segment First — Shift up or down with minimal effort using the Up and Down quick shifter, enabling smoother and faster gear changes.",
+      "USD Front Forks — Engineered for confident handling, the USD Front Forks setup offers a balance of stability, control and responsive performance.",
+      "Y-Connect — Stay connected even on the move. Y-Connect is Yamaha’s latest innovation that lets you link your smartphone directly to your Yamaha motorcycle.",
+      "Traction Control System — Stay in control with this dedicated electronic system. It reduces the chances of wheelspin and offers a stable ride.",
+      "Adjustable Footpegs — Find your ideal riding position with adjustable footpegs that offer enhanced ergonomics and greater control."
+    ],
+    "colors": [
+      {
+        "name": "Metallic Grey",
+        "hex": "#475569",
+        "image": "/bikes/R2M/metallic-grey.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-r15m",
+    "name": "Yamaha R15M",
+    "code": "YZF-R15M",
+    "tagline": "M-Series Racing DNA with Quick Shifter & Color TFT",
+    "overview": "Explore Yamaha R15M in India at Rs. 1,86,000* with 155cc VVA engine, quick shifter, ABS & traction control. Check price, mileage, specs, features & colours now.",
+    "category": "Supersport",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 191830,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-r15m.html",
+    "spin360": {
+      "folder": "/bikes_360/R15M",
+      "frames": [
+        "/bikes_360/R15M/01.webp",
+        "/bikes_360/R15M/02.webp",
+        "/bikes_360/R15M/03.webp",
+        "/bikes_360/R15M/04.webp",
+        "/bikes_360/R15M/05.webp",
+        "/bikes_360/R15M/06.webp",
+        "/bikes_360/R15M/07.webp",
+        "/bikes_360/R15M/08.webp",
+        "/bikes_360/R15M/09.webp",
+        "/bikes_360/R15M/10.webp",
+        "/bikes_360/R15M/11.webp",
+        "/bikes_360/R15M/12.webp",
+        "/bikes_360/R15M/13.webp",
+        "/bikes_360/R15M/14.webp",
+        "/bikes_360/R15M/15.webp",
+        "/bikes_360/R15M/16.webp",
+        "/bikes_360/R15M/17.webp",
+        "/bikes_360/R15M/18.webp",
+        "/bikes_360/R15M/19.webp",
+        "/bikes_360/R15M/20.webp",
+        "/bikes_360/R15M/21.webp",
+        "/bikes_360/R15M/22.webp",
+        "/bikes_360/R15M/23.webp",
+        "/bikes_360/R15M/24.webp",
+        "/bikes_360/R15M/25.webp",
+        "/bikes_360/R15M/26.webp",
+        "/bikes_360/R15M/27.webp",
+        "/bikes_360/R15M/28.webp",
+        "/bikes_360/R15M/29.webp",
+        "/bikes_360/R15M/30.webp",
+        "/bikes_360/R15M/31.webp",
+        "/bikes_360/R15M/32.webp",
+        "/bikes_360/R15M/33.webp",
+        "/bikes_360/R15M/34.webp",
+        "/bikes_360/R15M/35.webp",
+        "/bikes_360/R15M/36.webp",
+        "/bikes_360/R15M/37.webp",
+        "/bikes_360/R15M/38.webp",
+        "/bikes_360/R15M/39.webp",
+        "/bikes_360/R15M/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid-cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "13.5kW(18.4PS)/10000 RPM",
+      "maxTorque": "14.2 Nm (1.4 kgfm) @7,500 RPM",
+      "transmission": "Constant mesh, 6-speed",
+      "kerbWeightKg": 141,
+      "fuelCapacityL": 11,
+      "abs": "Dual Channel"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid-cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "13.5kW(18.4PS)/10000 RPM"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, Multiple Disc"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 6-speed"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "14.2 Nm (1.4 kgfm) @7,500 RPM"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "1,990 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "725 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,135 mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "170 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "141 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "815 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,325 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "11 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame type",
+            "value": "Deltabox"
+          },
+          {
+            "label": "Front suspension system",
+            "value": "Telescopic Upside Down Fork (USD Fork)"
+          },
+          {
+            "label": "Rear suspension system",
+            "value": "Linked-Type Monocross Suspension"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc brake (282 mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc brake (220 mm)"
+          },
+          {
+            "label": "Tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless"
+          },
+          {
+            "label": "Tyre size (rear)",
+            "value": "140/70R17M/C 66H - Radial Tubeless"
+          },
+          {
+            "label": "Inner tube (diameter of front fork)",
+            "value": "37.0 mm"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual Channel"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Color TFT Meter",
+            "value": "Equipped"
+          },
+          {
+            "label": "Turn By Turn Navigation & Music Control",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect (Smartphone Bluetooth Connectivity)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Battery",
+            "value": "12 V, 4.0 Ah"
+          },
+          {
+            "label": "Headlight",
+            "value": "Bi-functional LED (Class D)"
+          },
+          {
+            "label": "Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel meter",
+            "value": "Digital"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Dual horn",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Gear position indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Shift timing light",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital,auto adjust with smartphone connectivity"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Riding Modes",
+            "value": "Track Mode / Street Mode"
+          },
+          {
+            "label": "Quick shifter(up-shift)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 82,
+      "torque": 76,
+      "agility": 96,
+      "tech": 95
+    },
+    "highlights": [
+      "Color TFT Meter Inspired By R1 — Equipped With Turn By Turn Navigation & Music Control"
+    ],
+    "colors": [
+      {
+        "name": "Metallic Grey",
+        "hex": "#475569",
+        "image": "/bikes/R15M/metallic-grey.webp"
+      },
+      {
+        "name": "Carbon",
+        "hex": "#94A3B8",
+        "image": "/bikes/R15M/carbon.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-r15-v4",
+    "name": "Yamaha R15 V4",
+    "code": "YZF-R15",
+    "tagline": "Born on the Racetrack, Built for the Street",
+    "overview": "Explore Yamaha R15 V4 in India at Rs. 1,71,100* with 155cc VVA engine, ABS, traction control and LED lights. Check price, mileage, specs, features and colours now.",
+    "category": "Supersport",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 176350,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-r15v4.html",
+    "spin360": {
+      "folder": "/bikes_360/R15-V4",
+      "frames": [
+        "/bikes_360/R15-V4/01.webp",
+        "/bikes_360/R15-V4/02.webp",
+        "/bikes_360/R15-V4/03.webp",
+        "/bikes_360/R15-V4/04.webp",
+        "/bikes_360/R15-V4/05.webp",
+        "/bikes_360/R15-V4/06.webp",
+        "/bikes_360/R15-V4/07.webp",
+        "/bikes_360/R15-V4/08.webp",
+        "/bikes_360/R15-V4/09.webp",
+        "/bikes_360/R15-V4/10.webp",
+        "/bikes_360/R15-V4/11.webp",
+        "/bikes_360/R15-V4/12.webp",
+        "/bikes_360/R15-V4/13.webp",
+        "/bikes_360/R15-V4/14.webp",
+        "/bikes_360/R15-V4/15.webp",
+        "/bikes_360/R15-V4/16.webp",
+        "/bikes_360/R15-V4/17.webp",
+        "/bikes_360/R15-V4/18.webp",
+        "/bikes_360/R15-V4/19.webp",
+        "/bikes_360/R15-V4/20.webp",
+        "/bikes_360/R15-V4/21.webp",
+        "/bikes_360/R15-V4/22.webp",
+        "/bikes_360/R15-V4/23.webp",
+        "/bikes_360/R15-V4/24.webp",
+        "/bikes_360/R15-V4/25.webp",
+        "/bikes_360/R15-V4/26.webp",
+        "/bikes_360/R15-V4/27.webp",
+        "/bikes_360/R15-V4/28.webp",
+        "/bikes_360/R15-V4/29.webp",
+        "/bikes_360/R15-V4/30.webp",
+        "/bikes_360/R15-V4/31.webp",
+        "/bikes_360/R15-V4/32.webp",
+        "/bikes_360/R15-V4/33.webp",
+        "/bikes_360/R15-V4/34.webp",
+        "/bikes_360/R15-V4/35.webp",
+        "/bikes_360/R15-V4/36.webp",
+        "/bikes_360/R15-V4/37.webp",
+        "/bikes_360/R15-V4/38.webp",
+        "/bikes_360/R15-V4/39.webp",
+        "/bikes_360/R15-V4/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid-cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "13.5kW(18.4PS)/10000 RPM",
+      "maxTorque": "14.2 Nm (1.4 kgfm) @7,500 RPM",
+      "transmission": "Constant mesh, 6-speed",
+      "kerbWeightKg": 141,
+      "fuelCapacityL": 11,
+      "abs": "Dual Channel"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid-cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "13.5kW(18.4PS)/10000 RPM"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, Multiple Disc"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 6-speed"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "14.2 Nm (1.4 kgfm) @7,500 RPM"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "1,990 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "725 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,135 mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "170 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "141 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "815 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,325 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "11 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame type",
+            "value": "Deltabox"
+          },
+          {
+            "label": "Front suspension system",
+            "value": "Telescopic Upside Down Fork (USD Fork)"
+          },
+          {
+            "label": "Rear suspension system",
+            "value": "Linked-Type Monocross Suspension"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc brake (282 mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc brake (220 mm)"
+          },
+          {
+            "label": "Tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless"
+          },
+          {
+            "label": "Tyre size (rear)",
+            "value": "140/70R17M/C 66H - Radial Tubeless"
+          },
+          {
+            "label": "Inner tube (diameter of front fork)",
+            "value": "37.0 mm"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual Channel"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12 V, 4.0 Ah"
+          },
+          {
+            "label": "Headlight",
+            "value": "Bi-functional LED (Class D)"
+          },
+          {
+            "label": "Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel meter",
+            "value": "Digital"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Dual horn",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Gear position indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Shift timing light",
+            "value": "Equipped"
+          },
+          {
+            "label": "VVA indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital,auto adjust with smartphone connectivity"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect (Smartphone Bluetooth Connectivity)",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          },
+          {
+            "label": "Riding Modes",
+            "value": "Track Mode / Street Mode"
+          },
+          {
+            "label": "Quick shifter(up-shift)",
+            "value": "Equipped*"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 80,
+      "torque": 75,
+      "agility": 95,
+      "tech": 90
+    },
+    "highlights": [
+      "Aluminium Swingarm — The Aluminium Swingarm reduces the unsprung weight, making the bike easier to handle – giving you an added advantage!"
+    ],
+    "colors": [
+      {
+        "name": "Metallic Black",
+        "hex": "#111827",
+        "image": "/bikes/R15-V4/metallic-black.webp"
+      },
+      {
+        "name": "Pearl",
+        "hex": "#E2E8F0",
+        "image": "/bikes/R15-V4/matte-pearl-white.webp"
+      },
+      {
+        "name": "Racing Blue",
+        "hex": "#0033FF",
+        "image": "/bikes/R15-V4/racing-blue.webp"
+      },
+      {
+        "name": "White Quickshifter",
+        "hex": "#E2E8F0",
+        "image": "/bikes/R15-V4/white-quickshifter.webp"
+      },
+      {
+        "name": "Wow White",
+        "hex": "#E2E8F0",
+        "image": "/bikes/R15-V4/white.webp"
+      },
+      {
+        "name": "Dark Gray",
+        "hex": "#334155",
+        "image": "/bikes/R15-V4/dark-knight.webp"
+      },
+      {
+        "name": "MotoGP Edition",
+        "hex": "#1D4ED8",
+        "image": "/bikes/R15-V4/motogp.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-r15s",
+    "name": "Yamaha R15S",
+    "code": "YZF-R15S",
+    "tagline": "Supersport VVA Performance with Unibody Comfort",
+    "overview": "Get the Yamaha R15S at Rs. 1,55,600* with VVA engine, dual seat comfort, ABS, LED lights,& sporty design. Check specs, mileage, & features for daily riding India.",
+    "category": "Supersport",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 160670,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-r15s.html",
+    "spin360": {
+      "folder": "/bikes_360/R15S",
+      "frames": [
+        "/bikes_360/R15S/01.webp",
+        "/bikes_360/R15S/02.webp",
+        "/bikes_360/R15S/03.webp",
+        "/bikes_360/R15S/04.webp",
+        "/bikes_360/R15S/05.webp",
+        "/bikes_360/R15S/06.webp",
+        "/bikes_360/R15S/07.webp",
+        "/bikes_360/R15S/08.webp",
+        "/bikes_360/R15S/09.webp",
+        "/bikes_360/R15S/10.webp",
+        "/bikes_360/R15S/11.webp",
+        "/bikes_360/R15S/12.webp",
+        "/bikes_360/R15S/13.webp",
+        "/bikes_360/R15S/14.webp",
+        "/bikes_360/R15S/15.webp",
+        "/bikes_360/R15S/16.webp",
+        "/bikes_360/R15S/17.webp",
+        "/bikes_360/R15S/18.webp",
+        "/bikes_360/R15S/19.webp",
+        "/bikes_360/R15S/20.webp",
+        "/bikes_360/R15S/21.webp",
+        "/bikes_360/R15S/22.webp",
+        "/bikes_360/R15S/23.webp",
+        "/bikes_360/R15S/24.webp",
+        "/bikes_360/R15S/25.webp",
+        "/bikes_360/R15S/26.webp",
+        "/bikes_360/R15S/27.webp",
+        "/bikes_360/R15S/28.webp",
+        "/bikes_360/R15S/29.webp",
+        "/bikes_360/R15S/30.webp",
+        "/bikes_360/R15S/31.webp",
+        "/bikes_360/R15S/32.webp",
+        "/bikes_360/R15S/33.webp",
+        "/bikes_360/R15S/34.webp",
+        "/bikes_360/R15S/35.webp",
+        "/bikes_360/R15S/36.webp",
+        "/bikes_360/R15S/37.webp",
+        "/bikes_360/R15S/38.webp",
+        "/bikes_360/R15S/39.webp",
+        "/bikes_360/R15S/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid-cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "13.5kW(18.4PS)/10000 RPM",
+      "maxTorque": "14.2 Nm (1.4 kgfm) @7,500 RPM",
+      "transmission": "Constant mesh, 6-speed",
+      "kerbWeightKg": 142,
+      "fuelCapacityL": 11,
+      "abs": "Dual channel ABS"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid-cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "13.5kW(18.4PS)/10000 RPM"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, Multiple Disc"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 6-speed"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "14.2 Nm (1.4 kgfm) @7,500 RPM"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "1,990 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "725 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,135 mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "170 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "142 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "815 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,325 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "11 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame type",
+            "value": "Deltabox"
+          },
+          {
+            "label": "Front suspension system",
+            "value": "Telescopic Fork"
+          },
+          {
+            "label": "Rear suspension system",
+            "value": "Monocross (link suspension)"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc brake (282 mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc brake (220 mm)"
+          },
+          {
+            "label": "Tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless"
+          },
+          {
+            "label": "Tyre size (rear)",
+            "value": "140/70R17M/C 66H - Radial Tubeless"
+          },
+          {
+            "label": "Inner tube (diameter of front fork)",
+            "value": "41.0 mm"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12 V, 4.0 Ah"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Auxiliary light",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel meter",
+            "value": "Digital"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual channel ABS"
+          },
+          {
+            "label": "Dual horn",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Gear position indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Shift timing light",
+            "value": "Equipped"
+          },
+          {
+            "label": "VVA indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 79,
+      "torque": 75,
+      "agility": 93,
+      "tech": 82
+    },
+    "highlights": [
+      "Unibody Seat — Unibody Seat offers you a singular, flowing design for ultimate comfort, whether you're riding solo or with a pillion."
+    ],
+    "colors": [
+      {
+        "name": "Matte Black",
+        "hex": "#18181B",
+        "image": "/bikes/R15S/matte-black.webp"
+      },
+      {
+        "name": "Blue",
+        "hex": "#2563EB",
+        "image": "/bikes/R15S/color-01.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-mt-15-v2",
+    "name": "Yamaha MT-15 Ver 2.0",
+    "code": "MT-15",
+    "tagline": "Dark Side of Japan — Streetfighter Agility",
+    "overview": "Explore Yamaha MT 15 V2 in India at Rs. 1,62,800* with 155cc VVA engine, traction control, ABS and LED lights. Check price, mileage, specs, features and colours now.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 167110,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-mt-15-v2.html",
+    "spin360": {
+      "folder": "/bikes_360/MT-15-Ver-2.0",
+      "frames": [
+        "/bikes_360/MT-15-Ver-2.0/01.webp",
+        "/bikes_360/MT-15-Ver-2.0/02.webp",
+        "/bikes_360/MT-15-Ver-2.0/03.webp",
+        "/bikes_360/MT-15-Ver-2.0/04.webp",
+        "/bikes_360/MT-15-Ver-2.0/05.webp",
+        "/bikes_360/MT-15-Ver-2.0/06.webp",
+        "/bikes_360/MT-15-Ver-2.0/07.webp",
+        "/bikes_360/MT-15-Ver-2.0/08.webp",
+        "/bikes_360/MT-15-Ver-2.0/09.webp",
+        "/bikes_360/MT-15-Ver-2.0/10.webp",
+        "/bikes_360/MT-15-Ver-2.0/11.webp",
+        "/bikes_360/MT-15-Ver-2.0/12.webp",
+        "/bikes_360/MT-15-Ver-2.0/13.webp",
+        "/bikes_360/MT-15-Ver-2.0/14.webp",
+        "/bikes_360/MT-15-Ver-2.0/15.webp",
+        "/bikes_360/MT-15-Ver-2.0/16.webp",
+        "/bikes_360/MT-15-Ver-2.0/17.webp",
+        "/bikes_360/MT-15-Ver-2.0/18.webp",
+        "/bikes_360/MT-15-Ver-2.0/19.webp",
+        "/bikes_360/MT-15-Ver-2.0/20.webp",
+        "/bikes_360/MT-15-Ver-2.0/21.webp",
+        "/bikes_360/MT-15-Ver-2.0/22.webp",
+        "/bikes_360/MT-15-Ver-2.0/23.webp",
+        "/bikes_360/MT-15-Ver-2.0/24.webp",
+        "/bikes_360/MT-15-Ver-2.0/25.webp",
+        "/bikes_360/MT-15-Ver-2.0/26.webp",
+        "/bikes_360/MT-15-Ver-2.0/27.webp",
+        "/bikes_360/MT-15-Ver-2.0/28.webp",
+        "/bikes_360/MT-15-Ver-2.0/29.webp",
+        "/bikes_360/MT-15-Ver-2.0/30.webp",
+        "/bikes_360/MT-15-Ver-2.0/31.webp",
+        "/bikes_360/MT-15-Ver-2.0/32.webp",
+        "/bikes_360/MT-15-Ver-2.0/33.webp",
+        "/bikes_360/MT-15-Ver-2.0/34.webp",
+        "/bikes_360/MT-15-Ver-2.0/35.webp",
+        "/bikes_360/MT-15-Ver-2.0/36.webp",
+        "/bikes_360/MT-15-Ver-2.0/37.webp",
+        "/bikes_360/MT-15-Ver-2.0/38.webp",
+        "/bikes_360/MT-15-Ver-2.0/39.webp",
+        "/bikes_360/MT-15-Ver-2.0/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid-cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "13.5kW(18.4PS)/10000r/min",
+      "maxTorque": "14.1N.m(1.4kgf.m)/7500r/min",
+      "transmission": "Constant mesh, 6-speed",
+      "kerbWeightKg": 141,
+      "fuelCapacityL": 10,
+      "abs": "Dual Channel"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid-cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "13.5kW(18.4PS)/10000r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, Multiple Disc"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 6-speed"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "14.1N.m(1.4kgf.m)/7500r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2015mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "800mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,070mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "170 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "141 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "810mm"
+          },
+          {
+            "label": "Inner tube diameter of front fork",
+            "value": "37.0mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,325 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "10L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame type",
+            "value": "Deltabox"
+          },
+          {
+            "label": "Front suspension system",
+            "value": "Telescopic upside down Front Fork"
+          },
+          {
+            "label": "Rear suspension system",
+            "value": "Linked-Type Monocross Suspension"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc brake (282 mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc brake (220 mm)"
+          },
+          {
+            "label": "Tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless"
+          },
+          {
+            "label": "Tyre size (rear)",
+            "value": "140/70R-17M/C 66H - Radial Tubeless"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual Channel"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12 V, 4.0 Ah"
+          },
+          {
+            "label": "Color TFT Meter",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Turn By Turn Navigation",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel gauge",
+            "value": "Digital"
+          },
+          {
+            "label": "Hazard Function",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Gear position indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Shift timing light",
+            "value": "Equipped"
+          },
+          {
+            "label": "VVA indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect (Smartphone Bluetooth Connectivity)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 80,
+      "torque": 82,
+      "agility": 96,
+      "tech": 88
+    },
+    "highlights": [
+      "Aggressive & Dynamic Body Design — Stand out from the chaotic urban environment & experience the ego-boosting ride with aggressive & dynamic design of MT-15."
+    ],
+    "colors": [
+      {
+        "name": "Dark Matte Blue",
+        "hex": "#1E3A8A",
+        "image": "/bikes/MT-15-Ver-2.0/color-06.webp"
+      },
+      {
+        "name": "Silver Cyan",
+        "hex": "#06B6D4",
+        "image": "/bikes/MT-15-Ver-2.0/silvercyan.webp"
+      },
+      {
+        "name": "Ice Storm",
+        "hex": "#06B6D4",
+        "image": "/bikes/MT-15-Ver-2.0/icestorm.webp"
+      },
+      {
+        "name": "Violet",
+        "hex": "#7C3AED",
+        "image": "/bikes/MT-15-Ver-2.0/violet.webp"
+      },
+      {
+        "name": "Metallic Black",
+        "hex": "#111827",
+        "image": "/bikes/MT-15-Ver-2.0/color-04.webp"
+      },
+      {
+        "name": "Ice Fluo Vermillion",
+        "hex": "#DC2626",
+        "image": "/bikes/MT-15-Ver-2.0/ice-fluo-vermillion.webp"
+      },
+      {
+        "name": "MotoGP Edition",
+        "hex": "#1D4ED8",
+        "image": "/bikes/MT-15-Ver-2.0/motogp.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-xsr-155",
+    "name": "Yamaha XSR 155",
+    "code": "XSR-155",
+    "tagline": "Neo-Retro Sport Heritage with 155cc VVA Punch",
+    "overview": "Discover the Yamaha XSR155 expected at Rs. 1,59,990* with VVA engine, retro styling, ABS, LED lights, & digital console. Explore specs, mileage, features India.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 163800,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-xsr155.html",
+    "spin360": {
+      "folder": "/bikes_360/XSR-155",
+      "frames": [
+        "/bikes_360/XSR-155/01.webp",
+        "/bikes_360/XSR-155/02.webp",
+        "/bikes_360/XSR-155/03.webp",
+        "/bikes_360/XSR-155/04.webp",
+        "/bikes_360/XSR-155/05.webp",
+        "/bikes_360/XSR-155/06.webp",
+        "/bikes_360/XSR-155/07.webp",
+        "/bikes_360/XSR-155/08.webp",
+        "/bikes_360/XSR-155/09.webp",
+        "/bikes_360/XSR-155/10.webp",
+        "/bikes_360/XSR-155/11.webp",
+        "/bikes_360/XSR-155/12.webp",
+        "/bikes_360/XSR-155/13.webp",
+        "/bikes_360/XSR-155/14.webp",
+        "/bikes_360/XSR-155/15.webp",
+        "/bikes_360/XSR-155/16.webp",
+        "/bikes_360/XSR-155/17.webp",
+        "/bikes_360/XSR-155/18.webp",
+        "/bikes_360/XSR-155/19.webp",
+        "/bikes_360/XSR-155/20.webp",
+        "/bikes_360/XSR-155/21.webp",
+        "/bikes_360/XSR-155/22.webp",
+        "/bikes_360/XSR-155/23.webp",
+        "/bikes_360/XSR-155/24.webp",
+        "/bikes_360/XSR-155/25.webp",
+        "/bikes_360/XSR-155/26.webp",
+        "/bikes_360/XSR-155/27.webp",
+        "/bikes_360/XSR-155/28.webp",
+        "/bikes_360/XSR-155/29.webp",
+        "/bikes_360/XSR-155/30.webp",
+        "/bikes_360/XSR-155/31.webp",
+        "/bikes_360/XSR-155/32.webp",
+        "/bikes_360/XSR-155/33.webp",
+        "/bikes_360/XSR-155/34.webp",
+        "/bikes_360/XSR-155/35.webp",
+        "/bikes_360/XSR-155/36.webp",
+        "/bikes_360/XSR-155/37.webp",
+        "/bikes_360/XSR-155/38.webp",
+        "/bikes_360/XSR-155/39.webp",
+        "/bikes_360/XSR-155/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid-cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "13.5kW(18.4PS)/10000r/min",
+      "maxTorque": "14.2N.m(1.4kgf.m)/ 7500r/min",
+      "transmission": "Automatic",
+      "kerbWeightKg": 137,
+      "fuelCapacityL": 10,
+      "abs": "Dual Channel"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid-cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "13.5kW(18.4PS)/10000r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "14.2N.m(1.4kgf.m)/ 7500r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Lubrication system",
+            "value": "Wet sump"
+          },
+          {
+            "label": "Clutch Type",
+            "value": "Wet, Multiple Disc"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2005mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "805mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,080mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "170mm (At Unladen {Kerb} Vehicle Weight)<p id='spec_text'>120mm (At Laden* Vehicle Weight)"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "137 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "810mm"
+          },
+          {
+            "label": "Inner tube diameter of front fork",
+            "value": "37.0mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,325 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "10L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame type",
+            "value": "Deltabox"
+          },
+          {
+            "label": "Front suspension system",
+            "value": "Telescopic upside down Front Fork"
+          },
+          {
+            "label": "Rear suspension system",
+            "value": "Swingarm (link suspension)"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc brake (282 mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc brake (220 mm)"
+          },
+          {
+            "label": "Tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless"
+          },
+          {
+            "label": "Tyre size (rear)",
+            "value": "140/70R-17M/C 66H - Tubeless"
+          },
+          {
+            "label": "ABS",
+            "value": "Dual Channel"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12V,4.0Ah(10HR)"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel gauge",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect (Smartphone Bluetooth Connectivity)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 79,
+      "torque": 80,
+      "agility": 94,
+      "tech": 86
+    },
+    "highlights": [
+      "Retro Styled Body Design — A blend of heritage and agility, the sleek body design offers effortless maneuverability with a confident, muscular stance — built for riders who value control and character."
+    ],
+    "colors": [
+      {
+        "name": "Yamaha XSR Black",
+        "hex": "#111827",
+        "image": "/bikes/XSR-155/xsr-black.webp"
+      },
+      {
+        "name": "Yamaha XSR",
+        "hex": "#475569",
+        "image": "/bikes/XSR-155/blue.webp"
+      },
+      {
+        "name": "Yamaha XSR Grey",
+        "hex": "#475569",
+        "image": "/bikes/XSR-155/grey.webp"
+      },
+      {
+        "name": "Yamaha XSR 4",
+        "hex": "#475569",
+        "image": "/bikes/XSR-155/red.webp"
+      },
+      {
+        "name": "Yamaha XSR Green",
+        "hex": "#15803D",
+        "image": "/bikes/XSR-155/green.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fzs-fi-hybrid",
+    "name": "Yamaha FZ-S FI Hybrid",
+    "code": "FZ-S HYBRID",
+    "tagline": "Smart Motor Generator Hybrid Street Performance",
+    "overview": "Explore Yamaha FZS FI Hybrid in India at Rs. 1,37,200* with 149cc hybrid assist engine & LED lights. Check price, mileage, specs, features & colours right now today.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "Hybrid",
+    "badgeStat": "149 cc · Hybrid",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 141700,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-hybrid.html",
+    "spin360": {
+      "folder": "/bikes_360/FZ-S-FI-Hybrid",
+      "frames": [
+        "/bikes_360/FZ-S-FI-Hybrid/01.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/02.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/03.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/04.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/05.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/06.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/07.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/08.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/09.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/10.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/11.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/12.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/13.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/14.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/15.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/16.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/17.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/18.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/19.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/20.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/21.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/22.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/23.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/24.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/25.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/26.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/27.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/28.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/29.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/30.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/31.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/32.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/33.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/34.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/35.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/36.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/37.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/38.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/39.webp",
+        "/bikes_360/FZ-S-FI-Hybrid/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "9.1 kW (12.4PS) / 7,250 r/min",
+      "maxTorque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 138,
+      "fuelCapacityL": 13,
+      "abs": "Single Channel ABS"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Stop & Start System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Assist",
+            "value": "Equipped"
+          },
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "9.1 kW (12.4PS) / 7,250 r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.3 N.m (1.4 kg f.m) / 5,500 r/min"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2,000mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "780mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,090mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "138 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Tyre size (Front)",
+            "value": "100/80-17M/C 52P Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "140/60R17M/C 63P Radial Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake 282mm with ABS"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake 220mm"
+          },
+          {
+            "label": "ABS",
+            "value": "Single Channel ABS"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Color TFT Meter",
+            "value": "Equipped"
+          },
+          {
+            "label": "Turn By Turn Navigation & Music Control",
+            "value": "Equipped"
+          },
+          {
+            "label": "Traction Control System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect",
+            "value": "Enabled"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "13 L"
+          },
+          {
+            "label": "Carburetor type /Fuel Supply",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Suspension type (front/rear)",
+            "value": "Telescopic fork / 7-Step Adjustable Monocross Suspension"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "Taillight",
+            "value": "LED"
+          },
+          {
+            "label": "Battery",
+            "value": "12V"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Side Stand Engine Cut-Off Switch",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 68,
+      "torque": 80,
+      "agility": 90,
+      "tech": 90
+    },
+    "highlights": [
+      "Stylish Built-In LED Flashers — Stand out on the streets with eye-catching Built-In LED flashers that leaves a lasting impression."
+    ],
+    "colors": [
+      {
+        "name": "Yamaha FZS-FI Hybrid",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI-Hybrid/icestorm.webp"
+      },
+      {
+        "name": "Yamaha FZS-FI Hybrid 2",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI-Hybrid/cyan-grey.webp"
+      },
+      {
+        "name": "Yamaha FZS-FI STD",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI-Hybrid/matte-black.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fzs-fi",
+    "name": "Yamaha FZ-S FI",
+    "code": "FZ-S FI",
+    "tagline": "Muscular Urban Street Presence with Traction Control",
+    "overview": "Check out the Yamaha FZS FI 2025 at Rs. 1,28,600* with updated styling, ABS, LED lights, & digital console. Explore specs, mileage, commuter features India.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "149 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 131380,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fzs-fi-2025.html",
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "9.1 kW (12.4PS) / 7,250 r/min",
+      "maxTorque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 137,
+      "fuelCapacityL": 13,
+      "abs": "Single Channel ABS"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "9.1 kW (12.4PS) / 7,250 r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.3 N.m (1.4 kg f.m) / 5,500 r/min"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2,000mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "780mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,075mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "137 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Tyre size (Front)",
+            "value": "100/80-17M/C 52P Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "140/60R17M/C 63P Radial Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake(282mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake(220mm)"
+          },
+          {
+            "label": "ABS",
+            "value": "Single Channel ABS"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Fuel tank capacity",
+            "value": "13 L"
+          },
+          {
+            "label": "Traction Control System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect",
+            "value": "Enabled"
+          },
+          {
+            "label": "Carburetor type /Fuel Supply",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Suspension type (front/rear)",
+            "value": "Telescopic fork / 7-Step Adjustable Monocross Suspension"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "Taillight",
+            "value": "LED"
+          },
+          {
+            "label": "Battery",
+            "value": "12V"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "ECO indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Side Stand Engine Cut-Off Switch",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 64,
+      "torque": 76,
+      "agility": 89,
+      "tech": 80
+    },
+    "highlights": [
+      "Comfortable Two-Level Seat — Experience unmatched comfort with the two-level seat, offering excellent cushioning and support for both the rider and pillion."
+    ],
+    "colors": [
+      {
+        "name": "Yamaha FZS-FI STD",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI/metallic-black.webp"
+      },
+      {
+        "name": "Yamaha FZS-FI STD 2",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI/metallic-grey.webp"
+      },
+      {
+        "name": "Yamaha FZS-FI STD 3",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI/matte-black.webp"
+      },
+      {
+        "name": "Yamaha FZS-FI STD 4",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI/vermillion.webp"
+      },
+      {
+        "name": "Yamaha FZS-FI STD 5",
+        "hex": "#475569",
+        "image": "/bikes/FZ-S-FI/cybergreen.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fz-rave",
+    "name": "Yamaha FZ Rave",
+    "code": "FZ-RAVE",
+    "tagline": "Bold Street Styling Tuned for Everyday Torque",
+    "overview": "Ride the Yamaha FZ Rave at Rs. 1,22,600* with sporty design, ABS, LED lights, & digital display. Check specs, mileage, performance features for city rides India.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "149 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 125580,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fz-rave.html",
+    "spin360": {
+      "folder": "/bikes_360/FZ-Rave",
+      "frames": [
+        "/bikes_360/FZ-Rave/01.webp",
+        "/bikes_360/FZ-Rave/02.webp",
+        "/bikes_360/FZ-Rave/03.webp",
+        "/bikes_360/FZ-Rave/04.webp",
+        "/bikes_360/FZ-Rave/05.webp",
+        "/bikes_360/FZ-Rave/06.webp",
+        "/bikes_360/FZ-Rave/07.webp",
+        "/bikes_360/FZ-Rave/08.webp",
+        "/bikes_360/FZ-Rave/09.webp",
+        "/bikes_360/FZ-Rave/10.webp",
+        "/bikes_360/FZ-Rave/11.webp",
+        "/bikes_360/FZ-Rave/12.webp",
+        "/bikes_360/FZ-Rave/13.webp",
+        "/bikes_360/FZ-Rave/14.webp",
+        "/bikes_360/FZ-Rave/15.webp",
+        "/bikes_360/FZ-Rave/16.webp",
+        "/bikes_360/FZ-Rave/17.webp",
+        "/bikes_360/FZ-Rave/18.webp",
+        "/bikes_360/FZ-Rave/19.webp",
+        "/bikes_360/FZ-Rave/20.webp",
+        "/bikes_360/FZ-Rave/21.webp",
+        "/bikes_360/FZ-Rave/22.webp",
+        "/bikes_360/FZ-Rave/23.webp",
+        "/bikes_360/FZ-Rave/24.webp",
+        "/bikes_360/FZ-Rave/25.webp",
+        "/bikes_360/FZ-Rave/26.webp",
+        "/bikes_360/FZ-Rave/27.webp",
+        "/bikes_360/FZ-Rave/28.webp",
+        "/bikes_360/FZ-Rave/29.webp",
+        "/bikes_360/FZ-Rave/30.webp",
+        "/bikes_360/FZ-Rave/31.webp",
+        "/bikes_360/FZ-Rave/32.webp",
+        "/bikes_360/FZ-Rave/33.webp",
+        "/bikes_360/FZ-Rave/34.webp",
+        "/bikes_360/FZ-Rave/35.webp",
+        "/bikes_360/FZ-Rave/36.webp",
+        "/bikes_360/FZ-Rave/37.webp",
+        "/bikes_360/FZ-Rave/38.webp",
+        "/bikes_360/FZ-Rave/39.webp",
+        "/bikes_360/FZ-Rave/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "9.1 kW (12.4PS) / 7,250 r/min",
+      "maxTorque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 136,
+      "fuelCapacityL": 13,
+      "abs": "Standard"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "9.1 kW (12.4PS) / 7,250 r/min"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.3 N.m (1.4 kg f.m) / 5,500 r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Lubrication system",
+            "value": "Wet sump"
+          },
+          {
+            "label": "Clutch type",
+            "value": "Wet, multi-disc"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "1,990mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "780mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,080mm"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "136 kg"
+          },
+          {
+            "label": "Inner tube diameter of front fork",
+            "value": "41.0mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "13 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Frame type",
+            "value": "Diamond"
+          },
+          {
+            "label": "Front suspension system",
+            "value": "Telescopic fork"
+          },
+          {
+            "label": "Rear suspension system",
+            "value": "Swingarm"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake(282mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake(220mm)"
+          },
+          {
+            "label": "Tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless"
+          },
+          {
+            "label": "Tyre size (rear)",
+            "value": "140/60R-17M/C 63P - Tubeless"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12V,3.0Ah(10HR)"
+          },
+          {
+            "label": "Carburetor type /Fuel Supply",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/ Tail light",
+            "value": "12V,21/5W x 1"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel gauge",
+            "value": "Digital"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 64,
+      "torque": 76,
+      "agility": 89,
+      "tech": 78
+    },
+    "highlights": [
+      "Comfort",
+      "Rear Disc Brake — 220mm rear disc brake offers greater control during hard braking."
+    ],
+    "colors": [
+      {
+        "name": "Yamaha FZ Rave",
+        "hex": "#475569",
+        "image": "/bikes/FZ-Rave/titan.webp"
+      },
+      {
+        "name": "Yamaha FZ Rave 2",
+        "hex": "#475569",
+        "image": "/bikes/FZ-Rave/black.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fz-blue-flex",
+    "name": "Yamaha FZ Blue Flex",
+    "code": "FZ-FLEX",
+    "tagline": "Flex-Fuel Ready Blue Core Street Commuter",
+    "overview": "Explore the new Yamaha FZ BlueFlex with E85 fuel compatibility, advanced features, impressive mileage, stylish design and performance.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "149 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 125980,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fz-flex.html",
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "8.6 kW (11.7PS) / 7,250 r/min",
+      "maxTorque": "12.8 N.m (1.3 kg f.m) / 6,000 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 139,
+      "fuelCapacityL": 12,
+      "abs": "UBS Equipped"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "8.6 kW (11.7PS) / 7,250 r/min"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "12.8 N.m (1.3 kg f.m) / 6,000 r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2,000mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "780mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,065mm"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "135 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "139 kg"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          },
+          {
+            "label": "Inner tube diameter of front fork",
+            "value": "41.0mm"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Tubeless tyre size (front)",
+            "value": "100/80-17M/C 52P - Tubeless Tubeless"
+          },
+          {
+            "label": "tyre size (rear)",
+            "value": "140/60R-17M/C 63P - Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake(282mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake(220mm)"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Fuel tank capacity",
+            "value": "12 L"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/ Tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Auxiliary light",
+            "value": "LED"
+          },
+          {
+            "label": "Suspension type (front/rear)",
+            "value": "Telescopic fork / Swingarm"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "Battery",
+            "value": "12V"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel gauge",
+            "value": "Digital"
+          },
+          {
+            "label": "ABS",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clutch type",
+            "value": "Wet, multi-disc"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 64,
+      "torque": 75,
+      "agility": 88,
+      "tech": 82
+    },
+    "highlights": [
+      "Enjoy great visibility with the LED headlight, providing optimal light projection and separate units for high and low beam, ensuring clear visibility in all conditions. *LED Flashers are available as an accessory at an additional cost."
+    ],
+    "colors": [
+      {
+        "name": "Yamaha FZ-FLEX",
+        "hex": "#475569",
+        "image": "/bikes/FZ-Blue-Flex/black.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fz-fi",
+    "name": "Yamaha FZ-FI",
+    "code": "FZ-FI",
+    "tagline": "Pure Lightweight 149cc Streetfighter Essentials",
+    "overview": "Explore the Yamaha FZ FI at Rs. 1,13,600* with reliable engine, ABS, LED lights, & digital console. Check specs, mileage, commuter features for daily riding India.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "149 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 117260,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fz-fi.html",
+    "spin360": {
+      "folder": "/bikes_360/FZ-FI",
+      "frames": [
+        "/bikes_360/FZ-FI/01.webp",
+        "/bikes_360/FZ-FI/02.webp",
+        "/bikes_360/FZ-FI/03.webp",
+        "/bikes_360/FZ-FI/04.webp",
+        "/bikes_360/FZ-FI/05.webp",
+        "/bikes_360/FZ-FI/06.webp",
+        "/bikes_360/FZ-FI/07.webp",
+        "/bikes_360/FZ-FI/08.webp",
+        "/bikes_360/FZ-FI/09.webp",
+        "/bikes_360/FZ-FI/10.webp",
+        "/bikes_360/FZ-FI/11.webp",
+        "/bikes_360/FZ-FI/12.webp",
+        "/bikes_360/FZ-FI/13.webp",
+        "/bikes_360/FZ-FI/14.webp",
+        "/bikes_360/FZ-FI/15.webp",
+        "/bikes_360/FZ-FI/16.webp",
+        "/bikes_360/FZ-FI/17.webp",
+        "/bikes_360/FZ-FI/18.webp",
+        "/bikes_360/FZ-FI/19.webp",
+        "/bikes_360/FZ-FI/20.webp",
+        "/bikes_360/FZ-FI/21.webp",
+        "/bikes_360/FZ-FI/22.webp",
+        "/bikes_360/FZ-FI/23.webp",
+        "/bikes_360/FZ-FI/24.webp",
+        "/bikes_360/FZ-FI/25.webp",
+        "/bikes_360/FZ-FI/26.webp",
+        "/bikes_360/FZ-FI/27.webp",
+        "/bikes_360/FZ-FI/28.webp",
+        "/bikes_360/FZ-FI/29.webp",
+        "/bikes_360/FZ-FI/30.webp",
+        "/bikes_360/FZ-FI/31.webp",
+        "/bikes_360/FZ-FI/32.webp",
+        "/bikes_360/FZ-FI/33.webp",
+        "/bikes_360/FZ-FI/34.webp",
+        "/bikes_360/FZ-FI/35.webp",
+        "/bikes_360/FZ-FI/36.webp",
+        "/bikes_360/FZ-FI/37.webp",
+        "/bikes_360/FZ-FI/38.webp",
+        "/bikes_360/FZ-FI/39.webp",
+        "/bikes_360/FZ-FI/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "9.1 kW (12.4PS) / 7,250 r/min",
+      "maxTorque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 135,
+      "fuelCapacityL": 13,
+      "abs": "Standard"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "9.1 kW (12.4PS) / 7,250 r/min"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.3 N.m (1.4 kg f.m) / 5,500 r/min"
+          },
+          {
+            "label": "Lubrication system",
+            "value": "Wet sump"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "1,990mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "780mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,080mm"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "135 kg"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Tubeless tyre size (Front)",
+            "value": "100/80-17M/C 52P Tubeless"
+          },
+          {
+            "label": "tyre size (Rear)",
+            "value": "140/60R17M/C 63P"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake(282mm)"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake(220mm)"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Fuel tank capacity",
+            "value": "13 L"
+          },
+          {
+            "label": "Carburetor type /Fuel Supply",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/ Tail light",
+            "value": "12V,21/5W x 1"
+          },
+          {
+            "label": "Suspension type (front/rear)",
+            "value": "Telescopic fork / 7-Step Adjustable Monocross Suspension"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital"
+          },
+          {
+            "label": "Battery",
+            "value": "12V"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "ECO indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clutch type",
+            "value": "Wet, multi-disc"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 62,
+      "torque": 74,
+      "agility": 90,
+      "tech": 74
+    },
+    "highlights": [
+      "Enjoy great visibility with the LED headlight, providing optimal light projection and separate units for high and low beam, ensuring clear visibility in all conditions. *LED Flashers are available as an accessory at an additional cost."
+    ],
+    "colors": [
+      {
+        "name": "Cyan",
+        "hex": "#06B6D4",
+        "image": "/bikes/FZ-FI/cyan.webp"
+      },
+      {
+        "name": "Matte Black",
+        "hex": "#18181B",
+        "image": "/bikes/FZ-FI/mattblack.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fz-x-hybrid",
+    "name": "Yamaha FZ-X Hybrid",
+    "code": "FZ-X HYBRID",
+    "tagline": "Neo-Retro Crossover with Hybrid Power Assist",
+    "overview": "Ride the Yamaha FZ-X Hybrid at Rs. 1,42,510* with retro styling, hybrid assist, ABS, LED lights, & digital display. Check specs, mileage, touring features India.",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "Hybrid",
+    "badgeStat": "149 cc · Hybrid",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 145610,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fzxhybrid.html",
+    "spin360": {
+      "folder": "/bikes_360/FZ-X-Hybrid",
+      "frames": [
+        "/bikes_360/FZ-X-Hybrid/01.webp",
+        "/bikes_360/FZ-X-Hybrid/02.webp",
+        "/bikes_360/FZ-X-Hybrid/03.webp",
+        "/bikes_360/FZ-X-Hybrid/04.webp",
+        "/bikes_360/FZ-X-Hybrid/05.webp",
+        "/bikes_360/FZ-X-Hybrid/06.webp",
+        "/bikes_360/FZ-X-Hybrid/07.webp",
+        "/bikes_360/FZ-X-Hybrid/08.webp",
+        "/bikes_360/FZ-X-Hybrid/09.webp",
+        "/bikes_360/FZ-X-Hybrid/10.webp",
+        "/bikes_360/FZ-X-Hybrid/11.webp",
+        "/bikes_360/FZ-X-Hybrid/12.webp",
+        "/bikes_360/FZ-X-Hybrid/13.webp",
+        "/bikes_360/FZ-X-Hybrid/14.webp",
+        "/bikes_360/FZ-X-Hybrid/15.webp",
+        "/bikes_360/FZ-X-Hybrid/16.webp",
+        "/bikes_360/FZ-X-Hybrid/17.webp",
+        "/bikes_360/FZ-X-Hybrid/18.webp",
+        "/bikes_360/FZ-X-Hybrid/19.webp",
+        "/bikes_360/FZ-X-Hybrid/20.webp",
+        "/bikes_360/FZ-X-Hybrid/21.webp",
+        "/bikes_360/FZ-X-Hybrid/22.webp",
+        "/bikes_360/FZ-X-Hybrid/23.webp",
+        "/bikes_360/FZ-X-Hybrid/24.webp",
+        "/bikes_360/FZ-X-Hybrid/25.webp",
+        "/bikes_360/FZ-X-Hybrid/26.webp",
+        "/bikes_360/FZ-X-Hybrid/27.webp",
+        "/bikes_360/FZ-X-Hybrid/28.webp",
+        "/bikes_360/FZ-X-Hybrid/29.webp",
+        "/bikes_360/FZ-X-Hybrid/30.webp",
+        "/bikes_360/FZ-X-Hybrid/31.webp",
+        "/bikes_360/FZ-X-Hybrid/32.webp",
+        "/bikes_360/FZ-X-Hybrid/33.webp",
+        "/bikes_360/FZ-X-Hybrid/34.webp",
+        "/bikes_360/FZ-X-Hybrid/35.webp",
+        "/bikes_360/FZ-X-Hybrid/36.webp",
+        "/bikes_360/FZ-X-Hybrid/37.webp",
+        "/bikes_360/FZ-X-Hybrid/38.webp",
+        "/bikes_360/FZ-X-Hybrid/39.webp",
+        "/bikes_360/FZ-X-Hybrid/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "9.1 kW (12.4PS) / 7,250 r/min",
+      "maxTorque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 141,
+      "fuelCapacityL": 10,
+      "abs": "Standard"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Stop & Start System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Power Assist",
+            "value": "Equipped"
+          },
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "9.1 kW (12.4PS) / 7,250 r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Ignition",
+            "value": "TCI (Transistor Controlled Ignition)"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.3 N.m (1.4 kg f.m) / 5,500 r/min"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2,020 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "785 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,100 mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "141 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "810 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Tubeless tyre size (Front)",
+            "value": "100/80-17M/C 52P Tubeless Tubeless"
+          },
+          {
+            "label": "tyre size (Rear)",
+            "value": "140/60R17M/C 63P Radial Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake 282mm with ABS"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake 220mm"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Color TFT Meter",
+            "value": "Equipped"
+          },
+          {
+            "label": "Turn By Turn Navigation & Music Control",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "10 L"
+          },
+          {
+            "label": "Fuel Supply System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Clutch",
+            "value": "Wet, Multiple-disc"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Front Suspension",
+            "value": "Telescopic Fork, 41mm Inner Tube Diameter, with Fork Boot"
+          },
+          {
+            "label": "Rear Suspension",
+            "value": "7-Step Adjustable Monocross Suspension"
+          },
+          {
+            "label": "Headlight",
+            "value": "Bi-Functional LED"
+          },
+          {
+            "label": "Brake/ Tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Auxiliary Lights (DRL)",
+            "value": "LED"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital, Auto Adjust with Smart Phone Connectivity"
+          },
+          {
+            "label": "Battery",
+            "value": "12V"
+          },
+          {
+            "label": "Traction Control System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Illuminated USB A type port",
+            "value": "Equipped"
+          },
+          {
+            "label": "Bluetooth (Yamaha Motorcycle Connect)*",
+            "value": "Equipped"
+          },
+          {
+            "label": "Side Stand Engine Cut-Off Switch",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 67,
+      "torque": 79,
+      "agility": 87,
+      "tech": 89
+    },
+    "highlights": [
+      "Classic Headlight Design — Simple round headlight accentuates the timeless design and style."
+    ],
+    "colors": [
+      {
+        "name": "Yamaha FZX Hybrid",
+        "hex": "#475569",
+        "image": "/bikes/FZ-X-Hybrid/titanium.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fz-x",
+    "name": "Yamaha FZ-X",
+    "code": "FZ-X",
+    "tagline": "Ride Free — Tough Neo-Retro Urban Crossover",
+    "overview": "Explore the Yamaha FZ-X at Rs. 1,23,910* with neo-retro styling, 149cc FI engine, traction control, Bluetooth connectivity, premium comfort & advanced features",
+    "category": "Hyper Naked & Street",
+    "sourceCategory": "MOTORCYCLES",
+    "powertrain": "ICE",
+    "badgeStat": "149 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 126170,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-fzx.html",
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 149,
+      "maxPower": "9.1 kW (12.4PS) / 7,250 r/min",
+      "maxTorque": "13.3 N.m (1.4 kg f.m) / 5,500 r/min",
+      "transmission": "Constant mesh, 5-speed",
+      "kerbWeightKg": 139,
+      "fuelCapacityL": 10,
+      "abs": "Standard"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "149 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "57.3 mm x 57.9 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "9.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "9.1 kW (12.4PS) / 7,250 r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Ignition",
+            "value": "TCI (Transistor Controlled Ignition)"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.3 N.m (1.4 kg f.m) / 5,500 r/min"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall length",
+            "value": "2,020 mm"
+          },
+          {
+            "label": "Overall Width",
+            "value": "785 mm"
+          },
+          {
+            "label": "Overall Height",
+            "value": "1,100 mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "165 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "139 kg"
+          },
+          {
+            "label": "Seat height",
+            "value": "810 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,330 mm"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Tubeless tyre size (Front)",
+            "value": "100/80-17M/C 52P Tubeless Tubeless"
+          },
+          {
+            "label": "tyre size (Rear)",
+            "value": "140/60R17M/C 63P Radial Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake 282mm with ABS"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Disc Brake 220mm"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Fuel tank capacity",
+            "value": "10 L"
+          },
+          {
+            "label": "Fuel Supply System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Clutch",
+            "value": "Wet, Multiple-disc"
+          },
+          {
+            "label": "Transmission type",
+            "value": "Constant mesh, 5-speed"
+          },
+          {
+            "label": "Front Suspension",
+            "value": "Telescopic Fork, 41mm Inner Tube Diameter, with Fork Boot"
+          },
+          {
+            "label": "Rear Suspension",
+            "value": "7-Step Adjustable Monocross Suspension"
+          },
+          {
+            "label": "Headlight",
+            "value": "Bi-Functional LED"
+          },
+          {
+            "label": "Brake/ Tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Auxiliary Lights (DRL)",
+            "value": "LED"
+          },
+          {
+            "label": "Battery",
+            "value": "12V"
+          },
+          {
+            "label": "Traction Control System",
+            "value": "Equipped"
+          },
+          {
+            "label": "ECO indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Power Socket",
+            "value": "Equipped"
+          },
+          {
+            "label": "Side Stand Engine Cut-Off Switch",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 63,
+      "torque": 75,
+      "agility": 86,
+      "tech": 80
+    },
+    "highlights": [
+      "Classic Headlight Design — Simple round headlight accentuates the timeless design and style."
+    ],
+    "colors": [
+      {
+        "name": "Matte Blue",
+        "hex": "#1E3A8A",
+        "image": "/bikes/FZ-X/matte-blue.webp"
+      },
+      {
+        "name": "Metallic Black",
+        "hex": "#111827",
+        "image": "/bikes/FZ-X/metallic-black.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-aerox-155-version-s",
+    "name": "Yamaha Aerox 155 Version S",
+    "code": "AEROX S",
+    "tagline": "Maxi-Sports Scooter with Smart Key & R15 DNA",
+    "overview": "Explore Yamaha Aerox 155 Versions at Rs. 1,46,120* with VVA engine, ABS, smart key, LED lights, & digital display. Discover variants, specs, mileage India features.",
+    "category": "Scooters",
+    "sourceCategory": "SCOOTERS",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 151050,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-aerox155versions.html",
+    "spin360": {
+      "folder": "/bikes_360/Aerox-155-Version-S",
+      "frames": [
+        "/bikes_360/Aerox-155-Version-S/01.webp",
+        "/bikes_360/Aerox-155-Version-S/02.webp",
+        "/bikes_360/Aerox-155-Version-S/03.webp",
+        "/bikes_360/Aerox-155-Version-S/04.webp",
+        "/bikes_360/Aerox-155-Version-S/05.webp",
+        "/bikes_360/Aerox-155-Version-S/06.webp",
+        "/bikes_360/Aerox-155-Version-S/07.webp",
+        "/bikes_360/Aerox-155-Version-S/08.webp",
+        "/bikes_360/Aerox-155-Version-S/09.webp",
+        "/bikes_360/Aerox-155-Version-S/10.webp",
+        "/bikes_360/Aerox-155-Version-S/11.webp",
+        "/bikes_360/Aerox-155-Version-S/12.webp",
+        "/bikes_360/Aerox-155-Version-S/13.webp",
+        "/bikes_360/Aerox-155-Version-S/14.webp",
+        "/bikes_360/Aerox-155-Version-S/15.webp",
+        "/bikes_360/Aerox-155-Version-S/16.webp",
+        "/bikes_360/Aerox-155-Version-S/17.webp",
+        "/bikes_360/Aerox-155-Version-S/18.webp",
+        "/bikes_360/Aerox-155-Version-S/19.webp",
+        "/bikes_360/Aerox-155-Version-S/20.webp",
+        "/bikes_360/Aerox-155-Version-S/21.webp",
+        "/bikes_360/Aerox-155-Version-S/22.webp",
+        "/bikes_360/Aerox-155-Version-S/23.webp",
+        "/bikes_360/Aerox-155-Version-S/24.webp",
+        "/bikes_360/Aerox-155-Version-S/25.webp",
+        "/bikes_360/Aerox-155-Version-S/26.webp",
+        "/bikes_360/Aerox-155-Version-S/27.webp",
+        "/bikes_360/Aerox-155-Version-S/28.webp",
+        "/bikes_360/Aerox-155-Version-S/29.webp",
+        "/bikes_360/Aerox-155-Version-S/30.webp",
+        "/bikes_360/Aerox-155-Version-S/31.webp",
+        "/bikes_360/Aerox-155-Version-S/32.webp",
+        "/bikes_360/Aerox-155-Version-S/33.webp",
+        "/bikes_360/Aerox-155-Version-S/34.webp",
+        "/bikes_360/Aerox-155-Version-S/35.webp",
+        "/bikes_360/Aerox-155-Version-S/36.webp",
+        "/bikes_360/Aerox-155-Version-S/37.webp",
+        "/bikes_360/Aerox-155-Version-S/38.webp",
+        "/bikes_360/Aerox-155-Version-S/39.webp",
+        "/bikes_360/Aerox-155-Version-S/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Liquid cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "11.0kW(15.0PS)/8000r/min",
+      "maxTorque": "13.9N.m(1.4kgf.m)/6500r/min",
+      "transmission": "V-belt automatic",
+      "kerbWeightKg": 126,
+      "fuelCapacityL": 5.5,
+      "abs": "Standard"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "11.0kW(15.0PS)/8000r/min"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          },
+          {
+            "label": "Transmission type",
+            "value": "V-belt automatic"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.9N.m(1.4kgf.m)/6500r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length x Width x Height",
+            "value": "1,980 x 700 x 1,150 (Spec. in mm)"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1350 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "126 kg"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "145 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "5.5 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Suspension type(Front/Rear)",
+            "value": "Telescopic fork/Unit swing"
+          },
+          {
+            "label": "Inner tube diameter of front fork",
+            "value": "26.0 mm"
+          },
+          {
+            "label": "Tyre size (Front)",
+            "value": "110/80-14M/C 53P Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "140/70-14M/C 62P Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake(230mm) with ABS"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Drum(130mm)"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12 V, 6.0 Ah"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED (Class D)"
+          },
+          {
+            "label": "Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Multi-Function meter unit",
+            "value": "Fully digital anti-glare multifunction negative LCD"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel meter",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Oil change tripmeter",
+            "value": "Equipped"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          },
+          {
+            "label": "Hazard Warning",
+            "value": "Equipped"
+          },
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital,auto adjust with smartphone connectivity"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect (Smartphone Bluetooth Connectivity)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Smart Key with Answer Back",
+            "value": "Equipped"
+          },
+          {
+            "label": "Automatic Stop & Start System (SSS)",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 74,
+      "torque": 80,
+      "agility": 91,
+      "tech": 90
+    },
+    "highlights": [
+      "Maxi Sports Scooter — Proud body size, Athletic proportions, and X center motif makes a heart shaking speedster"
+    ],
+    "colors": [
+      {
+        "name": "Yamaha Aerox 155 Version S",
+        "hex": "#475569",
+        "image": "/bikes/Aerox-155-Version-S/racing-blue.webp"
+      },
+      {
+        "name": "Vermillion",
+        "hex": "#DC2626",
+        "image": "/bikes/Aerox-155-Version-S/vermillion.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-aerox-155",
+    "name": "Yamaha Aerox 155",
+    "code": "AEROX-155",
+    "tagline": "155cc Liquid-Cooled VVA Maxi-Sports Scooter",
+    "overview": "Own the Yamaha Aerox 155 at Rs. 1,43,120* with VVA engine, ABS, smart key, LED lights, & digital display. Check specs, mileage, scooter performance features India.",
+    "category": "Scooters",
+    "sourceCategory": "SCOOTERS",
+    "powertrain": "ICE",
+    "badgeStat": "155 cc",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 147030,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-aerox.html",
+    "specs": {
+      "engine": "Liquid cooled, 4-stroke, SOHC, 4-valve",
+      "displacementCc": 155,
+      "maxPower": "11.0kW(15.0PS)/8000r/min",
+      "maxTorque": "13.9N.m(1.4kgf.m)/6500r/min",
+      "transmission": "V-belt automatic",
+      "kerbWeightKg": 126,
+      "fuelCapacityL": 5.5,
+      "abs": "Standard"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Liquid cooled, 4-stroke, SOHC, 4-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "155 CC"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "58.0 mm × 58.7 mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "11.6 : 1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "11.0kW(15.0PS)/8000r/min"
+          },
+          {
+            "label": "Maximum torque",
+            "value": "13.9N.m(1.4kgf.m)/6500r/min"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Transmission type",
+            "value": "V-belt automatic"
+          },
+          {
+            "label": "E20 Compatible",
+            "value": "Yes"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length x Width x Height",
+            "value": "1,980 x 700 x 1,150 (Spec. in mm)"
+          },
+          {
+            "label": "Seat height",
+            "value": "790 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1350 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "126 kg"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "145 mm"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "5.5 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Suspension type(Front/Rear)",
+            "value": "Telescopic fork/Unit swing"
+          },
+          {
+            "label": "Inner tube diameter of front fork",
+            "value": "26.0 mm"
+          },
+          {
+            "label": "Tyre size (Front)",
+            "value": "110/80-14M/C 53P Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "140/70-14M/C 62P Tubeless"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc Brake(230mm) with ABS"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Drum(130mm)"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "12 V, 6.0 Ah"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED (Class D)"
+          },
+          {
+            "label": "Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "LED"
+          },
+          {
+            "label": "Multi-Function meter unit",
+            "value": "Fully digital anti-glare multifunction negative LCD"
+          },
+          {
+            "label": "Speedometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Tachometer",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel meter",
+            "value": "Digital"
+          },
+          {
+            "label": "Fuel consumption indicator",
+            "value": "Equipped"
+          },
+          {
+            "label": "Oil change tripmeter",
+            "value": "Equipped"
+          },
+          {
+            "label": "V-belt replacement tripmeter",
+            "value": "Equipped (In Electrical)"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          },
+          {
+            "label": "Hazard Warning",
+            "value": "Equipped"
+          },
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          },
+          {
+            "label": "Clock",
+            "value": "Digital,auto adjust with smartphone connectivity"
+          },
+          {
+            "label": "VVA",
+            "value": "Equipped"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Y-Connect (Smartphone Bluetooth Connectivity)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Automatic Stop & Start System (SSS)",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 74,
+      "torque": 80,
+      "agility": 91,
+      "tech": 85
+    },
+    "highlights": [
+      "Superior Control with ABS — Experience unparalleled control with the Anti-lock Braking System (ABS), ensuring controlled braking and stability even in slippery conditions."
+    ],
+    "colors": [
+      {
+        "name": "Metallic Black",
+        "hex": "#111827",
+        "image": "/bikes/Aerox-155/mettalic-black.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-rayzr-street-rally-125",
+    "name": "Yamaha RayZR Street Rally 125 Fi",
+    "code": "RAYZR RALLY",
+    "tagline": "Armored Street-Rally Hybrid 125cc Agility",
+    "overview": "Take on the Yamaha Ray ZR Street Rally 125 at Rs. 89,760* with hybrid assist, rugged design, LED lights, & digital console. Explore specs, mileage, features India.",
+    "category": "Scooters",
+    "sourceCategory": "SCOOTERS",
+    "powertrain": "Hybrid",
+    "badgeStat": "125 cc · Hybrid",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 102040,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-ray-zrstreetrally125fihybrid.html",
+    "spin360": {
+      "folder": "/bikes_360/RayZR-Street-Rally-125-Fi",
+      "frames": [
+        "/bikes_360/RayZR-Street-Rally-125-Fi/01.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/02.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/03.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/04.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/05.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/06.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/07.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/08.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/09.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/10.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/11.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/12.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/13.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/14.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/15.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/16.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/17.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/18.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/19.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/20.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/21.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/22.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/23.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/24.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/25.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/26.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/27.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/28.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/29.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/30.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/31.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/32.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/33.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/34.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/35.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/36.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/37.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/38.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/39.webp",
+        "/bikes_360/RayZR-Street-Rally-125-Fi/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Air cooled, 4-stroke, SOHC, 2-valve",
+      "displacementCc": 125,
+      "maxPower": "6.0kW(8.2PS)/6500r/min",
+      "maxTorque": "10.3 N.m(1.1kgf.m)/5000 r/min",
+      "transmission": "V-Belt Automatic",
+      "kerbWeightKg": 99,
+      "fuelCapacityL": 5.2,
+      "abs": "UBS Equipped"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke, SOHC, 2-valve"
+          },
+          {
+            "label": "Hybrid",
+            "value": "Equipped"
+          },
+          {
+            "label": "Displacement",
+            "value": "125 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "52.4x57.9mm"
+          },
+          {
+            "label": "Maximum Torque (With Assist Function Working)",
+            "value": "10.3 N.m(1.1kgf.m)/5000 r/min"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "10.2:1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "6.0kW(8.2PS)/6500r/min"
+          },
+          {
+            "label": "Stop & Start System (SSS)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Transmission type",
+            "value": "V-Belt Automatic"
+          },
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length x Width x Height",
+            "value": "1,880 x 750 x 1,190 (Spec. in mm)"
+          },
+          {
+            "label": "Seat height",
+            "value": "785 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1,280 mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "145 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "99 kg"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "5.2 L"
+          },
+          {
+            "label": "Underseat Storage",
+            "value": "21 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Suspension type (Front/Rear)",
+            "value": "Telescopic fork/Unit swing"
+          },
+          {
+            "label": "Tyre size (Front)",
+            "value": "90/90-12 Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "110/90-10 Tubeless"
+          },
+          {
+            "label": "UBS",
+            "value": "Equipped"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc: 190mm"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Drum"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "Maintenance free - 12V,5.0 Ah"
+          },
+          {
+            "label": "Ignition system",
+            "value": "TCI (Transistor Controlled Ignition)"
+          },
+          {
+            "label": "Answer Back",
+            "value": "Equipped"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "12V,21/5W x 1"
+          },
+          {
+            "label": "DRL/Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Meter Console",
+            "value": "Digital"
+          },
+          {
+            "label": "Y-Connect",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 58,
+      "torque": 72,
+      "agility": 93,
+      "tech": 82
+    },
+    "highlights": [
+      "LED DRL — Turn heads in style with the impressive LED DRL, illuminating your path with flair, whether you're cruising straight or taking sharp turns."
+    ],
+    "colors": [
+      {
+        "name": "Matte Titan Tft",
+        "hex": "#64748B",
+        "image": "/bikes/RayZR-Street-Rally-125-Fi/matte-titan-tft.webp"
+      },
+      {
+        "name": "Light Grey Vermillion",
+        "hex": "#DC2626",
+        "image": "/bikes/RayZR-Street-Rally-125-Fi/vermillion-lcd.webp"
+      },
+      {
+        "name": "Matte Black Tft",
+        "hex": "#18181B",
+        "image": "/bikes/RayZR-Street-Rally-125-Fi/matte-black-tft.webp"
+      },
+      {
+        "name": "Matte Black Lcd",
+        "hex": "#18181B",
+        "image": "/bikes/RayZR-Street-Rally-125-Fi/matte-black-lcd.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-rayzr-125-fi",
+    "name": "Yamaha RayZR 125 Fi",
+    "code": "RAYZR 125",
+    "tagline": "Featherweight 99 kg Hybrid City Performer",
+    "overview": "Choose the Yamaha Ray ZR 125 FI Hybrid at Rs.76,960* with hybrid assist, lightweight design, LED lights, & digital console. Check specs, mileage, features India.",
+    "category": "Scooters",
+    "sourceCategory": "SCOOTERS",
+    "powertrain": "Hybrid",
+    "badgeStat": "125 cc · Hybrid",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 81480,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-ray-zr125fihybrid.html",
+    "specs": {
+      "engine": "Air cooled, 4-stroke,SOHC, 2-valve",
+      "displacementCc": 125,
+      "maxPower": "6.0kW(8.2PS)/6500r/min",
+      "maxTorque": "10.3 N.m(1.1kgf.m)/5000 r/min",
+      "transmission": "V-Belt Automatic",
+      "kerbWeightKg": 99,
+      "fuelCapacityL": 5.2,
+      "abs": "UBS Equipped"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke,SOHC, 2-valve"
+          },
+          {
+            "label": "Hybrid",
+            "value": "Equipped"
+          },
+          {
+            "label": "Displacement",
+            "value": "125 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "52.4x57.9mm"
+          },
+          {
+            "label": "Maximum Torque (With Assist Function Working)",
+            "value": "10.3 N.m(1.1kgf.m)/5000 r/min"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "10.2:1"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "6.0kW(8.2PS)/6500r/min"
+          },
+          {
+            "label": "Stop & Start System (SSS)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric starter"
+          },
+          {
+            "label": "Transmission type",
+            "value": "V-Belt Automatic"
+          },
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length x Width x Height",
+            "value": "Disc/Drum:1,880 x 685 x 1,190 (Spec. in mm)"
+          },
+          {
+            "label": "Seat height",
+            "value": "785 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1280 mm"
+          },
+          {
+            "label": "Minimum ground clearance",
+            "value": "145 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "99 kg"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "5.2 L"
+          },
+          {
+            "label": "Underseat Storage",
+            "value": "21 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Suspension type(Front/Rear)",
+            "value": "Telescopic fork/Unit swing"
+          },
+          {
+            "label": "Tyre size (Front)",
+            "value": "90/90-12 Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "110/90-10 Tubeless"
+          },
+          {
+            "label": "UBS",
+            "value": "Equipped"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc: 190mm, Drum: 130mm"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Drum"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Battery",
+            "value": "Maintenance free - 12V,5.0 Ah"
+          },
+          {
+            "label": "Ignition system",
+            "value": "TCI (Transistor Controlled Ignition)"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "12V,21/5W x 1"
+          },
+          {
+            "label": "Position light",
+            "value": "LED"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          },
+          {
+            "label": "Meter Console",
+            "value": "Disc: Digital / Drum : Analogue"
+          },
+          {
+            "label": "Y-Connect",
+            "value": "Equipped (Only Disc Variants)"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 58,
+      "torque": 72,
+      "agility": 94,
+      "tech": 80
+    },
+    "highlights": [
+      "Full Digital Instrument Cluster (with Y-Connect)",
+      "Stay informed and focused on the road with the crystal-clear Digital Instrument Cluster, providing essential information at a glance, while Y-Connect Bluetooth connectivity keeps you connected on the go. *Available only in disc variants"
+    ],
+    "colors": [
+      {
+        "name": "Metallic Black Drum",
+        "hex": "#111827",
+        "image": "/bikes/RayZR-125-Fi/metallic-black-drum.webp"
+      },
+      {
+        "name": "Vermillion",
+        "hex": "#DC2626",
+        "image": "/bikes/RayZR-125-Fi/vermillion-disc.webp"
+      },
+      {
+        "name": "Black Disc",
+        "hex": "#111827",
+        "image": "/bikes/RayZR-125-Fi/metallic-black-disc.webp"
+      },
+      {
+        "name": "Matte Blue Disk",
+        "hex": "#1E3A8A",
+        "image": "/bikes/RayZR-125-Fi/dark-matte-blue-disc.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-fascino-125-fi",
+    "name": "Yamaha New Fascino 125 Fi",
+    "code": "FASCINO 125",
+    "tagline": "European-Inspired Styling with Hybrid Assist & TFT",
+    "overview": "Discover the Yamaha Fascino 125 FI Hybrid starting at Rs.77,200* with hybrid assist, bluetooth connectivity, & smart motor generator. Explore specs & features.",
+    "category": "Scooters",
+    "sourceCategory": "SCOOTERS",
+    "powertrain": "Hybrid",
+    "badgeStat": "125 cc · Hybrid",
+    "featured": false,
+    "heroFlagship": false,
+    "exShowroomPrice": 79780,
+    "officialUrl": "https://www.yamaha-motor-india.com/yamaha-newfascino125fi.html",
+    "spin360": {
+      "folder": "/bikes_360/New-Fascino-125-Fi",
+      "frames": [
+        "/bikes_360/New-Fascino-125-Fi/01.webp",
+        "/bikes_360/New-Fascino-125-Fi/02.webp",
+        "/bikes_360/New-Fascino-125-Fi/03.webp",
+        "/bikes_360/New-Fascino-125-Fi/04.webp",
+        "/bikes_360/New-Fascino-125-Fi/05.webp",
+        "/bikes_360/New-Fascino-125-Fi/06.webp",
+        "/bikes_360/New-Fascino-125-Fi/07.webp",
+        "/bikes_360/New-Fascino-125-Fi/08.webp",
+        "/bikes_360/New-Fascino-125-Fi/09.webp",
+        "/bikes_360/New-Fascino-125-Fi/10.webp",
+        "/bikes_360/New-Fascino-125-Fi/11.webp",
+        "/bikes_360/New-Fascino-125-Fi/12.webp",
+        "/bikes_360/New-Fascino-125-Fi/13.webp",
+        "/bikes_360/New-Fascino-125-Fi/14.webp",
+        "/bikes_360/New-Fascino-125-Fi/15.webp",
+        "/bikes_360/New-Fascino-125-Fi/16.webp",
+        "/bikes_360/New-Fascino-125-Fi/17.webp",
+        "/bikes_360/New-Fascino-125-Fi/18.webp",
+        "/bikes_360/New-Fascino-125-Fi/19.webp",
+        "/bikes_360/New-Fascino-125-Fi/20.webp",
+        "/bikes_360/New-Fascino-125-Fi/21.webp",
+        "/bikes_360/New-Fascino-125-Fi/22.webp",
+        "/bikes_360/New-Fascino-125-Fi/23.webp",
+        "/bikes_360/New-Fascino-125-Fi/24.webp",
+        "/bikes_360/New-Fascino-125-Fi/25.webp",
+        "/bikes_360/New-Fascino-125-Fi/26.webp",
+        "/bikes_360/New-Fascino-125-Fi/27.webp",
+        "/bikes_360/New-Fascino-125-Fi/28.webp",
+        "/bikes_360/New-Fascino-125-Fi/29.webp",
+        "/bikes_360/New-Fascino-125-Fi/30.webp",
+        "/bikes_360/New-Fascino-125-Fi/31.webp",
+        "/bikes_360/New-Fascino-125-Fi/32.webp",
+        "/bikes_360/New-Fascino-125-Fi/33.webp",
+        "/bikes_360/New-Fascino-125-Fi/34.webp",
+        "/bikes_360/New-Fascino-125-Fi/35.webp",
+        "/bikes_360/New-Fascino-125-Fi/36.webp",
+        "/bikes_360/New-Fascino-125-Fi/37.webp",
+        "/bikes_360/New-Fascino-125-Fi/38.webp",
+        "/bikes_360/New-Fascino-125-Fi/39.webp",
+        "/bikes_360/New-Fascino-125-Fi/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Air cooled, 4-stroke,SOHC, 2-valve",
+      "displacementCc": 125,
+      "maxPower": "6.0kW(8.2PS)/6500r/min",
+      "maxTorque": "10.3 N.m(1.1kgf.m)/5000 r/min",
+      "transmission": "V-Belt Automatic",
+      "kerbWeightKg": 98,
+      "fuelCapacityL": 5.2,
+      "abs": "UBS Equipped"
+    },
+    "specSections": [
+      {
+        "title": "Engine",
+        "rows": [
+          {
+            "label": "Engine Type",
+            "value": "Air cooled, 4-stroke,SOHC, 2-valve"
+          },
+          {
+            "label": "Displacement",
+            "value": "125 cc"
+          },
+          {
+            "label": "Bore & Stroke",
+            "value": "52.4x57.9mm"
+          },
+          {
+            "label": "Compression Ratio",
+            "value": "10.2:1"
+          },
+          {
+            "label": "Maximum Torque (With Assist Function Working)",
+            "value": "10.3 N.m(1.1kgf.m)/5000 r/min"
+          },
+          {
+            "label": "Maximum horse power",
+            "value": "6.0kW(8.2PS)/6500r/min"
+          },
+          {
+            "label": "Stop & Start System (SSS)",
+            "value": "Equipped"
+          },
+          {
+            "label": "Fuel System",
+            "value": "Fuel injection"
+          },
+          {
+            "label": "Starting system type",
+            "value": "Electric Starter"
+          },
+          {
+            "label": "Transmission type",
+            "value": "V-Belt Automatic"
+          },
+          {
+            "label": "Smart Motor Generator(SMG) System",
+            "value": "Equipped"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Overall Length x Width x Height",
+            "value": "1,920 x 685 x 1,150 (Spec. in mm)"
+          },
+          {
+            "label": "Seat height",
+            "value": "780 mm"
+          },
+          {
+            "label": "Wheelbase",
+            "value": "1280 mm"
+          },
+          {
+            "label": "Ground clearance",
+            "value": "145 mm"
+          },
+          {
+            "label": "Kerb Weight (with oil and full fuel tank)",
+            "value": "98 kg"
+          },
+          {
+            "label": "Fuel tank capacity",
+            "value": "5.2 L"
+          },
+          {
+            "label": "Underseat Storage",
+            "value": "21 L"
+          }
+        ]
+      },
+      {
+        "title": "Chassis & Brakes",
+        "rows": [
+          {
+            "label": "Suspension type(Front/Rear)",
+            "value": "Telescopic fork/Unit swing"
+          },
+          {
+            "label": "Tyre size (Front)",
+            "value": "90/90-12 Tubeless"
+          },
+          {
+            "label": "Tyre size (Rear)",
+            "value": "110/90-10 Tubeless"
+          },
+          {
+            "label": "UBS",
+            "value": "Equipped"
+          },
+          {
+            "label": "Brake type (Front)",
+            "value": "Disc(190mm)/Drum"
+          },
+          {
+            "label": "Brake type (Rear)",
+            "value": "Drum"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Color TFT Meter",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Battery",
+            "value": "Maintenance free - 12V,5.0 Ah"
+          },
+          {
+            "label": "Ignition system",
+            "value": "TCI (Transistor Controlled Ignition)"
+          },
+          {
+            "label": "Answer Back",
+            "value": "Equipped*"
+          },
+          {
+            "label": "Brake/tail light",
+            "value": "Disc: LED, Drum: 12V,21/5W x 1"
+          },
+          {
+            "label": "Meter Console",
+            "value": "Disc: Digital / Drum : Analogue"
+          },
+          {
+            "label": "Y-Connect",
+            "value": "Equipped*"
+          },
+          {
+            "label": "DRL (Daytime Running Light)",
+            "value": "LED*"
+          },
+          {
+            "label": "Side stand engine cut-off switch",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 57,
+      "torque": 71,
+      "agility": 92,
+      "tech": 83
+    },
+    "highlights": [
+      "Premium styling powered by features that simplify and enhance every journey.",
+      "Color TFT Meter* — Equipped with Turn By Turn Navigation & Music Control"
+    ],
+    "colors": [
+      {
+        "name": "Metallic Black Drum",
+        "hex": "#111827",
+        "image": "/bikes/New-Fascino-125-Fi/metallic-black-drum.webp"
+      },
+      {
+        "name": "Yellow Cocktail Drum",
+        "hex": "#EAB308",
+        "image": "/bikes/New-Fascino-125-Fi/yellow-cocktail-drum.webp"
+      },
+      {
+        "name": "Cool Blue Metallic",
+        "hex": "#38BDF8",
+        "image": "/bikes/New-Fascino-125-Fi/light-blue-disc.webp"
+      },
+      {
+        "name": "Dark Matte Blue",
+        "hex": "#1E3A8A",
+        "image": "/bikes/New-Fascino-125-Fi/dark-matte-blue-disc.webp"
+      },
+      {
+        "name": "Metallic Light Green",
+        "hex": "#10B981",
+        "image": "/bikes/New-Fascino-125-Fi/light-green-disc.webp"
+      },
+      {
+        "name": "Matte Black",
+        "hex": "#18181B",
+        "image": "/bikes/New-Fascino-125-Fi/matte-black-disc.webp"
+      },
+      {
+        "name": "Orange Grey Special",
+        "hex": "#EA580C",
+        "image": "/bikes/New-Fascino-125-Fi/orange-grey-spl.webp"
+      },
+      {
+        "name": "Matte Black Special",
+        "hex": "#18181B",
+        "image": "/bikes/New-Fascino-125-Fi/matte-black-spl.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-aerox-e",
+    "name": "Yamaha Aerox E",
+    "code": "AEROX-E",
+    "tagline": "9.4 kW Dual-Battery Electric Maxi-Sport Performance",
+    "overview": "Explore the Yamaha Aerox E Electric Scooter with a sporty design, advanced electric tech, smart features & dynamic performance. Coming Soon.",
+    "category": "Electric EV",
+    "sourceCategory": "EV",
+    "powertrain": "EV",
+    "badgeStat": "1.5kWh X 2 · 117 km",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 282390,
+    "officialUrl": "https://ev.yamaha-motor-india.com/aeroxe.html",
+    "spin360": {
+      "folder": "/bikes_360/Aerox-E",
+      "frames": [
+        "/bikes_360/Aerox-E/01.webp",
+        "/bikes_360/Aerox-E/02.webp",
+        "/bikes_360/Aerox-E/03.webp",
+        "/bikes_360/Aerox-E/04.webp",
+        "/bikes_360/Aerox-E/05.webp",
+        "/bikes_360/Aerox-E/06.webp",
+        "/bikes_360/Aerox-E/07.webp",
+        "/bikes_360/Aerox-E/08.webp",
+        "/bikes_360/Aerox-E/09.webp",
+        "/bikes_360/Aerox-E/10.webp",
+        "/bikes_360/Aerox-E/11.webp",
+        "/bikes_360/Aerox-E/12.webp",
+        "/bikes_360/Aerox-E/13.webp",
+        "/bikes_360/Aerox-E/14.webp",
+        "/bikes_360/Aerox-E/15.webp",
+        "/bikes_360/Aerox-E/16.webp",
+        "/bikes_360/Aerox-E/17.webp",
+        "/bikes_360/Aerox-E/18.webp",
+        "/bikes_360/Aerox-E/19.webp",
+        "/bikes_360/Aerox-E/20.webp",
+        "/bikes_360/Aerox-E/21.webp",
+        "/bikes_360/Aerox-E/22.webp",
+        "/bikes_360/Aerox-E/23.webp",
+        "/bikes_360/Aerox-E/24.webp",
+        "/bikes_360/Aerox-E/25.webp",
+        "/bikes_360/Aerox-E/26.webp",
+        "/bikes_360/Aerox-E/27.webp",
+        "/bikes_360/Aerox-E/28.webp",
+        "/bikes_360/Aerox-E/29.webp",
+        "/bikes_360/Aerox-E/30.webp",
+        "/bikes_360/Aerox-E/31.webp",
+        "/bikes_360/Aerox-E/32.webp",
+        "/bikes_360/Aerox-E/33.webp",
+        "/bikes_360/Aerox-E/34.webp",
+        "/bikes_360/Aerox-E/35.webp",
+        "/bikes_360/Aerox-E/36.webp",
+        "/bikes_360/Aerox-E/37.webp",
+        "/bikes_360/Aerox-E/38.webp",
+        "/bikes_360/Aerox-E/39.webp",
+        "/bikes_360/Aerox-E/40.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Permanent Magnet Synchronous Motor(PMSM)",
+      "displacementCc": 0,
+      "maxPower": "9.4Kw",
+      "maxTorque": "48Nm",
+      "transmission": "Direct Drive Electric",
+      "kerbWeightKg": 139,
+      "fuelCapacityL": 0,
+      "abs": "Single channel",
+      "batteryCapacity": "1.5kWh X 2",
+      "range": "117Km(Indian Driving Cycle)",
+      "chargingTime": "3h 10mins(1pack)(0%-100%) 6h 20mins(2pack)(0%-100%)",
+      "topSpeed": "95.5km/hr(With Power + Boost mode) (Unladen)"
+    },
+    "specSections": [
+      {
+        "title": "Powerhouse",
+        "rows": [
+          {
+            "label": "Battery Capacity",
+            "value": "1.5kWh X 2"
+          },
+          {
+            "label": "Single Battery Functionality",
+            "value": "Yes"
+          },
+          {
+            "label": "Removable Battery",
+            "value": "Yes"
+          },
+          {
+            "label": "Charging Time",
+            "value": "3h 10mins(1pack)(0%-100%) 6h 20mins(2pack)(0%-100%)"
+          },
+          {
+            "label": "Range",
+            "value": "117Km(Indian Driving Cycle)"
+          },
+          {
+            "label": "Top Speed",
+            "value": "95.5km/hr(With Power + Boost mode) (Unladen)"
+          },
+          {
+            "label": "Max Torque",
+            "value": "48Nm"
+          },
+          {
+            "label": "Peak Power",
+            "value": "9.4Kw"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Tail Light / Flasher",
+            "value": "LED"
+          },
+          {
+            "label": "Riding Modes",
+            "value": "Economy / Standard / Power"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Wheelbase",
+            "value": "1360mm"
+          },
+          {
+            "label": "Kerb Weight",
+            "value": "139kg"
+          },
+          {
+            "label": "Tyre Size(Front)",
+            "value": "110/80-14 M/C 53 P"
+          },
+          {
+            "label": "Tyre Size(Rear)",
+            "value": "140/70-14 M/C 62 P"
+          },
+          {
+            "label": "Brake Type (Front)",
+            "value": "Disc"
+          },
+          {
+            "label": "Brake Type (Back)",
+            "value": "Disc"
+          },
+          {
+            "label": "Length",
+            "value": "1980mm"
+          },
+          {
+            "label": "Width",
+            "value": "700mm"
+          },
+          {
+            "label": "Height",
+            "value": "1150mm"
+          },
+          {
+            "label": "ABS",
+            "value": "Single channel"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "Bluetooth",
+            "value": "Y - Connect"
+          },
+          {
+            "label": "Motor Type",
+            "value": "Permanent Magnet Synchronous Motor(PMSM)"
+          },
+          {
+            "label": "Reverse Mode",
+            "value": "Yes"
+          },
+          {
+            "label": "Power Boost",
+            "value": "Yes"
+          },
+          {
+            "label": "Traction control system",
+            "value": "Equipped"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 86,
+      "torque": 96,
+      "agility": 90,
+      "tech": 95
+    },
+    "highlights": [
+      "Charges from 0-100% in 3h 10mins(1pack) and 6h 20mins(2pack).",
+      "Max Torque of 48Nm and peak power of 9.4Kw.",
+      "A sleek LED Headlight that cuts through the dark with a bold, aerodynamic design.",
+      "Seamlessly integrate convenience, security, and advanced technology for a smoother and more enjoyable journey. With flashing blinkers and buzzer sound, easily identify your Aerox-E in crowded areas with Answer-back.",
+      "Optimized power and energy, packed for hassle-free long riding.",
+      "For comfortable cruising through city streets.",
+      "For when you need that extra boost for your ride.",
+      "Rapid acceleration and strong pick up on all three ride modes."
+    ],
+    "colors": [
+      {
+        "name": "Racing Blue Electric",
+        "hex": "#0033FF",
+        "image": "/bikes/Aerox-E/aeroxe-3qtr.webp"
+      }
+    ]
+  },
+  {
+    "slug": "yamaha-ec-06",
+    "name": "Yamaha EC-06",
+    "code": "EC-06",
+    "tagline": "4 kWh Long-Range 169 km Urban Electric Mobility",
+    "overview": "Discover Yamaha EC-06 Electric Scooter 2026 with a powerful 4 kWh battery, 169 km range, modern design, smart features and performance for everyday electric mobility.",
+    "category": "Electric EV",
+    "sourceCategory": "EV",
+    "powertrain": "EV",
+    "badgeStat": "4kWh · 169 km",
+    "featured": true,
+    "heroFlagship": false,
+    "exShowroomPrice": 173610,
+    "officialUrl": "https://ev.yamaha-motor-india.com/ec06.html",
+    "spin360": {
+      "folder": "/bikes_360/EC-06",
+      "frames": [
+        "/bikes_360/EC-06/01.webp",
+        "/bikes_360/EC-06/02.webp",
+        "/bikes_360/EC-06/03.webp",
+        "/bikes_360/EC-06/04.webp",
+        "/bikes_360/EC-06/05.webp",
+        "/bikes_360/EC-06/06.webp",
+        "/bikes_360/EC-06/07.webp",
+        "/bikes_360/EC-06/08.webp",
+        "/bikes_360/EC-06/09.webp",
+        "/bikes_360/EC-06/10.webp",
+        "/bikes_360/EC-06/11.webp",
+        "/bikes_360/EC-06/12.webp",
+        "/bikes_360/EC-06/13.webp",
+        "/bikes_360/EC-06/14.webp",
+        "/bikes_360/EC-06/15.webp",
+        "/bikes_360/EC-06/16.webp",
+        "/bikes_360/EC-06/17.webp",
+        "/bikes_360/EC-06/18.webp",
+        "/bikes_360/EC-06/19.webp",
+        "/bikes_360/EC-06/20.webp",
+        "/bikes_360/EC-06/21.webp",
+        "/bikes_360/EC-06/22.webp",
+        "/bikes_360/EC-06/23.webp",
+        "/bikes_360/EC-06/24.webp",
+        "/bikes_360/EC-06/25.webp",
+        "/bikes_360/EC-06/26.webp",
+        "/bikes_360/EC-06/27.webp",
+        "/bikes_360/EC-06/28.webp",
+        "/bikes_360/EC-06/29.webp",
+        "/bikes_360/EC-06/30.webp",
+        "/bikes_360/EC-06/31.webp",
+        "/bikes_360/EC-06/32.webp",
+        "/bikes_360/EC-06/33.webp",
+        "/bikes_360/EC-06/34.webp",
+        "/bikes_360/EC-06/35.webp",
+        "/bikes_360/EC-06/36.webp",
+        "/bikes_360/EC-06/37.webp",
+        "/bikes_360/EC-06/38.webp",
+        "/bikes_360/EC-06/39.webp",
+        "/bikes_360/EC-06/40.webp",
+        "/bikes_360/EC-06/41.webp"
+      ]
+    },
+    "specs": {
+      "engine": "Interior Permanent Magnet Synchronous Motor(IPMSM)",
+      "displacementCc": 0,
+      "maxPower": "6.7Kw",
+      "maxTorque": "26Nm",
+      "transmission": "Direct Drive Electric",
+      "kerbWeightKg": 132,
+      "fuelCapacityL": 0,
+      "abs": "Combined Braking System(CBS) - Equipped",
+      "batteryCapacity": "4kWh",
+      "range": "169km(Indian Driving Cycle)",
+      "chargingTime": "10 hours (0%-100%) 8 hours (0%-80%)",
+      "topSpeed": "79km/hr"
+    },
+    "specSections": [
+      {
+        "title": "Powerhouse",
+        "rows": [
+          {
+            "label": "Battery Capacity",
+            "value": "4kWh"
+          },
+          {
+            "label": "Charging Time",
+            "value": "10 hours (0%-100%) 8 hours (0%-80%)"
+          },
+          {
+            "label": "Range",
+            "value": "169km(Indian Driving Cycle)"
+          },
+          {
+            "label": "Top Speed",
+            "value": "79km/hr"
+          },
+          {
+            "label": "Max Torque",
+            "value": "26Nm"
+          },
+          {
+            "label": "Peak Power",
+            "value": "6.7Kw"
+          },
+          {
+            "label": "Headlight",
+            "value": "LED"
+          },
+          {
+            "label": "Riding Modes",
+            "value": "Economic/Standard/Power"
+          }
+        ]
+      },
+      {
+        "title": "Dimensions",
+        "rows": [
+          {
+            "label": "Wheelbase",
+            "value": "1354mm"
+          },
+          {
+            "label": "Ground Clearance",
+            "value": "145mm"
+          },
+          {
+            "label": "Kerb Weight",
+            "value": "132kg"
+          },
+          {
+            "label": "Tyre Size (Front)",
+            "value": "110/80 14"
+          },
+          {
+            "label": "Tyre Size (Rear)",
+            "value": "120/70 14"
+          },
+          {
+            "label": "Brake Type (Front) (Disc)",
+            "value": "200mm"
+          },
+          {
+            "label": "Brake Type (Back) (Disc)",
+            "value": "200mm"
+          }
+        ]
+      },
+      {
+        "title": "Features & Electronics",
+        "rows": [
+          {
+            "label": "App",
+            "value": "Y-Connect R"
+          },
+          {
+            "label": "Motor Type",
+            "value": "Interior Permanent Magnet Synchronous Motor(IPMSM)"
+          },
+          {
+            "label": "Battery Type",
+            "value": "Lithium Ion (NMC)"
+          },
+          {
+            "label": "Water & Dust Resistance",
+            "value": "IP67 rating for Motor and Battery IP65 rating for other electronics (IP- Ingress Protection)"
+          },
+          {
+            "label": "Front Suspension Type",
+            "value": "Telescopic suspension with Hydraulic Dampers"
+          },
+          {
+            "label": "Rear Suspension Type",
+            "value": "Coil Spring with Hydraulic Dampers"
+          },
+          {
+            "label": "Braking",
+            "value": "Combined Braking System(CBS) - Equipped"
+          },
+          {
+            "label": "Length",
+            "value": "1995mm"
+          },
+          {
+            "label": "Width",
+            "value": "765mm"
+          },
+          {
+            "label": "Height",
+            "value": "1153mm"
+          },
+          {
+            "label": "Under-Seat Storage",
+            "value": "24.5L"
+          }
+        ]
+      }
+    ],
+    "telemetry": {
+      "power": 76,
+      "torque": 90,
+      "agility": 91,
+      "tech": 92
+    },
+    "highlights": [
+      "4kWh capacity with range of 169km (Indian Driving Cycle). Charges from 0-80% in 8 hours and 0-100% in 10 hours.",
+      "Max Torque of 26Nm and peak power of 6.7Kw.",
+      "Keep the spotlight on with the stunning LED headlight that offers increased brightness and maximum style.",
+      "Optimized power and energy, packed for hassle-free long riding.",
+      "For comfortable cruising through city streets.",
+      "For when you need that extra boost for your ride.",
+      "Style meets comfort with a plush, long seat that provides ample space and support for both the rider and pillion.",
+      "The massive 24.5L under-seat storage comfortably holds your helmet and other essentials."
+    ],
+    "colors": [
+      {
+        "name": "Electric Metallic Silver",
+        "hex": "#94A3B8",
+        "image": "/bikes/EC-06/ec06-3qtr.webp"
+      }
+    ]
+  }
+]

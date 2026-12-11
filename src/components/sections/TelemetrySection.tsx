@@ -4,6 +4,15 @@ import { useEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { Cpu, Flame, Wind, Disc } from "lucide-react";
+import {
+  Card,
+  CardAction,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -105,42 +114,45 @@ export default function TelemetrySection() {
           {TELEMETRY_PILLARS.map((item) => {
             const Icon = item.icon;
             return (
-              <div
+              <Card
                 key={item.title}
-                className="telemetry-card glass-hud flex flex-col justify-between rounded-2xl p-6 transition hover:border-[var(--border-active)]"
+                className="telemetry-card h-full justify-between [--card-spacing:--spacing(5)] transition-colors hover:ring-[var(--border-active)]"
               >
-                <div>
-                  <div className="flex items-center justify-between">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border-hud)] bg-[var(--bg-surface)] text-[var(--text-primary)]">
-                      <Icon className="h-5 w-5" />
-                    </div>
+                <CardHeader>
+                  <div className="mb-2 flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] text-[var(--text-primary)]">
+                    <Icon className="h-5 w-5" />
+                  </div>
+                  <CardAction>
                     <span className="font-mono text-[11px] text-[var(--text-secondary)]">
                       {item.metric}
                     </span>
-                  </div>
-                  <h3 className="mt-5 font-condensed text-xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
+                  </CardAction>
+                  <CardTitle className="font-condensed text-xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
                     {item.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
-                    {item.description}
-                  </p>
-                </div>
+                  </CardTitle>
+                </CardHeader>
 
-                <div className="mt-6">
+                <CardContent className="mb-auto">
+                  <CardDescription className="text-sm leading-relaxed">
+                    {item.description}
+                  </CardDescription>
+                </CardContent>
+
+                <CardFooter className="flex-col items-stretch gap-1.5 border-[var(--border-hud)]">
                   <div className="flex items-center justify-between font-mono text-[11px] text-[var(--text-muted)]">
                     <span>Index</span>
                     <span className="text-[var(--text-primary)]">
                       {item.score}/100
                     </span>
                   </div>
-                  <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-[var(--border-hud)]">
+                  <div className="h-1 w-full overflow-hidden rounded-full bg-[var(--border-hud)]">
                     <div
                       className="telemetry-bar-fill h-full rounded-full bg-gradient-to-r from-[#0033FF] to-[#60A5FA]"
                       style={{ width: `${item.score}%` }}
                     />
                   </div>
-                </div>
-              </div>
+                </CardFooter>
+              </Card>
             );
           })}
         </div>

@@ -2,8 +2,19 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, Zap } from "lucide-react";
 import { type BikeModel } from "@/data/bikes";
+import { useTheme } from "@/components/layout/ThemeContext";
+import StarBorder from "@/components/ui/StarBorder";
+import {
+  Card,
+  CardAction,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import BikeStageImage from "./BikeStageImage";
 
 interface BikeCardProps {
@@ -11,49 +22,49 @@ interface BikeCardProps {
 }
 
 export default function BikeCard({ bike }: BikeCardProps) {
+  const { theme } = useTheme();
   const [colorIdx, setColorIdx] = useState(0);
   const activeColor = bike.colors[colorIdx] ?? bike.colors[0];
   const podiumHref = `/bikes/${bike.slug}?color=${encodeURIComponent(
     activeColor.name
   )}`;
+  const isEv = bike.powertrain === "EV";
 
   return (
-    <article className="glass-hud group flex flex-col justify-between rounded-2xl p-5 transition duration-300 hover:border-[var(--border-active)]">
-      <div>
-        {/* Top Row: Category & Displacement */}
-        <div className="flex items-center justify-between text-xs">
-          <span className="font-mono text-[11px] tracking-wider text-[var(--text-secondary)] uppercase">
-            {bike.category}
-          </span>
-          <span className="font-mono text-[11px] text-[var(--text-muted)]">
-            {bike.specs.displacementCc} cc
-          </span>
-        </div>
+    <Card className="group/bike h-full justify-between pt-0 [--card-spacing:--spacing(5)] transition-all duration-200 hover:ring-[var(--border-active)]">
+      {/* Top Edge-to-Edge Bike Visual -> Podium Page */}
+      <Link
+        href={podiumHref}
+        aria-label={`Open ${bike.name} in ${activeColor.name} on the 3D Podium`}
+        className="relative block aspect-[16/10] w-full overflow-hidden border-b border-[var(--border-hud)] bg-[var(--bg-obsidian)]/60 p-3 transition-transform duration-300 group-hover/bike:scale-[1.01]"
+      >
+        <BikeStageImage bike={bike} color={activeColor} />
+      </Link>
 
-        {/* Clickable Bike Visual -> Podium Page */}
-        <Link
-          href={podiumHref}
-          className="mt-3 block aspect-[16/10] w-full transition-transform duration-300 group-hover:scale-[1.02]"
-        >
-          <BikeStageImage bike={bike} color={activeColor} />
-        </Link>
-
-        {/* Title (no price shown) */}
-        <div className="mt-4">
-          <Link
-            href={podiumHref}
-            className="font-condensed text-2xl font-bold tracking-wide text-[var(--text-primary)] uppercase transition hover:opacity-80"
-          >
+      <CardHeader>
+        <CardTitle className="font-condensed text-2xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
+          <Link href={podiumHref} className="transition hover:opacity-80">
             {bike.name}
           </Link>
-          <p className="mt-1 text-xs text-[var(--text-secondary)]">
-            {bike.tagline}
-          </p>
-        </div>
+        </CardTitle>
+        <CardDescription className="line-clamp-2 text-xs">
+          {bike.tagline}
+        </CardDescription>
+        <CardAction>
+          <span
+            className={`inline-flex items-center gap-1 rounded-full border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-2.5 py-1 font-mono text-[10px] ${
+              isEv ? "text-[var(--yamaha-blue)]" : "text-[var(--text-secondary)]"
+            }`}
+          >
+            {isEv ? <Zap className="h-3 w-3" aria-hidden="true" /> : null}
+            {bike.badgeStat}
+          </span>
+        </CardAction>
+      </CardHeader>
 
-        {/* Color Swatches */}
-        <div className="mt-4 flex items-center justify-between border-t border-[var(--border-hud)] pt-3.5">
-          <div className="flex items-center gap-2">
+      <CardContent className="mt-auto">
+        <div className="flex items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             {bike.colors.map((c, idx) => (
               <button
                 key={c.name}
@@ -70,22 +81,35 @@ export default function BikeCard({ bike }: BikeCardProps) {
               />
             ))}
           </div>
-          <span className="truncate pl-2 font-mono text-[11px] text-[var(--text-secondary)]">
-            {activeColor.name}
+          <span className="shrink-0 font-mono text-[10px] text-[var(--text-muted)]">
+            {bike.colors.length}{" "}
+            {bike.colors.length === 1 ? "finish" : "finishes"}
           </span>
         </div>
-      </div>
+        <p className="mt-2 truncate font-mono text-[11px] text-[var(--text-secondary)]">
+          {activeColor.name}
+        </p>
+      </CardContent>
 
-      {/* Action */}
-      <div className="mt-5">
-        <Link
+      <CardFooter className="border-[var(--border-hud)]">
+        <StarBorder
+          as={Link}
           href={podiumHref}
-          className="btn-editorial inline-flex w-full items-center justify-center gap-1.5 rounded-lg py-2.5 text-xs font-semibold uppercase tracking-wider"
+          theme={theme}
+          color="#3b82f6"
+          trailColor="#0033ff"
+          duration={4.2}
+          thickness={1.15}
+          radius={10}
+          glow={0.55}
+          hover="lap"
+          clickPulse
+          className="w-full py-2.5 text-xs font-semibold uppercase tracking-wider"
         >
           Enter Podium
           <ArrowUpRight className="h-3.5 w-3.5" />
-        </Link>
-      </div>
-    </article>
+        </StarBorder>
+      </CardFooter>
+    </Card>
   );
 }

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Mail, MapPin, Phone, Clock } from "lucide-react";
+import { Mail, MapPin, Phone, Clock, ExternalLink } from "lucide-react";
 import { SHOWROOM } from "@/config/showroom";
 
 export default function Footer() {
@@ -11,7 +11,7 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand */}
-          <div className="md:col-span-5">
+          <div className="md:col-span-4">
             <div>
               <p className="font-condensed text-2xl font-bold tracking-[0.2em] text-[var(--text-primary)] uppercase">
                 SRM MOTORS
@@ -65,10 +65,10 @@ export default function Footer() {
             </p>
           </div>
 
-          {/* Hours */}
-          <div className="space-y-3 md:col-span-3">
+          {/* Hours + Compact Location Map */}
+          <div className="space-y-4 md:col-span-4">
             <h3 className="font-condensed text-base font-bold tracking-wider text-[var(--text-primary)] uppercase">
-              Opening Hours
+              Opening Hours & Location
             </h3>
             <ul className="space-y-2 text-sm">
               {SHOWROOM.hours.map((h) => (
@@ -83,6 +83,25 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+
+            <div className="overflow-hidden rounded-xl border border-[var(--border-hud)] bg-[var(--bg-surface)]">
+              <iframe
+                title="SRM Motors Sendurai Location Map"
+                src={SHOWROOM.location.embedMapUrl}
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                className="h-36 w-full border-0"
+              />
+              <a
+                href={SHOWROOM.location.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center justify-between border-t border-[var(--border-hud)] px-3 py-2 font-mono text-[11px] text-[var(--text-secondary)] transition hover:text-[var(--text-primary)]"
+              >
+                <span>Open in Google Maps</span>
+                <ExternalLink className="h-3 w-3" />
+              </a>
+            </div>
           </div>
         </div>
 
@@ -108,7 +127,7 @@ export default function Footer() {
               href="/#quote"
               className="transition hover:text-[var(--text-primary)]"
             >
-              Request Quote
+              Contact Us
             </Link>
           </div>
         </div>

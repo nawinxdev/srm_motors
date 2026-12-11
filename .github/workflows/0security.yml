@@ -1,0 +1,64 @@
+# Static SAST (foxguard) + Dependency SBOM / OSV + Agent Config checks via 0sec-labs/0security
+# No LLM API key required.
+name: 0security Static & SBOM Scan
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: 0security-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  static-and-sbom:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ZERO_SECURITY_VERSION: "v0.49.0"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install and verify 0security + foxguard binaries
+        run: |
+          mkdir -p "$HOME/.0/bin"
+          BASE="https://github.com/0sec-labs/0security/releases/download/${ZERO_SECURITY_VERSION}"
+          curl -fsSL "$BASE/checksums.txt" -o /tmp/0sec-checksums.txt
+          curl -fsSL "$BASE/0security-linux-x64" -o /tmp/0security-linux-x64
+          curl -fsSL "$BASE/foxguard-linux-x64" -o /tmp/foxguard-linux-x64
+          (cd /tmp && sha256sum --ignore-missing -c /tmp/0sec-checksums.txt)
+          install -m 0755 /tmp/0security-linux-x64 "$HOME/.0/bin/0security"
+          install -m 0755 /tmp/foxguard-linux-x64 "$HOME/.0/bin/foxguard"
+          echo "$HOME/.0/bin" >> "$GITHUB_PATH"
+
+      - name: Run foxguard static SAST scan (app code)
+        run: |
+          foxguard . \
+            --severity high \
+            --show-confidence \
+            --explain \
+            --exclude .agents \
+            --exclude .next \
+            --exclude node_modules \
+            --exclude public \
+            --exclude bikes \
+            --exclude bikes_360 \
+            --exclude bikes_new \
+            --exclude hero_section_video
+
+      - name: Generate CycloneDX SBOM & check OSV advisories
+        run: |
+          0security sbom generate . -o sbom.cdx.json
+          0security sbom check sbom.cdx.json
+
+      - name: Scan AI/agent configuration files
+        run: |
+          0security sbom agent-config .

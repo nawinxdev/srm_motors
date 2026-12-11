@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, ChevronLeft, ChevronRight } from "lucide-react";
 import { getHeroBikes } from "@/data/bikes";
 import { useTheme } from "@/components/layout/ThemeContext";
 
@@ -25,8 +25,9 @@ export default function HeroSection() {
   const activeColor = activeBike.colors[colorIndex] ?? activeBike.colors[0];
 
   const handleSelectBike = (idx: number) => {
-    setBikeIndex(idx);
-    setColorIndex(idx === 0 ? blackIdx : 0);
+    const wrapped = ((idx % heroBikes.length) + heroBikes.length) % heroBikes.length;
+    setBikeIndex(wrapped);
+    setColorIndex(wrapped === 0 ? blackIdx : 0);
   };
 
   const podiumHref = `/bikes/${activeBike.slug}?color=${encodeURIComponent(
@@ -155,33 +156,54 @@ export default function HeroSection() {
           </div>
         </div>
 
-        {/* BOTTOM-LEFT: Minimal Vertical Slide Dots */}
-        <div className="flex items-center justify-between pt-2">
-          <div
-            className="flex flex-col items-center gap-2"
-            role="tablist"
-            aria-label="Featured models"
-          >
-            {heroBikes.map((bike, idx) => {
-              const active = idx === bikeIndex;
-              return (
-                <button
-                  key={bike.slug}
-                  type="button"
-                  role="tab"
-                  aria-selected={active}
-                  aria-label={`Show ${bike.name}`}
-                  title={bike.name}
-                  onClick={() => handleSelectBike(idx)}
-                  className={`w-1.5 rounded-full transition-all ${
-                    active
-                      ? "h-5 bg-[var(--text-primary)]"
-                      : "h-1.5 bg-[var(--text-muted)] hover:bg-[var(--text-secondary)]"
-                  }`}
-                />
-              );
-            })}
+        {/* BOTTOM BAR: Clean Thumb-Friendly Bike Switcher (Mobile + Desktop) */}
+        <div className="flex flex-wrap items-center justify-between gap-3 pt-4">
+          <div className="flex items-center gap-2">
+            <button
+              type="button"
+              onClick={() => handleSelectBike(bikeIndex - 1)}
+              aria-label="Previous flagship model"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-hud)] bg-[var(--bg-glass)] text-[var(--text-primary)] transition hover:border-[var(--border-active)] active:scale-95"
+            >
+              <ChevronLeft className="h-4 w-4" />
+            </button>
+
+            <div
+              className="inline-flex items-center rounded-full border border-[var(--border-hud)] bg-[var(--bg-glass)] p-1"
+              role="tablist"
+              aria-label="Featured models"
+            >
+              {heroBikes.map((bike, idx) => {
+                const active = idx === bikeIndex;
+                return (
+                  <button
+                    key={bike.slug}
+                    type="button"
+                    role="tab"
+                    aria-selected={active}
+                    onClick={() => handleSelectBike(idx)}
+                    className={`rounded-full px-3.5 py-1.5 font-mono text-[11px] font-semibold tracking-wider uppercase transition ${
+                      active
+                        ? "bg-[var(--yamaha-blue)] text-white shadow-[0_0_14px_rgba(37,99,235,0.45)]"
+                        : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+                    }`}
+                  >
+                    {bike.code.replace("YZF-", "")}
+                  </button>
+                );
+              })}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => handleSelectBike(bikeIndex + 1)}
+              aria-label="Next flagship model"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[var(--border-hud)] bg-[var(--bg-glass)] text-[var(--text-primary)] transition hover:border-[var(--border-active)] active:scale-95"
+            >
+              <ChevronRight className="h-4 w-4" />
+            </button>
           </div>
+
           <span className="font-mono text-[11px] tracking-widest text-[var(--text-muted)] uppercase">
             {activeBike.name}
           </span>

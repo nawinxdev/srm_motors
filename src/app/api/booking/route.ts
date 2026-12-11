@@ -1,15 +1,16 @@
+import { randomInt } from "node:crypto";
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getMailConfig, isMailConfigured } from "@/config/mail";
 
 const bookingSchema = z.object({
   type: z.enum(["test-ride", "service"]),
-  name: z.string().trim().min(2, "Please enter your full name"),
-  email: z.string().trim().email("Please enter a valid email address"),
-  phone: z.string().trim().min(8, "Please enter a valid mobile number"),
-  bikeModel: z.string().trim().min(1, "Please select a bike model"),
-  colorOrPackage: z.string().trim().optional(),
-  preferredDate: z.string().trim().min(1, "Please choose a preferred date"),
+  name: z.string().trim().min(2, "Please enter your full name").max(120),
+  email: z.string().trim().email("Please enter a valid email address").max(254),
+  phone: z.string().trim().min(8, "Please enter a valid mobile number").max(30),
+  bikeModel: z.string().trim().min(1, "Please select a bike model").max(100),
+  colorOrPackage: z.string().trim().max(100).optional(),
+  preferredDate: z.string().trim().min(1, "Please choose a preferred date").max(40),
   notes: z.string().trim().max(500).optional(),
 });
 
@@ -30,16 +31,17 @@ export async function POST(request: Request) {
 
     const data = parsed.data;
     const prefix = data.type === "test-ride" ? "SRM-TR" : "SRM-SV";
-    const referenceId = `${prefix}-${Math.floor(1000 + Math.random() * 9000)}`;
+    const referenceId = `${prefix}-${randomInt(1000, 10000)}`;
 
     const mailCfg = getMailConfig();
     const recipientEmail =
       data.type === "test-ride" ? mailCfg.toSales : mailCfg.toService;
 
+    const safeBikeModel = data.bikeModel.replace(/[\r\n]+/g, " ");
     const subject =
       data.type === "test-ride"
-        ? `[${referenceId}] Test Ride Request — ${data.bikeModel}`
-        : `[${referenceId}] Service Booking — ${data.bikeModel}`;
+        ? `[${referenceId}] Test Ride Request — ${safeBikeModel}`
+        : `[${referenceId}] Service Booking — ${safeBikeModel}`;
 
     const textBody = [
       `Reference ID: ${referenceId}`,

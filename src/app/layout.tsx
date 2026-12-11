@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SHOWROOM } from "@/config/showroom";
 import SmoothScroll from "@/components/layout/SmoothScroll";
 import { BookingProvider } from "@/components/modals/BookingContext";
+import { ContactModalProvider } from "@/components/modals/ContactModalContext";
 import { ThemeProvider } from "@/components/layout/ThemeContext";
 import "./globals.css";
 
@@ -35,7 +36,9 @@ export default function RootLayout({
       <body className="min-h-screen bg-[var(--bg-obsidian)] text-[var(--text-primary)] antialiased selection:bg-[#0033FF] selection:text-white">
         <ThemeProvider>
           <BookingProvider>
-            <SmoothScroll>{children}</SmoothScroll>
+            <ContactModalProvider>
+              <SmoothScroll>{children}</SmoothScroll>
+            </ContactModalProvider>
           </BookingProvider>
         </ThemeProvider>
       </body>

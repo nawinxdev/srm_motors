@@ -34,6 +34,7 @@ export interface StaggeredMenuProps {
   className?: string;
   brandSlot?: ReactNode;
   headerRightSlot?: ReactNode;
+  menuDangleSlot?: ReactNode;
   panelBg?: string;
   panelFg?: string;
   accentColor?: string;
@@ -51,6 +52,7 @@ export const StaggeredMenu = ({
   className,
   brandSlot,
   headerRightSlot,
+  menuDangleSlot,
   panelBg = "#101217",
   panelFg = "#f4f7fc",
   accentColor = "#60a5fa",
@@ -300,26 +302,33 @@ export const StaggeredMenu = ({
 
         <div className="sm-header-actions">
           {headerRightSlot}
-          <button
-            ref={toggleBtnRef}
-            className="sm-toggle"
-            aria-label={open ? "Close menu" : "Open menu"}
-            aria-expanded={open}
-            aria-controls="staggered-menu-panel"
-            onClick={toggleMenu}
-            type="button"
-          >
-            <span className="sm-toggle-textWrap" aria-hidden="true">
-              <span ref={textInnerRef} className="sm-toggle-textInner">
-                <span className="sm-toggle-line">Menu</span>
-                <span className="sm-toggle-line">Close</span>
+          <div className="relative inline-flex flex-col items-end">
+            <button
+              ref={toggleBtnRef}
+              className="sm-toggle"
+              aria-label={open ? "Close menu" : "Open menu"}
+              aria-expanded={open}
+              aria-controls="staggered-menu-panel"
+              onClick={toggleMenu}
+              type="button"
+            >
+              <span className="sm-toggle-textWrap" aria-hidden="true">
+                <span ref={textInnerRef} className="sm-toggle-textInner">
+                  <span className="sm-toggle-line">Menu</span>
+                  <span className="sm-toggle-line">Close</span>
+                </span>
               </span>
-            </span>
-            <span ref={iconRef} className="sm-icon" aria-hidden="true">
-              <span ref={plusHRef} className="sm-icon-line" />
-              <span ref={plusVRef} className="sm-icon-line" />
-            </span>
-          </button>
+              <span ref={iconRef} className="sm-icon" aria-hidden="true">
+                <span ref={plusHRef} className="sm-icon-line" />
+                <span ref={plusVRef} className="sm-icon-line" />
+              </span>
+            </button>
+            {menuDangleSlot && !open ? (
+              <div className="pointer-events-auto absolute top-full right-0.5 pt-0.5">
+                {menuDangleSlot}
+              </div>
+            ) : null}
+          </div>
         </div>
       </header>
 

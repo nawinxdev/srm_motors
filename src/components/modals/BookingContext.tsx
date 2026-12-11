@@ -10,6 +10,9 @@ import {
 import { X, CheckCircle2, Mail, Wrench } from "lucide-react";
 import { BIKES } from "@/data/bikes";
 import { buildMailtoUrl } from "@/config/mail";
+import { useTheme } from "@/components/layout/ThemeContext";
+import StarBorder from "@/components/ui/StarBorder";
+import { Card, CardContent } from "@/components/ui/card";
 
 interface BookingContextValue {
   openService: (packageName?: string) => void;
@@ -32,6 +35,7 @@ interface ConfirmationState {
 }
 
 export function BookingProvider({ children }: { children: React.ReactNode }) {
+  const { theme } = useTheme();
   const [open, setOpen] = useState(false);
   const [bikeModel, setBikeModel] = useState(BIKES[0].name);
   const [servicePackage, setServicePackage] = useState(
@@ -128,32 +132,44 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
 
             {confirmation ? (
               <div className="mt-8 space-y-6">
-                <div className="glass-hud rounded-2xl p-6 text-center">
-                  <CheckCircle2 className="mx-auto h-10 w-10 text-[var(--text-primary)]" />
-                  <h3 className="mt-4 font-condensed text-2xl font-bold text-[var(--text-primary)] uppercase">
-                    Service Request Registered
-                  </h3>
-                  <p className="mt-1 font-mono text-sm text-[var(--text-secondary)]">
-                    Ref: {confirmation.referenceId}
-                  </p>
-                  <p className="mt-3 text-sm text-[var(--text-secondary)]">
-                    {confirmation.mailDelivered
-                      ? "Your request has been emailed directly to the SRM Motors service desk."
-                      : "Mail credentials are not yet configured on the server. Use the button below to open your email app with all details pre-filled."}
-                  </p>
-                </div>
+                <Card className="[--card-spacing:--spacing(6)]">
+                  <CardContent className="text-center">
+                    <CheckCircle2 className="mx-auto h-10 w-10 text-[var(--text-primary)]" />
+                    <h3 className="mt-4 font-condensed text-2xl font-bold text-[var(--text-primary)] uppercase">
+                      Service Request Registered
+                    </h3>
+                    <p className="mt-1 font-mono text-sm text-[var(--text-secondary)]">
+                      Ref: {confirmation.referenceId}
+                    </p>
+                    <p className="mt-3 text-sm text-[var(--text-secondary)]">
+                      {confirmation.mailDelivered
+                        ? "Your request has been emailed directly to the SRM Motors service desk."
+                        : "Mail credentials are not yet configured on the server. Use the button below to open your email app with all details pre-filled."}
+                    </p>
+                  </CardContent>
+                </Card>
 
-                <a
+                <StarBorder
+                  as="a"
                   href={buildMailtoUrl({
                     to: confirmation.recipientEmail,
                     subject: confirmation.subject,
                     body: confirmation.textBody,
                   })}
-                  className="btn-editorial inline-flex w-full items-center justify-center gap-2 rounded-lg py-3.5 text-xs font-semibold uppercase tracking-wider"
+                  theme={theme}
+                  color="#3b82f6"
+                  trailColor="#0033ff"
+                  duration={4}
+                  thickness={1.25}
+                  radius={10}
+                  glow={0.65}
+                  hover="lap"
+                  clickPulse
+                  className="w-full text-xs font-semibold uppercase tracking-wider"
                 >
                   <Mail className="h-4 w-4" />
                   Send via Email App
-                </a>
+                </StarBorder>
 
                 <button
                   type="button"
@@ -269,14 +285,23 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                   </p>
                 )}
 
-                <button
+                <StarBorder
                   type="submit"
                   disabled={submitting}
-                  className="btn-editorial mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg py-3.5 text-xs font-semibold uppercase tracking-wider disabled:opacity-60"
+                  theme={theme}
+                  color="#3b82f6"
+                  trailColor="#0033ff"
+                  duration={4}
+                  thickness={1.25}
+                  radius={10}
+                  glow={0.65}
+                  hover="lap"
+                  clickPulse
+                  className="mt-2 w-full text-xs font-semibold uppercase tracking-wider"
                 >
                   <Mail className="h-4 w-4" />
                   {submitting ? "Submitting..." : "Confirm Service Slot"}
-                </button>
+                </StarBorder>
               </form>
             )}
           </div>

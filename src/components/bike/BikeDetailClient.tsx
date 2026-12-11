@@ -1,24 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  ArrowLeft,
-  Box,
-  CheckCircle2,
-  Compass,
-  Gauge,
-  Image as ImageIcon,
-  Layers,
-  Mail,
-  Pause,
-  Play,
-  RotateCcw,
-  SkipForward,
-} from "lucide-react";
+import { ArrowLeft, CheckCircle2, Gauge, Mail } from "lucide-react";
 import { type BikeModel } from "@/data/bikes";
 import BikeStageImage from "@/components/bike/BikeStageImage";
 import { useTheme } from "@/components/layout/ThemeContext";
@@ -36,72 +22,6 @@ const ShowroomStage = dynamic(
   }
 );
 
-interface BikePartHotspot {
-  id: string;
-  label: string;
-  spec: string;
-  detail: string;
-  x: number;
-  y: number;
-}
-
-const BIKE_PARTS: BikePartHotspot[] = [
-  {
-    id: "headlamp",
-    label: "Bi-LED Aero Headlamp",
-    spec: "Class-D Twin DRL",
-    detail:
-      "Central projector LED integrated inside an aerodynamic front cowl intake for sharp night visibility.",
-    x: 73,
-    y: 35,
-  },
-  {
-    id: "cockpit",
-    label: "Y-Connect TFT Cockpit",
-    spec: "Track & Street Modes",
-    detail:
-      "Full-color digital instrument cluster with lap timer, gear-shift indicator, and Bluetooth alerts.",
-    x: 64,
-    y: 23,
-  },
-  {
-    id: "forks",
-    label: "Inverted USD Forks",
-    spec: "37mm Gold Anodized",
-    detail:
-      "High-rigidity upside-down front suspension calibrated for precise cornering feedback under hard braking.",
-    x: 69,
-    y: 52,
-  },
-  {
-    id: "engine",
-    label: "Liquid-Cooled Powerplant",
-    spec: "High-Revving Performance",
-    detail:
-      "Precision-balanced engine paired with an Assist & Slipper clutch for smooth, responsive gear shifts.",
-    x: 49,
-    y: 57,
-  },
-  {
-    id: "exhaust",
-    label: "Sculpted Racing Exhaust",
-    spec: "Mass-Centralized Muffler",
-    detail:
-      "Upswept acoustic chamber engineered to keep weight centered and deliver a crisp supersport note.",
-    x: 34,
-    y: 66,
-  },
-  {
-    id: "brakes",
-    label: "Dual-Channel ABS & Discs",
-    spec: "Active Traction Control",
-    detail:
-      "Ventilated brake discs paired with switchable Traction Control for confident stopping in all conditions.",
-    x: 72,
-    y: 74,
-  },
-];
-
 interface BikeDetailClientProps {
   bike: BikeModel;
 }
@@ -112,24 +32,6 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
   const initialColorParam = searchParams.get("color");
 
   const [colorIdx, setColorIdx] = useState(0);
-  const [viewMode, setViewMode] = useState<"photo" | "3d">("photo");
-
-  // Smooth 360° orbit state (Photo mode)
-  const [orbitDeg, setOrbitDeg] = useState(0);
-  const [autoSpin, setAutoSpin] = useState(true);
-  const [isDragging, setIsDragging] = useState(false);
-
-  // Slow Guided Parts Tour (Photo mode) + 3D Physical Explode (3D mode)
-  const [tourActive, setTourActive] = useState(false);
-  const [tourPaused, setTourPaused] = useState(false);
-  const [activePartIndex, setActivePartIndex] = useState(0);
-  const [exploded3D, setExploded3D] = useState(false);
-
-  const dragStartRef = useRef<{
-    x: number;
-    startDeg: number;
-    moved: boolean;
-  } | null>(null);
 
   useEffect(() => {
     if (!initialColorParam) return;
@@ -139,100 +41,7 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
     if (match >= 0) setColorIdx(match);
   }, [initialColorParam, bike.colors]);
 
-  // Smooth continuous 360° auto-orbit in Photo mode (pauses on drag or during Parts Tour)
-  useEffect(() => {
-    if (viewMode !== "photo" || !autoSpin || isDragging || tourActive) return;
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-
-    let rafId = 0;
-    let last = performance.now();
-    const tick = (now: number) => {
-      const dt = Math.min((now - last) / 1000, 0.05);
-      last = now;
-      setOrbitDeg((prev) => (prev + dt * 14) % 360);
-      rafId = requestAnimationFrame(tick);
-    };
-    rafId = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(rafId);
-  }, [viewMode, autoSpin, isDragging, tourActive]);
-
-  // Slow sequential Guided Parts Tour timer (~2.8s per part)
-  useEffect(() => {
-    if (viewMode !== "photo" || !tourActive || tourPaused) return;
-    const timer = setInterval(() => {
-      setActivePartIndex((prev) => (prev + 1) % BIKE_PARTS.length);
-    }, 2800);
-    return () => clearInterval(timer);
-  }, [viewMode, tourActive, tourPaused]);
-
   const activeColor = bike.colors[colorIdx] ?? bike.colors[0];
-  const activePart = tourActive ? BIKE_PARTS[activePartIndex] : null;
-
-  const startPartsTour = () => {
-    setAutoSpin(false);
-    setOrbitDeg(0);
-    setActivePartIndex(0);
-    setTourPaused(false);
-    setTourActive(true);
-  };
-
-  const handleReset = () => {
-    setTourActive(false);
-    setTourPaused(false);
-    setActivePartIndex(0);
-    setExploded3D(false);
-    setOrbitDeg(0);
-    setAutoSpin(true);
-  };
-
-  // Pointer drag vs click on the Photo Podium bike
-  const onPointerDown = (e: React.PointerEvent<HTMLDivElement>) => {
-    if (viewMode !== "photo") return;
-    setIsDragging(true);
-    setAutoSpin(false);
-    dragStartRef.current = {
-      x: e.clientX,
-      startDeg: orbitDeg,
-      moved: false,
-    };
-    e.currentTarget.setPointerCapture(e.pointerId);
-  };
-
-  const onPointerMove = (e: React.PointerEvent<HTMLDivElement>) => {
-    if (!isDragging || !dragStartRef.current) return;
-    const dx = e.clientX - dragStartRef.current.x;
-    if (Math.abs(dx) > 6) {
-      dragStartRef.current.moved = true;
-      if (tourActive) setTourActive(false);
-      setOrbitDeg((dragStartRef.current.startDeg + dx * 0.55 + 360) % 360);
-    }
-  };
-
-  const onPointerUp = () => {
-    if (!dragStartRef.current) return;
-    const wasClick = !dragStartRef.current.moved;
-    setIsDragging(false);
-    dragStartRef.current = null;
-
-    if (wasClick) {
-      if (tourActive) {
-        setActivePartIndex((prev) => (prev + 1) % BIKE_PARTS.length);
-      } else {
-        startPartsTour();
-      }
-    }
-  };
-
-  // Smooth 360° turntable transform in Photo mode
-  const rad = (orbitDeg * Math.PI) / 180;
-  const yawTilt = Math.sin(rad) * 24;
-  const flipScaleX = Math.cos(rad) < -0.15 ? -1 : 1;
-  const depthScale = 1 - Math.abs(Math.sin(rad)) * 0.06;
-
-  // Slow zoom & pan onto the currently highlighted part during Parts Tour
-  const partZoomX = activePart ? (50 - activePart.x) * 0.42 : 0;
-  const partZoomY = activePart ? (50 - activePart.y) * 0.42 : 0;
-  const stageScale = activePart ? 1.24 : depthScale;
 
   const telemetryRows = [
     { label: "Power Delivery", value: bike.telemetry.power },
@@ -254,31 +63,23 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
 
   return (
     <div className="bg-[var(--bg-obsidian)] transition-colors duration-300">
-      {/* EDITORIAL MONOCHROME 3D BLENDER PODIUM */}
-      <section className="relative flex min-h-[92vh] flex-col justify-between overflow-hidden px-6 pt-24 pb-10 sm:px-10 lg:px-16">
-        <ShowroomStage
-          theme={theme}
-          mode={viewMode}
-          orbitDeg={orbitDeg}
-          colorHex={activeColor.hex}
-          exploded={exploded3D}
-          autoSpin={autoSpin}
-          onBikeClick={() => setExploded3D((v) => !v)}
-        />
+      {/* EDITORIAL MONOCHROME 3D BLENDER PODIUM HERO */}
+      <section className="relative flex min-h-[88vh] flex-col justify-between overflow-hidden px-6 pt-24 pb-12 sm:px-10 lg:px-16">
+        <ShowroomStage theme={theme} />
 
         {/* Subtle radial edge vignette */}
         <div
           aria-hidden="true"
           className={`pointer-events-none absolute inset-0 z-[1] ${
             theme === "light"
-              ? "bg-[radial-gradient(circle_at_50%_52%,transparent_34%,rgba(245,247,250,0.88)_92%)]"
-              : "bg-[radial-gradient(circle_at_50%_52%,transparent_30%,rgba(17,18,20,0.88)_92%)]"
+              ? "bg-[radial-gradient(circle_at_50%_52%,transparent_32%,rgba(245,247,250,0.88)_90%)]"
+              : "bg-[radial-gradient(circle_at_50%_52%,transparent_28%,rgba(17,18,20,0.88)_90%)]"
           }`}
         />
 
-        <div className="pointer-events-none relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between">
-          {/* Top Bar: Back + Title + Mode Toggle (Photo Studio vs 3D Explode View) */}
-          <div className="pointer-events-auto flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+        <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between">
+          {/* Top Bar: Back Link + Model Heading */}
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <Link
                 href="/"
@@ -287,176 +88,48 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
                 <ArrowLeft className="h-3.5 w-3.5" />
                 Back to Showroom
               </Link>
-              <h1 className="mt-3 font-condensed text-5xl leading-[0.95] font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-7xl">
+              <h1 className="mt-4 font-condensed text-5xl leading-[0.95] font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-7xl">
                 {bike.name}
               </h1>
-              <p className="mt-1.5 max-w-md text-sm text-[var(--text-secondary)]">
+              <p className="mt-2 max-w-md text-sm text-[var(--text-secondary)]">
                 {bike.tagline}
               </p>
             </div>
 
-            {/* Dual-Mode Switcher Pill */}
-            <div className="glass-hud inline-flex self-start rounded-full p-1 sm:self-auto">
-              <button
-                type="button"
-                onClick={() => {
-                  setViewMode("photo");
-                  setExploded3D(false);
-                }}
-                className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition ${
-                  viewMode === "photo"
-                    ? "bg-[var(--text-primary)] text-[var(--bg-obsidian)]"
-                    : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
+            <span className="font-mono text-xs tracking-[0.22em] text-[var(--text-muted)] uppercase">
+              {bike.category} · {bike.code}
+            </span>
+          </div>
+
+          {/* Center Podium Bike + Giant Faded Model Code */}
+          <div className="relative my-auto py-6">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none select-none overflow-hidden text-center"
+            >
+              <span
+                className={`block font-condensed text-[20vw] leading-[0.82] font-bold uppercase sm:text-[16vw] xl:text-[13rem] bg-clip-text text-transparent ${
+                  theme === "dark"
+                    ? "bg-gradient-to-b from-white/22 via-white/8 to-transparent"
+                    : "bg-gradient-to-b from-slate-900/18 via-slate-900/6 to-transparent"
                 }`}
               >
-                <ImageIcon className="h-3.5 w-3.5" />
-                Studio Tour
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  setViewMode("3d");
-                  setTourActive(false);
-                }}
-                className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold transition ${
-                  viewMode === "3d"
-                    ? "bg-[var(--text-primary)] text-[var(--bg-obsidian)]"
-                    : "text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
-                }`}
-              >
-                <Box className="h-3.5 w-3.5" />
-                3D Explode View
-              </button>
+                {bike.code}
+              </span>
+            </div>
+
+            <div className="relative z-10 mx-auto -mt-[11vw] aspect-[16/9] w-full max-w-3xl sm:-mt-[9vw] lg:-mt-36">
+              <BikeStageImage
+                bike={bike}
+                color={activeColor}
+                priority
+                sizes="(max-width: 1024px) 100vw, 768px"
+              />
             </div>
           </div>
 
-          {/* CENTER STAGE: Interactive Photo Podium (in Studio Tour mode) or Transparent Window (in 3D Explode mode) */}
-          {viewMode === "photo" ? (
-            <div className="pointer-events-auto relative my-auto py-4">
-              {/* Giant Faded Model Code Behind Bike */}
-              <div
-                aria-hidden="true"
-                className="pointer-events-none select-none overflow-hidden text-center"
-              >
-                <span
-                  className={`block font-condensed text-[20vw] leading-[0.82] font-bold uppercase sm:text-[16vw] xl:text-[13rem] bg-clip-text text-transparent ${
-                    theme === "dark"
-                      ? "bg-gradient-to-b from-white/22 via-white/8 to-transparent"
-                      : "bg-gradient-to-b from-slate-900/18 via-slate-900/6 to-transparent"
-                  }`}
-                >
-                  {bike.code}
-                </span>
-              </div>
-
-              {/* Draggable 360° & Clickable Bike Viewport */}
-              <div
-                onPointerDown={onPointerDown}
-                onPointerMove={onPointerMove}
-                onPointerUp={onPointerUp}
-                onPointerCancel={onPointerUp}
-                className={`relative z-10 mx-auto -mt-[11vw] aspect-[16/9] w-full max-w-3xl select-none overflow-hidden rounded-3xl sm:-mt-[9vw] lg:-mt-36 ${
-                  isDragging ? "cursor-grabbing" : "cursor-grab"
-                }`}
-              >
-                <div
-                  className="relative h-full w-full transition-transform duration-700 ease-out"
-                  style={{
-                    transform: `perspective(1200px) rotateY(${yawTilt}deg) scale(${stageScale}) translate(${partZoomX}%, ${partZoomY}%)`,
-                  }}
-                >
-                  <div
-                    className="relative h-full w-full transition-transform duration-300"
-                    style={{ transform: `scaleX(${flipScaleX})` }}
-                  >
-                    <BikeStageImage
-                      bike={bike}
-                      color={activeColor}
-                      priority
-                      sizes="(max-width: 1024px) 100vw, 768px"
-                    />
-                  </div>
-
-                  {/* Glowing Monochrome Part Hotspots (shown during Guided Parts Tour) */}
-                  {tourActive && (
-                    <div className="absolute inset-0 z-20">
-                      {BIKE_PARTS.map((part, idx) => {
-                        const selected = idx === activePartIndex;
-                        return (
-                          <button
-                            key={part.id}
-                            type="button"
-                            onPointerDown={(e) => e.stopPropagation()}
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setActivePartIndex(idx);
-                              setTourPaused(true);
-                            }}
-                            style={{ left: `${part.x}%`, top: `${part.y}%` }}
-                            aria-label={`Inspect ${part.label}`}
-                            className={`absolute -translate-x-1/2 -translate-y-1/2 rounded-full p-1 transition-transform duration-500 ${
-                              selected ? "scale-125" : "opacity-65 hover:opacity-100"
-                            }`}
-                          >
-                            {selected && (
-                              <span className="absolute inset-0 animate-ping rounded-full bg-white/60" />
-                            )}
-                            <span
-                              className={`relative block h-3.5 w-3.5 rounded-full border-2 border-[var(--bg-obsidian)] shadow-lg ${
-                                selected ? "bg-white" : "bg-zinc-400"
-                              }`}
-                            />
-                          </button>
-                        );
-                      })}
-                    </div>
-                  )}
-                </div>
-
-                {/* Floating Editorial Callout Card for Active Part */}
-                <AnimatePresence mode="wait">
-                  {activePart && (
-                    <motion.div
-                      key={activePart.id}
-                      initial={{ opacity: 0, y: 14 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      exit={{ opacity: 0, y: 10 }}
-                      transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                      onPointerDown={(e) => e.stopPropagation()}
-                      className="glass-hud absolute right-4 bottom-4 left-4 z-30 rounded-2xl p-4 sm:left-auto sm:w-80"
-                    >
-                      <div className="flex items-center justify-between gap-2">
-                        <span className="font-mono text-[10px] tracking-widest text-[var(--text-muted)] uppercase">
-                          Part {activePartIndex + 1} / {BIKE_PARTS.length}
-                        </span>
-                        <span className="font-mono text-[11px] text-[var(--text-secondary)]">
-                          {activePart.spec}
-                        </span>
-                      </div>
-                      <h3 className="mt-1 font-condensed text-xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
-                        {activePart.label}
-                      </h3>
-                      <p className="mt-1 text-xs leading-relaxed text-[var(--text-secondary)]">
-                        {activePart.detail}
-                      </p>
-                    </motion.div>
-                  )}
-                </AnimatePresence>
-              </div>
-            </div>
-          ) : (
-            /* Transparent center space so the live interactive 3D Explode Bike canvas is fully draggable & clickable */
-            <div className="my-auto flex min-h-[44vh] flex-col items-center justify-end pb-2">
-              <span className="glass-hud rounded-full px-4 py-1.5 font-mono text-[11px] tracking-wider text-[var(--text-secondary)] uppercase">
-                Drag to orbit 360° · Click bike to{" "}
-                {exploded3D ? "reassemble" : "explode all parts"}
-              </span>
-            </div>
-          )}
-
-          {/* BOTTOM PODIUM CONTROL BAR */}
-          <div className="pointer-events-auto flex flex-col items-center justify-between gap-4 lg:flex-row">
-            {/* Color Swatches */}
+          {/* Bottom Podium Bar: Color Swatches + Request Quote */}
+          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
             <div className="glass-hud flex items-center gap-3.5 rounded-full px-5 py-2.5">
               <div className="flex items-center gap-2.5">
                 {bike.colors.map((c, idx) => (
@@ -481,102 +154,13 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
               </span>
             </div>
 
-            {/* Interactive 360° & Parts Animation Controls */}
-            <div className="flex flex-wrap items-center justify-center gap-2.5">
-              {viewMode === "photo" ? (
-                <>
-                  <button
-                    type="button"
-                    onClick={() =>
-                      tourActive ? setTourActive(false) : startPartsTour()
-                    }
-                    className="btn-editorial inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-wider"
-                  >
-                    <Layers className="h-3.5 w-3.5" />
-                    {tourActive ? "Stop Parts Tour" : "Animate Parts"}
-                  </button>
-
-                  {tourActive && (
-                    <>
-                      <button
-                        type="button"
-                        onClick={() => setTourPaused((p) => !p)}
-                        className="glass-hud inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--border-active)]"
-                      >
-                        {tourPaused ? (
-                          <>
-                            <Play className="h-3.5 w-3.5" /> Resume
-                          </>
-                        ) : (
-                          <>
-                            <Pause className="h-3.5 w-3.5" /> Pause
-                          </>
-                        )}
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() =>
-                          setActivePartIndex(
-                            (prev) => (prev + 1) % BIKE_PARTS.length
-                          )
-                        }
-                        className="glass-hud inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-medium text-[var(--text-primary)] transition hover:border-[var(--border-active)]"
-                      >
-                        Next <SkipForward className="h-3.5 w-3.5" />
-                      </button>
-                    </>
-                  )}
-
-                  {!tourActive && (
-                    <button
-                      type="button"
-                      onClick={() => setAutoSpin((s) => !s)}
-                      className="glass-hud inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 font-mono text-xs text-[var(--text-primary)] transition hover:border-[var(--border-active)]"
-                    >
-                      <Compass className="h-3.5 w-3.5" />
-                      {Math.round(orbitDeg)}° · {autoSpin ? "Pause 360°" : "Auto 360°"}
-                    </button>
-                  )}
-                </>
-              ) : (
-                <>
-                  <button
-                    type="button"
-                    onClick={() => setExploded3D((v) => !v)}
-                    className="btn-editorial inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold uppercase tracking-wider"
-                  >
-                    <Layers className="h-3.5 w-3.5" />
-                    {exploded3D ? "Reassemble Bike" : "Explode All Parts"}
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setAutoSpin((s) => !s)}
-                    className="glass-hud inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 font-mono text-xs text-[var(--text-primary)] transition hover:border-[var(--border-active)]"
-                  >
-                    <Compass className="h-3.5 w-3.5" />
-                    {autoSpin ? "Pause 360°" : "Auto 360°"}
-                  </button>
-                </>
-              )}
-
-              <button
-                type="button"
-                onClick={handleReset}
-                title="Reset view"
-                className="glass-hud inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-xs font-medium text-[var(--text-secondary)] transition hover:border-[var(--border-active)] hover:text-[var(--text-primary)]"
-              >
-                <RotateCcw className="h-3.5 w-3.5" />
-                Reset
-              </button>
-
-              <Link
-                href="/#quote"
-                className="glass-hud inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-xs font-semibold text-[var(--text-primary)] transition hover:border-[var(--border-active)]"
-              >
-                <Mail className="h-3.5 w-3.5" />
-                Quote
-              </Link>
-            </div>
+            <Link
+              href="/#quote"
+              className="btn-editorial inline-flex items-center gap-2 rounded-lg px-6 py-3 text-xs font-semibold uppercase tracking-wider"
+            >
+              <Mail className="h-3.5 w-3.5" />
+              Request Quote
+            </Link>
           </div>
         </div>
       </section>

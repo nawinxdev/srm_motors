@@ -3,7 +3,7 @@ title: T05 — Lenis Smooth Scroll & GSAP Choreography
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M2 - 3D & Hero
 priority: 2
 area: Animation

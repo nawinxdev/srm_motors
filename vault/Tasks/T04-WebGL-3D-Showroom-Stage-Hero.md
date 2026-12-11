@@ -3,7 +3,7 @@ title: T04 — WebGL 3D Showroom Stage & Hero
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M2 - 3D & Hero
 priority: 1
 area: 3D / WebGL

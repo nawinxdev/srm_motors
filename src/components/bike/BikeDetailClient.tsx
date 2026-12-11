@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { ArrowLeft, CalendarCheck, CheckCircle2, Gauge } from "lucide-react";
-import { formatInr, type BikeModel } from "@/data/bikes";
+import { type BikeModel } from "@/data/bikes";
 import BikeStageImage from "@/components/bike/BikeStageImage";
 import { useBooking } from "@/components/modals/BookingContext";
 
@@ -68,13 +68,6 @@ export default function BikeDetailClient({
           </h1>
           <p className="mt-2 text-base text-slate-300">{bike.tagline}</p>
 
-          <div className="mt-6 flex items-baseline gap-3">
-            <span className="font-mono text-3xl font-bold text-[#00E5FF]">
-              {formatInr(bike.exShowroomPrice)}
-            </span>
-            <span className="text-xs text-slate-400">Ex-showroom price</span>
-          </div>
-
           {/* Color Switcher */}
           <div className="mt-6">
             <p className="text-xs text-slate-400">
@@ -114,10 +107,10 @@ export default function BikeDetailClient({
               Book Test Ride
             </button>
             <Link
-              href="/#emi"
+              href="/#quote"
               className="inline-flex items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 py-3.5 text-sm font-semibold text-white transition hover:border-[#00E5FF]/50"
             >
-              Calculate EMI
+              Request Quote
             </Link>
           </div>
         </div>

@@ -12,18 +12,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">
           {/* Brand */}
           <div className="md:col-span-5">
-            <div className="flex items-center gap-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-[#0033FF] font-display text-sm font-extrabold text-white">
-                SRM
-              </div>
-              <div>
-                <p className="font-display text-base font-bold text-white">
-                  {SHOWROOM.fullName}
-                </p>
-                <p className="font-mono text-[11px] text-[#00E5FF]">
-                  {SHOWROOM.tagline}
-                </p>
-              </div>
+            <div>
+              <p className="font-display text-lg font-extrabold tracking-[0.2em] text-white">
+                SRM MOTORS
+              </p>
+              <p className="mt-1 font-mono text-[11px] text-[#00E5FF]">
+                {SHOWROOM.tagline}
+              </p>
             </div>
             <p className="mt-4 max-w-sm text-sm leading-relaxed">
               {SHOWROOM.description}
@@ -101,8 +96,8 @@ export default function Footer() {
             <Link href="/#service" className="hover:text-white">
               Service
             </Link>
-            <Link href="/#emi" className="hover:text-white">
-              EMI Calculator
+            <Link href="/#quote" className="hover:text-white">
+              Request Quote
             </Link>
           </div>
         </div>

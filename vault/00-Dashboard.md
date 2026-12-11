@@ -42,6 +42,7 @@ status: complete
 
 - [[2026-12-11-Kickoff-and-Architecture]] — Initial `/grill-me` decisions & vault setup
 - [[2026-12-11-Phases-1-to-5-Complete]] — All 5 phases implemented, verified (`npm run build`), and tagged in Git
+- [[2026-12-11-Phase-6-Cinematic-Hero-and-Wave-Theme]] — Minimal wave-theme navbar, White R2 smoke/audio launch, 360° parts explorer, all prices removed
 
 > [!tip] How to Use This Vault
 > Open `N:\Projects\srm_motors\vault` as a vault in **Obsidian**. Make sure the **Bases** core plugin is enabled (*Settings → Core plugins → Bases*) so [[Task-Tracker.base]] renders as an interactive Kanban board and table.

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
-import { formatInr, type BikeModel } from "@/data/bikes";
+import { type BikeModel } from "@/data/bikes";
 import BikeStageImage from "./BikeStageImage";
 
 interface BikeCardProps {
@@ -36,23 +36,15 @@ export default function BikeCard({ bike, onBookTestRide }: BikeCardProps) {
           <BikeStageImage bike={bike} color={activeColor} />
         </Link>
 
-        {/* Title & Price */}
-        <div className="mt-4 flex items-start justify-between gap-3">
-          <div>
-            <Link
-              href={`/bikes/${bike.slug}`}
-              className="font-display text-xl font-bold text-white transition group-hover:text-[#00E5FF]"
-            >
-              {bike.name}
-            </Link>
-            <p className="mt-0.5 text-xs text-slate-400">{bike.tagline}</p>
-          </div>
-          <div className="text-right">
-            <p className="font-mono text-base font-semibold text-white">
-              {formatInr(bike.exShowroomPrice)}
-            </p>
-            <p className="text-[11px] text-slate-500">Ex-showroom</p>
-          </div>
+        {/* Title (no price shown) */}
+        <div className="mt-4">
+          <Link
+            href={`/bikes/${bike.slug}`}
+            className="font-display text-xl font-bold text-white transition group-hover:text-[#00E5FF]"
+          >
+            {bike.name}
+          </Link>
+          <p className="mt-0.5 text-xs text-slate-400">{bike.tagline}</p>
         </div>
 
         {/* Color Swatches */}

@@ -49,6 +49,7 @@ status: complete
 - [[2026-12-12-Phase-10-Editorial-Reference-Hero]] — Matched editorial Dribbble reference layout (`PASSION FOR RIDING, PERFECTED`), pill theme switch + compact Menu, zero video/price
 - [[2026-12-12-Phase-11-Unified-Editorial-Monochrome]] — Clickable Hero bike → monochrome Blender 3D Podium, unified editorial monochrome theme across all sections
 - [[2026-12-12-Phase-12-3D-GLB-Podium-Exploded-View]] — Auto-normalizing full 3D `.glb` bike on monochrome Podium with 360° OrbitControls & Exploded View button
+- [[2026-12-12-Phase-13-Physical-Exploded-Cutaway-Podium]] — Physical Exploded View animation right on real `.webp` bike (6 floating cutouts + animated SVG leader-lines + interactive part specs)
 
 > [!tip] How to Use This Vault
 > Open `N:\Projects\srm_motors\vault` as a vault in **Obsidian**. Make sure the **Bases** core plugin is enabled (*Settings → Core plugins → Bases*) so [[Task-Tracker.base]] renders as an interactive Kanban board and table.

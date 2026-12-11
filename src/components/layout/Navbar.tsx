@@ -35,11 +35,10 @@ export default function Navbar() {
       socialItems={SOCIAL_ITEMS}
       displaySocials
       displayItemNumbering
-      colors={["#1e3a8a", "#0033ff"]}
-      accentColor="#0033ff"
-      menuButtonColor={isDark ? "#f4f7fc" : "#111214"}
-      openMenuButtonColor="#111214"
-      changeMenuColorOnOpen
+      colors={isDark ? ["#0f172a", "#0033ff"] : ["#dbeafe", "#0033ff"]}
+      panelBg={isDark ? "#101217" : "#ffffff"}
+      panelFg={isDark ? "#f4f7fc" : "#111214"}
+      accentColor={isDark ? "#60a5fa" : "#0033ff"}
       closeOnClickAway
       brandSlot={
         <Link

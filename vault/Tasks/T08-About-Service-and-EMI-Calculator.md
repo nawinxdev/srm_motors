@@ -3,7 +3,7 @@ title: T08 — About SRM Motors, Service Center & EMI Calculator
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M4 - Showroom Experience
 priority: 2
 area: Frontend

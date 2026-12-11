@@ -35,7 +35,7 @@ status: planning
 - [x] **M1 — Foundation:** Next.js App Router scaffold, Tailwind theme tokens, `showroom.ts` & `mail.ts` config, bike data pipeline
 - [x] **M2 — 3D & Cinematic Hero:** React Three Fiber futuristic showroom stage, Lenis smooth scroll, GSAP ScrollTrigger hero choreography
 - [x] **M3 — Interactive Lineup & Details:** Category filters, real-time color switcher (`R2` / `R2M`), `/bikes/[slug]` detail page with telemetry specs
-- [ ] **M4 — Showroom Experience:** About SRM Motors, Service Center & maintenance packages, interactive EMI Calculator
+- [x] **M4 — Showroom Experience:** About SRM Motors, Service Center & maintenance packages, interactive EMI Calculator
 - [ ] **M5 — Conversion & Polish:** Test Ride & Service booking drawers + Mail config (`/api/booking` + `mailto:` fallback), responsive & WebGL performance tuning
 
 ## Progress Logs

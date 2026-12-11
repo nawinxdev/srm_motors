@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { BIKES, getBikeBySlug } from "@/data/bikes";
 import Navbar from "@/components/layout/Navbar";
+import Footer from "@/components/layout/Footer";
 import BikeDetailClient from "@/components/bike/BikeDetailClient";
 
 export function generateStaticParams() {
@@ -37,6 +38,7 @@ export default async function BikeDetailPage({
       <main>
         <BikeDetailClient bike={bike} />
       </main>
+      <Footer />
     </div>
   );
 }

@@ -1,0 +1,71 @@
+filters:
+  and:
+    - file.hasTag("task")
+    - file.inFolder("Tasks")
+
+formulas:
+  priority_badge: 'if(priority == 1, "🔴 P1", if(priority == 2, "🟡 P2", "🟢 P3"))'
+
+properties:
+  note.status:
+    displayName: "Status"
+  note.milestone:
+    displayName: "Milestone"
+  note.area:
+    displayName: "Area"
+  formula.priority_badge:
+    displayName: "Priority"
+
+views:
+  - type: kanban
+    name: "Kanban Board"
+    groupBy:
+      property: note.status
+      direction: ASC
+    groupOrder:
+      - Backlog
+      - In Progress
+      - Review
+      - Done
+    sort:
+      - property: priority
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - milestone
+      - area
+      - formula.priority_badge
+
+  - type: table
+    name: "All Tasks"
+    sort:
+      - property: milestone
+        direction: ASC
+      - property: priority
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - milestone
+      - status
+      - area
+      - formula.priority_badge
+
+  - type: table
+    name: "By Milestone"
+    groupBy:
+      property: note.milestone
+      direction: ASC
+    sort:
+      - property: priority
+        direction: ASC
+      - property: file.name
+        direction: ASC
+    order:
+      - file.name
+      - status
+      - area
+      - formula.priority_badge

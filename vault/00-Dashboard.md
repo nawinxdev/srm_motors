@@ -1,0 +1,46 @@
+---
+title: SRM Motors Yamaha — Project Dashboard
+date: 2026-12-11
+tags:
+  - dashboard
+  - srm-motors
+  - yamaha
+status: planning
+---
+
+# SRM Motors Yamaha — Mission Control
+
+> [!abstract] Project Vision
+> Build a futuristic, Dribbble-grade, video-animated **Yamaha Showroom** landing page and bike showcase for **SRM Motors** — combining a live **React Three Fiber (Three.js)** dark cyber-showroom 3D stage, **GSAP ScrollTrigger + Lenis** cinematic scroll choreography, interactive color switching for real `.webp` bike renders, dedicated `/bikes/[slug]` detail routes, an interactive EMI calculator, and instant Test Ride & Service booking drawers wired to a configurable **Mail** layer (`src/config/mail.ts` + `.env.example`).
+
+## Core Blueprint Notes
+
+| Document | Purpose | Status |
+| --- | --- | --- |
+| [[01-Architecture-Plan]] | Tech stack, Next.js App Router structure, 3D/motion pipeline, data schema | Ready for review |
+| [[02-Design-System]] | Dark Cyber-Showroom palette, typography, HUD geometry, motion curves | Ready for review |
+| [[03-Bike-Asset-Inventory]] | Existing `bikes/` assets (`R2`, `R2M`) + multi-category lineup & drop-in spec | Ready for review |
+| [[04-Showroom-Config-and-Flows]] | `src/config/showroom.ts`, `src/config/mail.ts`, booking drawers, EMI math | Ready for review |
+| [[05-Project-Roadmap.canvas]] | Visual architecture & milestone graph | Ready for review |
+| [[06-Installed-Skills]] | Installed project skills (`.agents/skills/` + `skills-lock.json`) | Active |
+
+## Live Task Board
+
+![[Task-Tracker.base#Kanban Board]]
+
+## Milestone Checklist
+
+- [x] Discovery & architecture alignment (`/grill-me`)
+- [x] Obsidian vault & blueprint creation
+- [ ] **M1 — Foundation:** Next.js App Router scaffold, Tailwind theme tokens, `showroom.ts` config, bike data pipeline
+- [ ] **M2 — 3D & Cinematic Hero:** React Three Fiber futuristic showroom stage, Lenis smooth scroll, GSAP ScrollTrigger hero choreography
+- [ ] **M3 — Interactive Lineup & Details:** Category filters, real-time color switcher (`R2` / `R2M`), `/bikes/[slug]` detail page with telemetry specs
+- [ ] **M4 — Showroom Experience:** About SRM Motors, Service Center & maintenance packages, interactive EMI Calculator
+- [ ] **M5 — Conversion & Polish:** Test Ride & Service booking drawers + Mail config (`/api/booking` + `mailto:` fallback), responsive & WebGL performance tuning
+
+## Progress Logs
+
+- [[2026-12-11-Kickoff-and-Architecture]] — Initial `/grill-me` decisions & vault setup
+
+> [!tip] How to Use This Vault
+> Open `N:\Projects\srm_motors\vault` as a vault in **Obsidian**. Make sure the **Bases** core plugin is enabled (*Settings → Core plugins → Bases*) so [[Task-Tracker.base]] renders as an interactive Kanban board and table.

@@ -1,0 +1,31 @@
+{
+	"nodes":[
+		{"id":"1000000000000001","type":"group","x":-40,"y":-40,"width":440,"height":620,"label":"M1 — Foundation & Data","color":"5"},
+		{"id":"1000000000000002","type":"group","x":480,"y":-40,"width":440,"height":620,"label":"M2 — 3D Stage & Motion","color":"6"},
+		{"id":"1000000000000003","type":"group","x":1000,"y":-40,"width":440,"height":620,"label":"M3 — Catalog & Bike Pages","color":"4"},
+		{"id":"1000000000000004","type":"group","x":1520,"y":-40,"width":440,"height":620,"label":"M4 & M5 — Showroom & Launch","color":"3"},
+		{"id":"2000000000000001","type":"text","x":0,"y":20,"width":360,"height":150,"color":"5","text":"### T01 — Next.js App Router\n- TypeScript + Tailwind CSS\n- R3F, Drei, Three.js\n- GSAP + Framer Motion + Lenis"},
+		{"id":"2000000000000002","type":"text","x":0,"y":200,"width":360,"height":150,"color":"5","text":"### T02 — Dark Cyber-Showroom\n- Yamaha Blue (#0033FF) & Cyan (#00E5FF)\n- Obsidian Carbon (#05070B)\n- Centralized `src/config/showroom.ts`"},
+		{"id":"2000000000000003","type":"text","x":0,"y":380,"width":360,"height":160,"color":"5","text":"### T03 — Bike Catalog & Assets\n- Mirror `bikes/R2` & `R2M` `.webp` renders\n- Multi-category `src/data/bikes.ts`\n- Drop-in folder convention"},
+		{"id":"2000000000000004","type":"text","x":520,"y":80,"width":360,"height":190,"color":"6","text":"### T04 — WebGL 3D Showroom Hero\n- Reflective obsidian floor & rim spotlights\n- Speed-tunnel particles + HUD rings\n- 2.5D tilting `R2`/`R2M` flagship\n- Real-time color switcher"},
+		{"id":"2000000000000005","type":"text","x":520,"y":320,"width":360,"height":190,"color":"6","text":"### T05 — Scroll Choreography\n- Lenis smooth scroll + GSAP ScrollTrigger\n- Glass HUD Navbar\n- Scrubbed telemetry spec reveals\n- `prefers-reduced-motion` fallback"},
+		{"id":"2000000000000006","type":"text","x":1040,"y":80,"width":360,"height":190,"color":"4","text":"### T06 — Interactive Lineup\n- Supersport, Hyper Naked, Street, Maxi-Scooter\n- Inline color swatch switcher per card\n- Dynamic ambient glow & HUD brackets"},
+		{"id":"2000000000000007","type":"text","x":1040,"y":320,"width":360,"height":190,"color":"4","text":"### T07 — `/bikes/[slug]` Detail Page\n- Full studio spotlight & color switcher\n- Animated telemetry gauges & full specs\n- Model-locked EMI & Test Ride CTA"},
+		{"id":"2000000000000008","type":"text","x":1560,"y":20,"width":360,"height":150,"color":"3","text":"### T08 — About, Service & EMI\n- SRM Motors Blue Square story\n- Service packages & Genuine Parts\n- Interactive EMI calculator"},
+		{"id":"2000000000000009","type":"text","x":1560,"y":200,"width":360,"height":150,"color":"3","text":"### T09 — Booking Drawers\n- Test Ride & Service drawers\n- Zod validation + booking ref ID\n- One-click WhatsApp pre-filled handoff"},
+		{"id":"200000000000000a","type":"text","x":1560,"y":380,"width":360,"height":160,"color":"3","text":"### T10 — QA & Performance Polish\n- Responsive checks (desktop/mobile)\n- WebGL DPR cap & off-screen pause\n- Clean `npm run build` verification"},
+		{"id":"3000000000000001","type":"file","x":480,"y":660,"width":440,"height":260,"file":"01-Architecture-Plan.md"},
+		{"id":"3000000000000002","type":"file","x":1000,"y":660,"width":440,"height":260,"file":"02-Design-System.md"}
+	],
+	"edges":[
+		{"id":"e000000000000001","fromNode":"2000000000000001","fromSide":"bottom","toNode":"2000000000000002","toSide":"top","toEnd":"arrow"},
+		{"id":"e000000000000002","fromNode":"2000000000000002","fromSide":"bottom","toNode":"2000000000000003","toSide":"top","toEnd":"arrow"},
+		{"id":"e000000000000003","fromNode":"1000000000000001","fromSide":"right","toNode":"1000000000000002","toSide":"left","toEnd":"arrow","label":"Feeds assets & tokens"},
+		{"id":"e000000000000004","fromNode":"2000000000000004","fromSide":"bottom","toNode":"2000000000000005","toSide":"top","toEnd":"arrow"},
+		{"id":"e000000000000005","fromNode":"1000000000000002","fromSide":"right","toNode":"1000000000000003","toSide":"left","toEnd":"arrow","label":"Powers motion & stage"},
+		{"id":"e000000000000006","fromNode":"2000000000000006","fromSide":"bottom","toNode":"2000000000000007","toSide":"top","toEnd":"arrow"},
+		{"id":"e000000000000007","fromNode":"1000000000000003","fromSide":"right","toNode":"1000000000000004","toSide":"left","toEnd":"arrow","label":"Pre-fills EMI & booking"},
+		{"id":"e000000000000008","fromNode":"2000000000000008","fromSide":"bottom","toNode":"2000000000000009","toSide":"top","toEnd":"arrow"},
+		{"id":"e000000000000009","fromNode":"2000000000000009","fromSide":"bottom","toNode":"200000000000000a","toSide":"top","toEnd":"arrow"}
+	]
+}

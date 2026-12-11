@@ -4,16 +4,9 @@ import { useEffect, useState } from "react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import {
-  ArrowLeft,
-  CheckCircle2,
-  Gauge,
-  Layers,
-  Mail,
-  RotateCcw,
-} from "lucide-react";
+import { ArrowLeft, CheckCircle2, Gauge, Mail } from "lucide-react";
 import { type BikeModel } from "@/data/bikes";
-import ExplodedBikeStage from "@/components/bike/ExplodedBikeStage";
+import BikeStageImage from "@/components/bike/BikeStageImage";
 import { useTheme } from "@/components/layout/ThemeContext";
 
 const ShowroomStage = dynamic(
@@ -39,8 +32,6 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
   const initialColorParam = searchParams.get("color");
 
   const [colorIdx, setColorIdx] = useState(0);
-  const [exploded, setExploded] = useState(false);
-  const [selectedPartId, setSelectedPartId] = useState<string | null>(null);
 
   useEffect(() => {
     if (!initialColorParam) return;
@@ -51,18 +42,6 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
   }, [initialColorParam, bike.colors]);
 
   const activeColor = bike.colors[colorIdx] ?? bike.colors[0];
-
-  const handleToggleExplode = () => {
-    setExploded((prev) => {
-      if (prev) setSelectedPartId(null);
-      return !prev;
-    });
-  };
-
-  const handleReset = () => {
-    setExploded(false);
-    setSelectedPartId(null);
-  };
 
   const telemetryRows = [
     { label: "Power Delivery", value: bike.telemetry.power },
@@ -84,8 +63,8 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
 
   return (
     <div className="bg-[var(--bg-obsidian)] transition-colors duration-300">
-      {/* EDITORIAL MONOCHROME 3D BLENDER PODIUM + PHYSICAL EXPLODED VIEW */}
-      <section className="relative flex min-h-[92vh] flex-col justify-between overflow-hidden px-6 pt-24 pb-10 sm:px-10 lg:px-16">
+      {/* EDITORIAL MONOCHROME 3D BLENDER PODIUM */}
+      <section className="relative flex min-h-[88vh] flex-col justify-between overflow-hidden px-6 pt-24 pb-12 sm:px-10 lg:px-16">
         <ShowroomStage theme={theme} />
 
         {/* Subtle radial edge vignette */}
@@ -93,14 +72,14 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
           aria-hidden="true"
           className={`pointer-events-none absolute inset-0 z-[1] ${
             theme === "light"
-              ? "bg-[radial-gradient(circle_at_50%_52%,transparent_34%,rgba(245,247,250,0.88)_92%)]"
-              : "bg-[radial-gradient(circle_at_50%_52%,transparent_30%,rgba(17,18,20,0.88)_92%)]"
+              ? "bg-[radial-gradient(circle_at_50%_52%,transparent_32%,rgba(245,247,250,0.88)_90%)]"
+              : "bg-[radial-gradient(circle_at_50%_52%,transparent_28%,rgba(17,18,20,0.88)_90%)]"
           }`}
         />
 
         <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between">
           {/* Top Bar */}
-          <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
             <div>
               <Link
                 href="/"
@@ -109,10 +88,10 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
                 <ArrowLeft className="h-3.5 w-3.5" />
                 Back to Showroom
               </Link>
-              <h1 className="mt-3 font-condensed text-5xl leading-[0.95] font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-7xl">
+              <h1 className="mt-4 font-condensed text-5xl leading-[0.95] font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-7xl">
                 {bike.name}
               </h1>
-              <p className="mt-1.5 max-w-md text-sm text-[var(--text-secondary)]">
+              <p className="mt-2 max-w-md text-sm text-[var(--text-secondary)]">
                 {bike.tagline}
               </p>
             </div>
@@ -122,16 +101,14 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
             </span>
           </div>
 
-          {/* Center Podium Bike + Giant Faded Model Code + Exploded Cutouts */}
-          <div className="relative my-auto py-8">
+          {/* Center Podium Bike + Giant Faded Model Code */}
+          <div className="relative my-auto py-6">
             <div
               aria-hidden="true"
               className="pointer-events-none select-none overflow-hidden text-center"
             >
               <span
-                className={`block font-condensed text-[20vw] leading-[0.82] font-bold uppercase sm:text-[16vw] xl:text-[13rem] bg-clip-text text-transparent transition-opacity duration-700 ${
-                  exploded ? "opacity-35" : "opacity-100"
-                } ${
+                className={`block font-condensed text-[20vw] leading-[0.82] font-bold uppercase sm:text-[16vw] xl:text-[13rem] bg-clip-text text-transparent ${
                   theme === "dark"
                     ? "bg-gradient-to-b from-white/22 via-white/8 to-transparent"
                     : "bg-gradient-to-b from-slate-900/18 via-slate-900/6 to-transparent"
@@ -142,20 +119,17 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
             </div>
 
             <div className="relative z-10 mx-auto -mt-[11vw] aspect-[16/9] w-full max-w-3xl sm:-mt-[9vw] lg:-mt-36">
-              <ExplodedBikeStage
+              <BikeStageImage
                 bike={bike}
                 color={activeColor}
-                exploded={exploded}
-                selectedPartId={selectedPartId}
-                onSelectPart={setSelectedPartId}
-                onToggleExplode={handleToggleExplode}
+                priority
+                sizes="(max-width: 1024px) 100vw, 768px"
               />
             </div>
           </div>
 
-          {/* Bottom Podium Control Bar */}
+          {/* Bottom Podium Bar: Color Swatches + Request Quote */}
           <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
-            {/* Live Color Swatches (even updates live while exploded!) */}
             <div className="glass-hud flex items-center gap-3.5 rounded-full px-5 py-2.5">
               <div className="flex items-center gap-2.5">
                 {bike.colors.map((c, idx) => (
@@ -180,36 +154,13 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
               </span>
             </div>
 
-            {/* Exploded View Button + Reset + Quote */}
-            <div className="flex flex-wrap items-center justify-center gap-2.5">
-              <button
-                type="button"
-                onClick={handleToggleExplode}
-                className="btn-editorial inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-xs font-semibold uppercase tracking-wider"
-              >
-                <Layers className="h-3.5 w-3.5" />
-                {exploded ? "Assemble Bike" : "Exploded View"}
-              </button>
-
-              {exploded && (
-                <button
-                  type="button"
-                  onClick={handleReset}
-                  className="glass-hud inline-flex items-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-medium text-[var(--text-secondary)] transition hover:border-[var(--border-active)] hover:text-[var(--text-primary)]"
-                >
-                  <RotateCcw className="h-3.5 w-3.5" />
-                  Reset
-                </button>
-              )}
-
-              <Link
-                href="/#quote"
-                className="glass-hud inline-flex items-center gap-1.5 rounded-full px-4 py-2.5 text-xs font-semibold text-[var(--text-primary)] transition hover:border-[var(--border-active)]"
-              >
-                <Mail className="h-3.5 w-3.5" />
-                Request Quote
-              </Link>
-            </div>
+            <Link
+              href="/#quote"
+              className="btn-editorial inline-flex items-center gap-2 rounded-lg px-6 py-3 text-xs font-semibold uppercase tracking-wider"
+            >
+              <Mail className="h-3.5 w-3.5" />
+              Request Quote
+            </Link>
           </div>
         </div>
       </section>

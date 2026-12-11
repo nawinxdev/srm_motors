@@ -108,11 +108,11 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
           aria-modal="true"
           aria-label="Schedule Yamaha Service"
         >
-          <div className="relative flex h-full w-full max-w-md flex-col overflow-y-auto border-l border-white/15 bg-[#090D16] p-6 shadow-2xl">
-            <div className="flex items-center justify-between border-b border-white/10 pb-4">
+          <div className="relative flex h-full w-full max-w-md flex-col overflow-y-auto border-l border-[var(--border-hud)] bg-[var(--bg-carbon)] p-6 shadow-2xl">
+            <div className="flex items-center justify-between border-b border-[var(--border-hud)] pb-4">
               <div className="flex items-center gap-2.5">
-                <Wrench className="h-5 w-5 text-[#00E5FF]" />
-                <h2 className="font-display text-xl font-bold text-white">
+                <Wrench className="h-5 w-5 text-[var(--text-primary)]" />
+                <h2 className="font-condensed text-2xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
                   Schedule Service Bay
                 </h2>
               </div>
@@ -120,7 +120,7 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label="Close service drawer"
-                className="rounded-lg border border-white/15 p-2 text-slate-300 hover:text-white"
+                className="rounded-lg border border-[var(--border-hud)] p-2 text-[var(--text-secondary)] hover:text-[var(--text-primary)]"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -128,15 +128,15 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
 
             {confirmation ? (
               <div className="mt-8 space-y-6">
-                <div className="glass-hud hud-corners rounded-2xl p-6 text-center">
-                  <CheckCircle2 className="mx-auto h-10 w-10 text-[#00E5FF]" />
-                  <h3 className="mt-4 font-display text-xl font-bold text-white">
+                <div className="glass-hud rounded-2xl p-6 text-center">
+                  <CheckCircle2 className="mx-auto h-10 w-10 text-[var(--text-primary)]" />
+                  <h3 className="mt-4 font-condensed text-2xl font-bold text-[var(--text-primary)] uppercase">
                     Service Request Registered
                   </h3>
-                  <p className="mt-1 font-mono text-sm text-[#00E5FF]">
+                  <p className="mt-1 font-mono text-sm text-[var(--text-secondary)]">
                     Ref: {confirmation.referenceId}
                   </p>
-                  <p className="mt-3 text-sm text-slate-300">
+                  <p className="mt-3 text-sm text-[var(--text-secondary)]">
                     {confirmation.mailDelivered
                       ? "Your request has been emailed directly to the SRM Motors service desk."
                       : "Mail credentials are not yet configured on the server. Use the button below to open your email app with all details pre-filled."}
@@ -149,7 +149,7 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                     subject: confirmation.subject,
                     body: confirmation.textBody,
                   })}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0033FF] py-3.5 text-sm font-semibold text-white transition hover:bg-[#1D4ED8]"
+                  className="btn-editorial inline-flex w-full items-center justify-center gap-2 rounded-lg py-3.5 text-xs font-semibold uppercase tracking-wider"
                 >
                   <Mail className="h-4 w-4" />
                   Send via Email App
@@ -158,7 +158,7 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                 <button
                   type="button"
                   onClick={() => setOpen(false)}
-                  className="w-full rounded-xl border border-white/15 bg-white/5 py-3 text-sm font-semibold text-slate-200 hover:bg-white/10"
+                  className="w-full rounded-lg border border-[var(--border-hud)] bg-[var(--bg-surface)] py-3 text-xs font-semibold uppercase tracking-wider text-[var(--text-primary)]"
                 >
                   Done
                 </button>
@@ -166,7 +166,7 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
             ) : (
               <form onSubmit={handleSubmit} className="mt-6 space-y-4">
                 <div>
-                  <label className="block text-xs font-medium text-slate-300">
+                  <label className="block text-xs font-medium text-[var(--text-secondary)]">
                     Full Name
                   </label>
                   <input
@@ -175,13 +175,13 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="Your full name"
-                    className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                    className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                   />
                 </div>
 
                 <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                   <div>
-                    <label className="block text-xs font-medium text-slate-300">
+                    <label className="block text-xs font-medium text-[var(--text-secondary)]">
                       Email Address
                     </label>
                     <input
@@ -190,11 +190,11 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@example.com"
-                      className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                      className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-medium text-slate-300">
+                    <label className="block text-xs font-medium text-[var(--text-secondary)]">
                       Mobile Number
                     </label>
                     <input
@@ -203,19 +203,19 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
                       placeholder="+91 98400 00000"
-                      className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                      className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                     />
                   </div>
                 </div>
 
                 <div>
-                  <label className="block text-xs font-medium text-slate-300">
+                  <label className="block text-xs font-medium text-[var(--text-secondary)]">
                     Yamaha Model
                   </label>
                   <select
                     value={bikeModel}
                     onChange={(e) => setBikeModel(e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                    className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                   >
                     {BIKES.map((b) => (
                       <option key={b.slug} value={b.name}>
@@ -226,19 +226,19 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                 </div>
 
                 <div>
-                  <label className="block text-xs font-medium text-slate-300">
+                  <label className="block text-xs font-medium text-[var(--text-secondary)]">
                     Service Package
                   </label>
                   <input
                     type="text"
                     value={servicePackage}
                     onChange={(e) => setServicePackage(e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                    className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-medium text-slate-300">
+                  <label className="block text-xs font-medium text-[var(--text-secondary)]">
                     Preferred Date
                   </label>
                   <input
@@ -246,12 +246,12 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                     type="date"
                     value={preferredDate}
                     onChange={(e) => setPreferredDate(e.target.value)}
-                    className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                    className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                   />
                 </div>
 
                 <div>
-                  <label className="block text-xs font-medium text-slate-300">
+                  <label className="block text-xs font-medium text-[var(--text-secondary)]">
                     Additional Notes (optional)
                   </label>
                   <textarea
@@ -259,12 +259,12 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder="Registration number, pickup/drop request..."
-                    className="mt-1.5 w-full rounded-xl border border-white/15 bg-[#05070B] px-3.5 py-2.5 text-sm text-white outline-none focus:border-[#00E5FF]"
+                    className="mt-1.5 w-full rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] px-3.5 py-2.5 text-sm text-[var(--text-primary)] outline-none focus:border-[var(--border-active)]"
                   />
                 </div>
 
                 {error && (
-                  <p className="rounded-lg border border-red-500/35 bg-red-500/10 px-3 py-2 text-xs text-red-300">
+                  <p className="rounded-lg border border-red-500/35 bg-red-500/10 px-3 py-2 text-xs text-red-400">
                     {error}
                   </p>
                 )}
@@ -272,7 +272,7 @@ export function BookingProvider({ children }: { children: React.ReactNode }) {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="mt-2 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#0033FF] py-3.5 text-sm font-semibold text-white shadow-[0_0_24px_rgba(0,51,255,0.45)] transition hover:bg-[#1D4ED8] disabled:opacity-60"
+                  className="btn-editorial mt-2 inline-flex w-full items-center justify-center gap-2 rounded-lg py-3.5 text-xs font-semibold uppercase tracking-wider disabled:opacity-60"
                 >
                   <Mail className="h-4 w-4" />
                   {submitting ? "Submitting..." : "Confirm Service Slot"}

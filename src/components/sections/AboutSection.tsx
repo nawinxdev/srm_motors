@@ -5,7 +5,7 @@ const PILLARS = [
   {
     icon: Award,
     title: "Authorized Blue Square",
-    body: "Experience Yamaha's flagship global retail standard with digital bike bays, riding gear lounge, and transparent on-road pricing.",
+    body: "Experience Yamaha's flagship global retail standard with digital bike bays, riding gear lounge, and transparent showroom guidance.",
   },
   {
     icon: ShieldCheck,
@@ -23,15 +23,18 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative border-t border-white/10 bg-[#05070B] py-24"
+      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-surface)] py-24 transition-colors duration-300"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-6">
-            <h2 className="font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-              Built for riders who demand Yamaha precision
+            <span className="font-mono text-[11px] tracking-[0.25em] text-[var(--text-muted)] uppercase">
+              About SRM Motors
+            </span>
+            <h2 className="mt-2 font-condensed text-4xl font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-5xl">
+              Built for Riders Who Demand Yamaha Precision
             </h2>
-            <p className="mt-4 text-base leading-relaxed text-slate-400">
+            <p className="mt-4 text-sm leading-relaxed text-[var(--text-secondary)] sm:text-base">
               {SHOWROOM.description}
             </p>
 
@@ -40,12 +43,14 @@ export default function AboutSection() {
               {SHOWROOM.stats.map((stat) => (
                 <div
                   key={stat.label}
-                  className="glass-hud hud-corners rounded-2xl p-5"
+                  className="glass-hud rounded-2xl p-5 transition hover:border-[var(--border-active)]"
                 >
-                  <p className="font-mono text-2xl font-bold text-[#00E5FF] sm:text-3xl">
+                  <p className="font-condensed text-3xl font-bold text-[var(--text-primary)] sm:text-4xl">
                     {stat.value}
                   </p>
-                  <p className="mt-1 text-xs text-slate-400">{stat.label}</p>
+                  <p className="mt-1 text-xs text-[var(--text-secondary)]">
+                    {stat.label}
+                  </p>
                 </div>
               ))}
             </div>
@@ -58,17 +63,17 @@ export default function AboutSection() {
               return (
                 <div
                   key={pillar.title}
-                  className="glass-hud rounded-2xl p-6 transition hover:border-[#00E5FF]/40"
+                  className="glass-hud rounded-2xl p-6 transition hover:border-[var(--border-active)]"
                 >
                   <div className="flex items-start gap-4">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#0033FF]/20 text-[#00E5FF]">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-[var(--border-hud)] bg-[var(--bg-obsidian)] text-[var(--text-primary)]">
                       <Icon className="h-5 w-5" />
                     </div>
                     <div>
-                      <h3 className="font-display text-lg font-bold text-white">
+                      <h3 className="font-condensed text-xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
                         {pillar.title}
                       </h3>
-                      <p className="mt-1.5 text-sm leading-relaxed text-slate-400">
+                      <p className="mt-1.5 text-sm leading-relaxed text-[var(--text-secondary)]">
                         {pillar.body}
                       </p>
                     </div>

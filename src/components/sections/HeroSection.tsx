@@ -4,6 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
+import { ArrowUpRight } from "lucide-react";
 import { getHeroBikes } from "@/data/bikes";
 import { useTheme } from "@/components/layout/ThemeContext";
 
@@ -11,7 +12,7 @@ export default function HeroSection() {
   const { theme } = useTheme();
   const heroBikes = getHeroBikes();
 
-  // Default to stealth Metallic Black on Yamaha R2 (matches dark editorial reference)
+  // Default to stealth Metallic Black on Yamaha R2
   const blackIdx = Math.max(
     0,
     heroBikes[0].colors.findIndex((c) => c.name.toLowerCase().includes("black"))
@@ -28,6 +29,10 @@ export default function HeroSection() {
     setColorIndex(idx === 0 ? blackIdx : 0);
   };
 
+  const podiumHref = `/bikes/${activeBike.slug}?color=${encodeURIComponent(
+    activeColor.name
+  )}`;
+
   return (
     <section
       id="hero"
@@ -39,13 +44,13 @@ export default function HeroSection() {
         className={`pointer-events-none absolute inset-0 ${
           theme === "dark"
             ? "bg-[radial-gradient(ellipse_at_50%_45%,rgba(255,255,255,0.055)_0%,rgba(17,18,20,0)_65%)]"
-            : "bg-[radial-gradient(ellipse_at_50%_45%,rgba(0,51,255,0.05)_0%,rgba(245,247,250,0)_65%)]"
+            : "bg-[radial-gradient(ellipse_at_50%_45%,rgba(17,18,20,0.05)_0%,rgba(245,247,250,0)_65%)]"
         }`}
       />
 
       {/* Main Content Container */}
       <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between">
-        {/* TOP ROW: Bold Condensed Headline (left) + Editorial Intro Copy (right) */}
+        {/* TOP ROW: Bold Condensed Headline (left) + Editorial Copy (right) */}
         <div className="grid grid-cols-1 items-start gap-4 pt-2 lg:grid-cols-12 lg:items-end">
           <h1 className="font-condensed text-5xl leading-[0.95] font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-7xl lg:col-span-8 lg:text-[5.25rem]">
             PASSION FOR RIDING,
@@ -56,9 +61,8 @@ export default function HeroSection() {
           </p>
         </div>
 
-        {/* CENTER STAGE: Giant Faded "PERFECTED" Backdrop + Overlapping R2 Bike + Right Action Block */}
+        {/* CENTER STAGE: Giant Faded "PERFECTED" Backdrop + Clickable Bike + Right Swatches */}
         <div className="relative my-auto py-6 lg:py-2">
-          {/* Giant Faded Metallic Wordmark Behind the Motorcycle */}
           <div
             aria-hidden="true"
             className="pointer-events-none select-none overflow-hidden text-center"
@@ -74,15 +78,17 @@ export default function HeroSection() {
             </span>
           </div>
 
-          {/* Foreground Grid: Overlapping Bike (Left/Center) + Swatches & Explore CTA (Right) */}
           <div className="relative z-10 -mt-[12vw] grid grid-cols-1 items-end gap-8 sm:-mt-[10vw] lg:-mt-40 lg:grid-cols-12">
-            {/* Hero Bike Render */}
+            {/* Clickable Hero Bike -> Navigates directly to its Podium Page */}
             <div className="relative lg:col-span-8">
-              <div className="relative mx-auto aspect-[16/10] w-full max-w-3xl">
-                {/* Soft Grounded Studio Shadow */}
+              <Link
+                href={podiumHref}
+                aria-label={`Open ${activeBike.name} (${activeColor.name}) on the 3D Podium`}
+                className="group relative mx-auto block aspect-[16/10] w-full max-w-3xl cursor-pointer focus:outline-none"
+              >
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute right-14 bottom-2 left-14 h-10 rounded-full blur-2xl ${
+                  className={`pointer-events-none absolute right-14 bottom-2 left-14 h-10 rounded-full blur-2xl transition-opacity duration-300 group-hover:opacity-100 ${
                     theme === "dark" ? "bg-black/85" : "bg-slate-900/25"
                   }`}
                 />
@@ -94,7 +100,7 @@ export default function HeroSection() {
                     animate={{ opacity: 1, x: 0 }}
                     exit={{ opacity: 0, x: -16 }}
                     transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-                    className="relative h-full w-full"
+                    className="relative h-full w-full transition-transform duration-500 ease-out group-hover:scale-[1.03]"
                   >
                     {activeColor.image && (
                       <Image
@@ -108,16 +114,15 @@ export default function HeroSection() {
                     )}
                   </motion.div>
                 </AnimatePresence>
-              </div>
+              </Link>
             </div>
 
-            {/* Right-Side Editorial Action Area (No Price, No Book Test Ride) */}
+            {/* Right-Side Minimal Block: Model, Swatches, Podium Entry Hint (no Explore Bikes, no Price) */}
             <div className="flex flex-col items-start pb-4 lg:col-span-4 lg:pb-12">
               <span className="font-mono text-[11px] tracking-[0.22em] text-[var(--text-secondary)] uppercase">
                 {activeBike.code} · {activeColor.name}
               </span>
 
-              {/* Color Swatches */}
               <div className="mt-3 flex items-center gap-2.5">
                 {activeBike.colors.map((color, idx) => {
                   const selected = idx === colorIndex;
@@ -139,30 +144,18 @@ export default function HeroSection() {
                 })}
               </div>
 
-              {/* Metallic Pill CTA + Clean Text Link (matching reference buttons) */}
-              <div className="mt-6 flex flex-wrap items-center gap-5">
-                <a
-                  href="#lineup"
-                  className={`inline-flex items-center justify-center rounded-lg px-5 py-2.5 text-xs font-semibold transition ${
-                    theme === "dark"
-                      ? "bg-gradient-to-b from-white/30 to-white/15 text-white ring-1 ring-white/25 backdrop-blur-md hover:from-white/40 hover:to-white/20"
-                      : "bg-[#111214] text-white hover:bg-slate-800"
-                  }`}
-                >
-                  Explore Bikes
-                </a>
-                <Link
-                  href={`/bikes/${activeBike.slug}`}
-                  className="text-xs font-medium text-[var(--text-secondary)] transition hover:text-[var(--text-primary)]"
-                >
-                  View Specs
-                </Link>
-              </div>
+              <Link
+                href={podiumHref}
+                className="mt-6 inline-flex items-center gap-1.5 font-mono text-xs tracking-wider text-[var(--text-secondary)] uppercase transition hover:text-[var(--text-primary)]"
+              >
+                Click bike to enter podium
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </Link>
             </div>
           </div>
         </div>
 
-        {/* BOTTOM-LEFT: Minimal Vertical Slide Dots (R2 / R2M switcher matching reference) */}
+        {/* BOTTOM-LEFT: Minimal Vertical Slide Dots */}
         <div className="flex items-center justify-between pt-2">
           <div
             className="flex flex-col items-center gap-2"

@@ -1,17 +1,46 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Gauge, Mail } from "lucide-react";
 import { type BikeModel } from "@/data/bikes";
 import BikeStageImage from "@/components/bike/BikeStageImage";
+import { useTheme } from "@/components/layout/ThemeContext";
+
+const ShowroomStage = dynamic(
+  () => import("@/components/three/ShowroomStage"),
+  {
+    ssr: false,
+    loading: () => (
+      <div
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(255,255,255,0.06)_0%,transparent_70%)]"
+        aria-hidden="true"
+      />
+    ),
+  }
+);
 
 interface BikeDetailClientProps {
   bike: BikeModel;
 }
 
 export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
+  const { theme } = useTheme();
+  const searchParams = useSearchParams();
+  const initialColorParam = searchParams.get("color");
+
   const [colorIdx, setColorIdx] = useState(0);
+
+  useEffect(() => {
+    if (!initialColorParam) return;
+    const match = bike.colors.findIndex(
+      (c) => c.name.toLowerCase() === initialColorParam.toLowerCase()
+    );
+    if (match >= 0) setColorIdx(match);
+  }, [initialColorParam, bike.colors]);
+
   const activeColor = bike.colors[colorIdx] ?? bike.colors[0];
 
   const telemetryRows = [
@@ -33,138 +62,181 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
   ];
 
   return (
-    <div className="mx-auto max-w-7xl px-4 pt-28 pb-24 sm:px-6 lg:px-8">
-      <Link
-        href="/#lineup"
-        className="inline-flex items-center gap-2 text-sm text-slate-400 transition hover:text-[#00E5FF]"
-      >
-        <ArrowLeft className="h-4 w-4" />
-        Back to lineup
-      </Link>
+    <div className="bg-[var(--bg-obsidian)] transition-colors duration-300">
+      {/* EDITORIAL MONOCHROME 3D BLENDER PODIUM HERO */}
+      <section className="relative flex min-h-[88vh] flex-col justify-between overflow-hidden px-6 pt-24 pb-12 sm:px-10 lg:px-16">
+        <ShowroomStage theme={theme} />
 
-      {/* Studio Header Grid */}
-      <div className="mt-8 grid grid-cols-1 items-center gap-10 lg:grid-cols-12">
-        <div className="glass-hud hud-corners relative aspect-[16/10] w-full rounded-3xl p-4 lg:col-span-7">
-          <BikeStageImage
-            bike={bike}
-            color={activeColor}
-            priority
-            sizes="(max-width: 1024px) 100vw, 60vw"
-          />
-        </div>
+        {/* Subtle radial edge vignette */}
+        <div
+          aria-hidden="true"
+          className={`pointer-events-none absolute inset-0 z-[1] ${
+            theme === "light"
+              ? "bg-[radial-gradient(circle_at_50%_52%,transparent_32%,rgba(245,247,250,0.88)_90%)]"
+              : "bg-[radial-gradient(circle_at_50%_52%,transparent_28%,rgba(17,18,20,0.88)_90%)]"
+          }`}
+        />
 
-        <div className="lg:col-span-5">
-          <span className="rounded-md bg-[#0033FF]/20 px-3 py-1 font-mono text-xs font-semibold text-[#00E5FF]">
-            {bike.category} · {bike.code}
-          </span>
-          <h1 className="mt-4 font-display text-4xl font-extrabold tracking-tight text-white sm:text-5xl">
-            {bike.name}
-          </h1>
-          <p className="mt-2 text-base text-slate-300">{bike.tagline}</p>
+        <div className="relative z-10 mx-auto flex w-full max-w-7xl flex-1 flex-col justify-between">
+          {/* Top Bar: Back Link + Model Heading */}
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <Link
+                href="/"
+                className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-[var(--text-secondary)] uppercase transition hover:text-[var(--text-primary)]"
+              >
+                <ArrowLeft className="h-3.5 w-3.5" />
+                Back to Showroom
+              </Link>
+              <h1 className="mt-4 font-condensed text-5xl leading-[0.95] font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-7xl">
+                {bike.name}
+              </h1>
+              <p className="mt-2 max-w-md text-sm text-[var(--text-secondary)]">
+                {bike.tagline}
+              </p>
+            </div>
 
-          {/* Color Switcher */}
-          <div className="mt-6">
-            <p className="text-xs text-slate-400">
-              Selected finish:{" "}
-              <span className="font-medium text-white">{activeColor.name}</span>
-            </p>
-            <div className="mt-2.5 flex flex-wrap gap-3">
-              {bike.colors.map((c, idx) => (
-                <button
-                  key={c.name}
-                  type="button"
-                  onClick={() => setColorIdx(idx)}
-                  aria-label={`Select ${c.name}`}
-                  className={`h-9 w-9 rounded-full border transition ${
-                    idx === colorIdx
-                      ? "scale-110 border-[#00E5FF] ring-2 ring-[#00E5FF]/40"
-                      : "border-white/25 hover:scale-105"
-                  }`}
-                  style={{ backgroundColor: c.hex }}
-                />
-              ))}
+            <span className="font-mono text-xs tracking-[0.22em] text-[var(--text-muted)] uppercase">
+              {bike.category} · {bike.code}
+            </span>
+          </div>
+
+          {/* Center Podium Bike + Giant Faded Model Code */}
+          <div className="relative my-auto py-6">
+            <div
+              aria-hidden="true"
+              className="pointer-events-none select-none overflow-hidden text-center"
+            >
+              <span
+                className={`block font-condensed text-[20vw] leading-[0.82] font-bold uppercase sm:text-[16vw] xl:text-[13rem] bg-clip-text text-transparent ${
+                  theme === "dark"
+                    ? "bg-gradient-to-b from-white/22 via-white/8 to-transparent"
+                    : "bg-gradient-to-b from-slate-900/18 via-slate-900/6 to-transparent"
+                }`}
+              >
+                {bike.code}
+              </span>
+            </div>
+
+            <div className="relative z-10 mx-auto -mt-[11vw] aspect-[16/9] w-full max-w-3xl sm:-mt-[9vw] lg:-mt-36">
+              <BikeStageImage
+                bike={bike}
+                color={activeColor}
+                priority
+                sizes="(max-width: 1024px) 100vw, 768px"
+              />
             </div>
           </div>
 
-          {/* Primary Action */}
-          <div className="mt-8">
+          {/* Bottom Podium Bar: Color Swatches + Request Quote */}
+          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
+            <div className="glass-hud flex items-center gap-3.5 rounded-full px-5 py-2.5">
+              <div className="flex items-center gap-2.5">
+                {bike.colors.map((c, idx) => (
+                  <button
+                    key={c.name}
+                    type="button"
+                    onClick={() => setColorIdx(idx)}
+                    aria-label={`Select ${c.name}`}
+                    title={c.name}
+                    className={`h-6 w-6 rounded-full border transition-transform ${
+                      idx === colorIdx
+                        ? "scale-115 border-[var(--text-primary)] ring-2 ring-[var(--text-primary)]/30"
+                        : "border-white/25 hover:scale-105"
+                    }`}
+                    style={{ backgroundColor: c.hex }}
+                  />
+                ))}
+              </div>
+              <span className="h-4 w-px bg-[var(--border-hud)]" />
+              <span className="font-mono text-xs text-[var(--text-primary)]">
+                {activeColor.name}
+              </span>
+            </div>
+
             <Link
               href="/#quote"
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0033FF] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_0_28px_rgba(0,51,255,0.45)] transition hover:bg-[#1D4ED8]"
+              className="btn-editorial inline-flex items-center gap-2 rounded-lg px-6 py-3 text-xs font-semibold uppercase tracking-wider"
             >
-              <Mail className="h-4 w-4" />
+              <Mail className="h-3.5 w-3.5" />
               Request Quote
             </Link>
           </div>
         </div>
-      </div>
+      </section>
 
-      {/* Telemetry & Highlights */}
-      <div className="mt-16 grid grid-cols-1 gap-8 lg:grid-cols-12">
-        <div className="glass-hud rounded-2xl p-6 lg:col-span-5">
-          <div className="flex items-center gap-2">
-            <Gauge className="h-5 w-5 text-[#00E5FF]" />
-            <h2 className="font-display text-xl font-bold text-white">
-              Performance Telemetry
-            </h2>
-          </div>
-          <div className="mt-6 space-y-5">
-            {telemetryRows.map((row) => (
-              <div key={row.label}>
-                <div className="flex justify-between text-xs">
-                  <span className="text-slate-300">{row.label}</span>
-                  <span className="font-mono text-[#00E5FF]">
-                    {row.value}/100
-                  </span>
-                </div>
-                <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-white/10">
-                  <div
-                    className="h-full rounded-full bg-gradient-to-r from-[#0033FF] to-[#00E5FF]"
-                    style={{ width: `${row.value}%` }}
-                  />
-                </div>
-              </div>
-            ))}
-          </div>
+      {/* TELEMETRY & FULL TECHNICAL SPECS */}
+      <section className="border-t border-[var(--border-hud)] bg-[var(--bg-surface)] py-20">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-6 sm:px-10 lg:grid-cols-12 lg:px-16">
+          <div className="glass-hud rounded-2xl p-6 sm:p-8 lg:col-span-5">
+            <div className="flex items-center gap-2">
+              <Gauge className="h-5 w-5 text-[var(--text-primary)]" />
+              <h2 className="font-condensed text-2xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
+                Performance Telemetry
+              </h2>
+            </div>
 
-          <div className="mt-8 border-t border-white/10 pt-6">
-            <h3 className="font-display text-base font-bold text-white">
-              Key Highlights
-            </h3>
-            <ul className="mt-3 space-y-2.5">
-              {bike.highlights.map((h) => (
-                <li
-                  key={h}
-                  className="flex items-start gap-2.5 text-sm text-slate-300"
-                >
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#00E5FF]" />
-                  <span>{h}</span>
-                </li>
+            <div className="mt-6 space-y-5">
+              {telemetryRows.map((row) => (
+                <div key={row.label}>
+                  <div className="flex justify-between text-xs">
+                    <span className="text-[var(--text-secondary)]">
+                      {row.label}
+                    </span>
+                    <span className="font-mono text-[var(--text-primary)]">
+                      {row.value}/100
+                    </span>
+                  </div>
+                  <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--border-hud)]">
+                    <div
+                      className="h-full rounded-full bg-[var(--text-primary)]"
+                      style={{ width: `${row.value}%` }}
+                    />
+                  </div>
+                </div>
               ))}
-            </ul>
+            </div>
+
+            <div className="mt-8 border-t border-[var(--border-hud)] pt-6">
+              <h3 className="font-condensed text-lg font-bold tracking-wide text-[var(--text-primary)] uppercase">
+                Key Highlights
+              </h3>
+              <ul className="mt-3 space-y-2.5">
+                {bike.highlights.map((h) => (
+                  <li
+                    key={h}
+                    className="flex items-start gap-2.5 text-sm text-[var(--text-secondary)]"
+                  >
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-primary)]" />
+                    <span>{h}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <div className="glass-hud rounded-2xl p-6 sm:p-8 lg:col-span-7">
+            <h2 className="font-condensed text-2xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
+              Technical Specifications
+            </h2>
+            <dl className="mt-6 divide-y divide-[var(--border-hud)]">
+              {specRows.map((spec) => (
+                <div
+                  key={spec.label}
+                  className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3 sm:gap-4"
+                >
+                  <dt className="text-sm text-[var(--text-secondary)]">
+                    {spec.label}
+                  </dt>
+                  <dd className="font-mono text-sm text-[var(--text-primary)] sm:col-span-2">
+                    {spec.value}
+                  </dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
-
-        {/* Technical Specs Table */}
-        <div className="glass-hud rounded-2xl p-6 lg:col-span-7">
-          <h2 className="font-display text-xl font-bold text-white">
-            Technical Specifications
-          </h2>
-          <dl className="mt-6 divide-y divide-white/10">
-            {specRows.map((spec) => (
-              <div
-                key={spec.label}
-                className="grid grid-cols-1 gap-1 py-3.5 sm:grid-cols-3 sm:gap-4"
-              >
-                <dt className="text-sm text-slate-400">{spec.label}</dt>
-                <dd className="font-mono text-sm text-white sm:col-span-2">
-                  {spec.value}
-                </dd>
-              </div>
-            ))}
-          </dl>
-        </div>
-      </div>
+      </section>
     </div>
   );
 }

@@ -1,3 +1,4 @@
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { BIKES, getBikeBySlug } from "@/data/bikes";
@@ -18,8 +19,8 @@ export async function generateMetadata({
   const bike = getBikeBySlug(slug);
   if (!bike) return { title: "Model Not Found" };
   return {
-    title: `${bike.name} (${bike.code})`,
-    description: `${bike.tagline} — Explore specifications, color options, and book a test ride at SRM Motors Yamaha.`,
+    title: `${bike.name} (${bike.code}) — Podium`,
+    description: `${bike.tagline} — Explore specifications and color finishes on the SRM Motors Yamaha Podium.`,
   };
 }
 
@@ -33,10 +34,12 @@ export default async function BikeDetailPage({
   if (!bike) notFound();
 
   return (
-    <div className="min-h-screen bg-[#05070B]">
+    <div className="min-h-screen bg-[var(--bg-obsidian)]">
       <Navbar />
       <main>
-        <BikeDetailClient bike={bike} />
+        <Suspense fallback={null}>
+          <BikeDetailClient bike={bike} />
+        </Suspense>
       </main>
       <Footer />
     </div>

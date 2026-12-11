@@ -47,6 +47,7 @@ status: complete
 - [[2026-12-11-Phase-8-Blender-Cinematic-Intro-Video]] — Free Blender EEVEE cinematic intro `.mp4` + seamless black-tunnel reveal in Hero
 - [[2026-12-12-Phase-9-Real-R2-Hero-Video]] — Attached & web-optimized user's 4K `r2_video.mp4` (28.12 MB → 2.96 MB + poster) with pure playback & Unmute/Skip/Replay controls
 - [[2026-12-12-Phase-10-Editorial-Reference-Hero]] — Matched editorial Dribbble reference layout (`PASSION FOR RIDING, PERFECTED`), pill theme switch + compact Menu, zero video/price
+- [[2026-12-12-Phase-11-Unified-Editorial-Monochrome]] — Clickable Hero bike → monochrome Blender 3D Podium, unified editorial monochrome theme across all sections
 
 > [!tip] How to Use This Vault
 > Open `N:\Projects\srm_motors\vault` as a vault in **Obsidian**. Make sure the **Bases** core plugin is enabled (*Settings → Core plugins → Bases*) so [[Task-Tracker.base]] renders as an interactive Kanban board and table.

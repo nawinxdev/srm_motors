@@ -15,16 +15,22 @@ export default function LineupSection() {
       : BIKES.filter((b) => b.category === selectedCategory);
 
   return (
-    <section id="lineup" className="relative bg-[#05070B] py-24">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section
+      id="lineup"
+      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-surface)] py-24 transition-colors duration-300"
+    >
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-xl">
-            <h2 className="font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-              The Yamaha showroom lineup
+            <span className="font-mono text-[11px] tracking-[0.25em] text-[var(--text-muted)] uppercase">
+              Showroom Collection
+            </span>
+            <h2 className="mt-2 font-condensed text-4xl font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-5xl">
+              The Yamaha Lineup
             </h2>
-            <p className="mt-3 text-base text-slate-400">
-              Switch colors live and inspect full technical telemetry for every
-              model on the showroom floor.
+            <p className="mt-3 text-sm text-[var(--text-secondary)] sm:text-base">
+              Switch finishes live and click any motorcycle to step onto its
+              dedicated 3D Podium.
             </p>
           </div>
 
@@ -38,8 +44,8 @@ export default function LineupSection() {
                   onClick={() => setSelectedCategory(category)}
                   className={`rounded-full px-4 py-2 text-xs font-semibold transition ${
                     active
-                      ? "bg-[#0033FF] text-white shadow-[0_0_20px_rgba(0,51,255,0.45)]"
-                      : "border border-white/12 bg-white/5 text-slate-300 hover:border-white/25 hover:text-white"
+                      ? "bg-[var(--text-primary)] text-[var(--bg-obsidian)]"
+                      : "border border-[var(--border-hud)] bg-[var(--bg-glass)] text-[var(--text-secondary)] hover:border-[var(--border-active)] hover:text-[var(--text-primary)]"
                   }`}
                 >
                   {category}

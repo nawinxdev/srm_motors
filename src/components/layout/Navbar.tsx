@@ -48,7 +48,7 @@ export default function Navbar() {
             <span
               className={`h-5 w-5 rounded-full transition-all duration-300 ${
                 theme === "dark"
-                  ? "translate-x-6 bg-white shadow-[0_0_12px_rgba(0,229,255,0.85)]"
+                  ? "translate-x-6 bg-white shadow-[0_0_12px_rgba(255,255,255,0.65)]"
                   : "translate-x-0 bg-[#111214] shadow-sm"
               }`}
             />

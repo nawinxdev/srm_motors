@@ -52,14 +52,14 @@ export default function TelemetrySection() {
 
     const ctx = gsap.context(() => {
       gsap.from(".telemetry-card", {
-        y: 36,
+        y: 32,
         opacity: 0,
-        duration: 0.75,
-        stagger: 0.12,
+        duration: 0.7,
+        stagger: 0.1,
         ease: "power3.out",
         scrollTrigger: {
           trigger: el,
-          start: "top 78%",
+          start: "top 80%",
           once: true,
         },
       });
@@ -67,12 +67,12 @@ export default function TelemetrySection() {
       gsap.from(".telemetry-bar-fill", {
         scaleX: 0,
         transformOrigin: "left center",
-        duration: 1.0,
-        stagger: 0.12,
+        duration: 0.9,
+        stagger: 0.1,
         ease: "power3.out",
         scrollTrigger: {
           trigger: el,
-          start: "top 72%",
+          start: "top 75%",
           once: true,
         },
       });
@@ -85,14 +85,17 @@ export default function TelemetrySection() {
     <section
       id="telemetry"
       ref={sectionRef}
-      className="relative overflow-hidden border-y border-white/10 bg-[#070B12] py-24 bg-hud-grid"
+      className="relative overflow-hidden border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)] py-24 transition-colors duration-300"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="max-w-2xl">
-          <h2 className="font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-            Track telemetry engineered for every ride
+          <span className="font-mono text-[11px] tracking-[0.25em] text-[var(--text-muted)] uppercase">
+            Engineering Precision
+          </span>
+          <h2 className="mt-2 font-condensed text-4xl font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-5xl">
+            Track Telemetry Built for Every Ride
           </h2>
-          <p className="mt-4 text-base text-slate-400">
+          <p className="mt-3 text-sm text-[var(--text-secondary)] sm:text-base">
             Every Yamaha machine on the SRM Motors floor carries race-bred
             aerodynamics, digital cockpit intelligence, and chassis precision.
           </p>
@@ -104,33 +107,35 @@ export default function TelemetrySection() {
             return (
               <div
                 key={item.title}
-                className="telemetry-card glass-hud hud-corners flex flex-col justify-between rounded-2xl p-6"
+                className="telemetry-card glass-hud flex flex-col justify-between rounded-2xl p-6 transition hover:border-[var(--border-active)]"
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0033FF]/20 text-[#00E5FF]">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border-hud)] bg-[var(--bg-surface)] text-[var(--text-primary)]">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <span className="font-mono text-xs font-semibold text-[#00E5FF]">
+                    <span className="font-mono text-[11px] text-[var(--text-secondary)]">
                       {item.metric}
                     </span>
                   </div>
-                  <h3 className="mt-5 font-display text-lg font-bold text-white">
+                  <h3 className="mt-5 font-condensed text-xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
                     {item.title}
                   </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                  <p className="mt-2 text-sm leading-relaxed text-[var(--text-secondary)]">
                     {item.description}
                   </p>
                 </div>
 
                 <div className="mt-6">
-                  <div className="flex items-center justify-between font-mono text-[11px] text-slate-400">
+                  <div className="flex items-center justify-between font-mono text-[11px] text-[var(--text-muted)]">
                     <span>Index</span>
-                    <span className="text-white">{item.score}/100</span>
+                    <span className="text-[var(--text-primary)]">
+                      {item.score}/100
+                    </span>
                   </div>
-                  <div className="mt-1.5 h-1.5 w-full overflow-hidden rounded-full bg-white/10">
+                  <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-[var(--border-hud)]">
                     <div
-                      className="telemetry-bar-fill h-full rounded-full bg-gradient-to-r from-[#0033FF] to-[#00E5FF]"
+                      className="telemetry-bar-fill h-full rounded-full bg-[var(--text-primary)]"
                       style={{ width: `${item.score}%` }}
                     />
                   </div>

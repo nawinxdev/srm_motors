@@ -10,7 +10,6 @@ interface ServiceSectionProps {
 const PACKAGES = [
   {
     name: "Express 45-Min Service",
-    price: "₹1,299",
     badge: "Fast Bay",
     icon: Clock,
     items: [
@@ -22,7 +21,6 @@ const PACKAGES = [
   },
   {
     name: "Full Synthetic Periodic Care",
-    price: "₹2,499",
     badge: "Most Popular",
     featured: true,
     icon: Wrench,
@@ -35,7 +33,6 @@ const PACKAGES = [
   },
   {
     name: "R-Series Track Inspection",
-    price: "₹3,899",
     badge: "Supersport",
     icon: Sparkles,
     items: [
@@ -50,18 +47,22 @@ const PACKAGES = [
 export default function ServiceSection({ onBookService }: ServiceSectionProps) {
   const { openService } = useBooking();
   const triggerService = onBookService ?? openService;
+
   return (
     <section
       id="service"
-      className="relative border-t border-white/10 bg-[#070B12] py-24 bg-hud-grid"
+      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)] py-24 transition-colors duration-300"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
           <div className="max-w-2xl">
-            <h2 className="font-display text-3xl font-extrabold tracking-tight text-white sm:text-5xl">
-              Factory-grade Yamaha service center
+            <span className="font-mono text-[11px] tracking-[0.25em] text-[var(--text-muted)] uppercase">
+              Authorized Care
+            </span>
+            <h2 className="mt-2 font-condensed text-4xl font-bold tracking-tight text-[var(--text-primary)] uppercase sm:text-5xl">
+              Factory-Grade Yamaha Service Center
             </h2>
-            <p className="mt-3 text-base text-slate-400">
+            <p className="mt-3 text-sm text-[var(--text-secondary)] sm:text-base">
               Genuine Yamalube oils, 100% original spare parts, digital FI
               diagnostics, and doorstep pickup & drop available.
             </p>
@@ -69,9 +70,9 @@ export default function ServiceSection({ onBookService }: ServiceSectionProps) {
           <button
             type="button"
             onClick={() => triggerService()}
-            className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0033FF] px-6 py-3 text-sm font-semibold text-white shadow-[0_0_24px_rgba(0,51,255,0.45)] transition hover:bg-[#1D4ED8]"
+            className="btn-editorial inline-flex items-center justify-center gap-2 rounded-lg px-6 py-3 text-xs font-semibold uppercase tracking-wider"
           >
-            <Wrench className="h-4 w-4" />
+            <Wrench className="h-3.5 w-3.5" />
             Schedule Service Bay
           </button>
         </div>
@@ -82,36 +83,30 @@ export default function ServiceSection({ onBookService }: ServiceSectionProps) {
             return (
               <div
                 key={pkg.name}
-                className={`glass-hud hud-corners flex flex-col justify-between rounded-2xl p-6 ${
-                  pkg.featured ? "border-[#00E5FF]/45 shadow-[0_0_40px_rgba(0,51,255,0.18)]" : ""
+                className={`glass-hud flex flex-col justify-between rounded-2xl p-6 transition hover:border-[var(--border-active)] ${
+                  pkg.featured ? "border-[var(--border-active)]" : ""
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between">
-                    <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-[#0033FF]/20 text-[#00E5FF]">
+                    <div className="flex h-10 w-10 items-center justify-center rounded-xl border border-[var(--border-hud)] bg-[var(--bg-surface)] text-[var(--text-primary)]">
                       <Icon className="h-5 w-5" />
                     </div>
-                    <span className="rounded-full border border-white/15 bg-white/5 px-3 py-1 font-mono text-[11px] text-[#00E5FF]">
+                    <span className="rounded-full border border-[var(--border-hud)] bg-[var(--bg-surface)] px-3 py-1 font-mono text-[11px] text-[var(--text-secondary)]">
                       {pkg.badge}
                     </span>
                   </div>
-                  <h3 className="mt-5 font-display text-xl font-bold text-white">
+                  <h3 className="mt-5 font-condensed text-2xl font-bold tracking-wide text-[var(--text-primary)] uppercase">
                     {pkg.name}
                   </h3>
-                  <p className="mt-2 font-mono text-2xl font-bold text-white">
-                    {pkg.price}{" "}
-                    <span className="font-sans text-xs font-normal text-slate-400">
-                      starting
-                    </span>
-                  </p>
 
                   <ul className="mt-6 space-y-3">
                     {pkg.items.map((item) => (
                       <li
                         key={item}
-                        className="flex items-start gap-2.5 text-sm text-slate-300"
+                        className="flex items-start gap-2.5 text-sm text-[var(--text-secondary)]"
                       >
-                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#00E5FF]" />
+                        <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[var(--text-primary)]" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -121,10 +116,10 @@ export default function ServiceSection({ onBookService }: ServiceSectionProps) {
                 <button
                   type="button"
                   onClick={() => triggerService(pkg.name)}
-                  className={`mt-8 w-full rounded-xl py-3 text-sm font-semibold transition ${
+                  className={`mt-8 w-full rounded-lg py-3 text-xs font-semibold uppercase tracking-wider transition ${
                     pkg.featured
-                      ? "bg-[#0033FF] text-white hover:bg-[#1D4ED8]"
-                      : "border border-white/15 bg-white/5 text-white hover:border-[#00E5FF]/50 hover:bg-white/10"
+                      ? "btn-editorial"
+                      : "border border-[var(--border-hud)] bg-[var(--bg-surface)] text-[var(--text-primary)] hover:border-[var(--border-active)]"
                   }`}
                 >
                   Book {pkg.badge}

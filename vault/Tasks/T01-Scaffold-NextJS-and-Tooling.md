@@ -3,7 +3,7 @@ title: T01 — Scaffold Next.js App & Core Tooling
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M1 - Foundation
 priority: 1
 area: Setup

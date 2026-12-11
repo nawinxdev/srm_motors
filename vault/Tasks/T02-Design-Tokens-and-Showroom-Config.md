@@ -3,7 +3,7 @@ title: T02 — Design Tokens & Showroom Config
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M1 - Foundation
 priority: 1
 area: Design System

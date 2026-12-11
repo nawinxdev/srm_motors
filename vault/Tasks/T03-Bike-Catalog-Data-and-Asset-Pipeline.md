@@ -3,7 +3,7 @@ title: T03 — Bike Catalog Data & Asset Pipeline
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M1 - Foundation
 priority: 1
 area: Data

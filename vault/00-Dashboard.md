@@ -32,7 +32,7 @@ status: planning
 
 - [x] Discovery & architecture alignment (`/grill-me`)
 - [x] Obsidian vault & blueprint creation
-- [ ] **M1 — Foundation:** Next.js App Router scaffold, Tailwind theme tokens, `showroom.ts` config, bike data pipeline
+- [x] **M1 — Foundation:** Next.js App Router scaffold, Tailwind theme tokens, `showroom.ts` & `mail.ts` config, bike data pipeline
 - [ ] **M2 — 3D & Cinematic Hero:** React Three Fiber futuristic showroom stage, Lenis smooth scroll, GSAP ScrollTrigger hero choreography
 - [ ] **M3 — Interactive Lineup & Details:** Category filters, real-time color switcher (`R2` / `R2M`), `/bikes/[slug]` detail page with telemetry specs
 - [ ] **M4 — Showroom Experience:** About SRM Motors, Service Center & maintenance packages, interactive EMI Calculator

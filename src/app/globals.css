@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #05070b;
+  --bg-carbon: #0b0f17;
+  --bg-glass: rgba(13, 19, 31, 0.72);
+  --yamaha-blue: #0033ff;
+  --yamaha-blue-glow: #1d4ed8;
+  --telemetry-cyan: #00e5ff;
+  --racing-crimson: #ff2a4b;
+  --text-primary: #f4f7fc;
+  --text-secondary: #94a3b8;
+  --text-muted: #475569;
+  --border-hud: rgba(148, 163, 184, 0.14);
+  --border-active: rgba(0, 229, 255, 0.45);
+}
+
+@theme inline {
+  --font-display: var(--font-syne), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  scroll-behavior: auto;
+}
+
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle cyber-showroom grid background */
+.bg-hud-grid {
+  background-image:
+    linear-gradient(to right, rgba(148, 163, 184, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+/* Metallic glass panel */
+.glass-hud {
+  background: var(--bg-glass);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-hud);
+}
+
+/* Precision HUD corner ticks */
+.hud-corners {
+  position: relative;
+}
+.hud-corners::before,
+.hud-corners::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  border-color: rgba(0, 229, 255, 0.55);
+  transition: border-color 250ms ease, width 250ms ease, height 250ms ease;
+}
+.hud-corners::before {
+  top: -1px;
+  left: -1px;
+  border-top: 1.5px solid;
+  border-left: 1.5px solid;
+}
+.hud-corners::after {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 1.5px solid;
+  border-right: 1.5px solid;
+}
+.hud-corners:hover::before,
+.hud-corners:hover::after {
+  border-color: var(--telemetry-cyan);
+  width: 16px;
+  height: 16px;
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #05070b;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 51, 255, 0.55);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 229, 255, 0.8);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

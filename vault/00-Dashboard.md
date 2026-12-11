@@ -53,6 +53,7 @@ status: complete
 - [[2026-12-12-Phase-15-React-Bits-CursorGrid-Background]] — React Bits WebGL2 `<CursorGrid />` mounted as theme-aware fixed background across the website
 - [[2026-12-12-Phase-16-React-Bits-DotField-Background]] — Swapped background to React Bits WebGL2 `<DotField />` OKLab cursor lens (`#000000` → `#3b82f6`)
 - [[2026-12-12-Phase-17-Black-and-Yamaha-Blue-Theme]] — Paired Dark/Light `<DotField />` and editorial UI micro-accents with Black & Yamaha Racing Blue
+- [[2026-12-12-Phase-18-React-Bits-StaggeredMenu]] — Integrated GSAP `<StaggeredMenu />` with Yamaha Racing Blue staggered curtains, `SRM MOTORS` brand & wave Theme Switch
 
 > [!tip] How to Use This Vault
 > Open `N:\Projects\srm_motors\vault` as a vault in **Obsidian**. Make sure the **Bases** core plugin is enabled (*Settings → Core plugins → Bases*) so [[Task-Tracker.base]] renders as an interactive Kanban board and table.

@@ -2,11 +2,11 @@
 
 :root,
 html.dark {
-  --bg-obsidian: #05070b;
-  --bg-surface: #070b12;
-  --bg-carbon: #0b0f17;
-  --bg-glass: rgba(13, 19, 31, 0.72);
-  --nav-bg: rgba(5, 7, 11, 0.78);
+  --bg-obsidian: #111214;
+  --bg-surface: #0c0d0f;
+  --bg-carbon: #16181c;
+  --bg-glass: rgba(24, 26, 31, 0.72);
+  --nav-bg: rgba(17, 18, 20, 0.72);
   --yamaha-blue: #0033ff;
   --yamaha-blue-glow: #1d4ed8;
   --telemetry-cyan: #00e5ff;
@@ -39,6 +39,7 @@ html.light {
 
 @theme inline {
   --font-display: "Syne", system-ui, sans-serif;
+  --font-condensed: "Oswald", system-ui, sans-serif;
   --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 }

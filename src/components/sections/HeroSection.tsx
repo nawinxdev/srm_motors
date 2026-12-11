@@ -7,6 +7,7 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, Gauge, Shield, Zap, ChevronDown } from "lucide-react";
 import { getHeroBikes, formatInr, type BikeModel } from "@/data/bikes";
+import { useBooking } from "@/components/modals/BookingContext";
 
 const ShowroomStage = dynamic(
   () => import("@/components/three/ShowroomStage"),
@@ -26,6 +27,7 @@ interface HeroSectionProps {
 }
 
 export default function HeroSection({ onBookTestRide }: HeroSectionProps) {
+  const { openTestRide } = useBooking();
   const heroBikes = getHeroBikes();
   const [bikeIndex, setBikeIndex] = useState(0);
   const [colorIndex, setColorIndex] = useState(0);
@@ -140,7 +142,11 @@ export default function HeroSection({ onBookTestRide }: HeroSectionProps) {
           <div className="mt-8 flex flex-wrap items-center gap-3.5">
             <button
               type="button"
-              onClick={() => onBookTestRide?.(activeBike, activeColor.name)}
+              onClick={() =>
+                onBookTestRide
+                  ? onBookTestRide(activeBike, activeColor.name)
+                  : openTestRide(activeBike, activeColor.name)
+              }
               className="inline-flex items-center gap-2 rounded-xl bg-[#0033FF] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_0_32px_rgba(0,51,255,0.5)] transition hover:bg-[#1D4ED8]"
             >
               Book Test Ride

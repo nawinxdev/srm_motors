@@ -3,7 +3,7 @@ title: T10 — Performance Audit & Responsive Polish
 tags:
   - task
   - srm-motors
-status: Backlog
+status: Done
 milestone: M5 - Conversion & Polish
 priority: 3
 area: QA

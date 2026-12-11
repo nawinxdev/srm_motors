@@ -8,12 +8,14 @@ import {
   type BikeModel,
 } from "@/data/bikes";
 import BikeCard from "@/components/bike/BikeCard";
+import { useBooking } from "@/components/modals/BookingContext";
 
 interface LineupSectionProps {
   onBookTestRide?: (bike: BikeModel, colorName: string) => void;
 }
 
 export default function LineupSection({ onBookTestRide }: LineupSectionProps) {
+  const { openTestRide } = useBooking();
   const [selectedCategory, setSelectedCategory] = useState<
     "All" | BikeCategory
   >("All");
@@ -65,7 +67,7 @@ export default function LineupSection({ onBookTestRide }: LineupSectionProps) {
             <BikeCard
               key={bike.slug}
               bike={bike}
-              onBookTestRide={onBookTestRide}
+              onBookTestRide={onBookTestRide ?? openTestRide}
             />
           ))}
         </div>

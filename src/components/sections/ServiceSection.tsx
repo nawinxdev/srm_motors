@@ -1,6 +1,7 @@
 "use client";
 
 import { CheckCircle2, Clock, Wrench, Sparkles } from "lucide-react";
+import { useBooking } from "@/components/modals/BookingContext";
 
 interface ServiceSectionProps {
   onBookService?: (packageName?: string) => void;
@@ -47,6 +48,8 @@ const PACKAGES = [
 ];
 
 export default function ServiceSection({ onBookService }: ServiceSectionProps) {
+  const { openService } = useBooking();
+  const triggerService = onBookService ?? openService;
   return (
     <section
       id="service"
@@ -65,7 +68,7 @@ export default function ServiceSection({ onBookService }: ServiceSectionProps) {
           </div>
           <button
             type="button"
-            onClick={() => onBookService?.()}
+            onClick={() => triggerService()}
             className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#0033FF] px-6 py-3 text-sm font-semibold text-white shadow-[0_0_24px_rgba(0,51,255,0.45)] transition hover:bg-[#1D4ED8]"
           >
             <Wrench className="h-4 w-4" />
@@ -117,7 +120,7 @@ export default function ServiceSection({ onBookService }: ServiceSectionProps) {
 
                 <button
                   type="button"
-                  onClick={() => onBookService?.(pkg.name)}
+                  onClick={() => triggerService(pkg.name)}
                   className={`mt-8 w-full rounded-xl py-3 text-sm font-semibold transition ${
                     pkg.featured
                       ? "bg-[#0033FF] text-white hover:bg-[#1D4ED8]"

@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Menu, X, CalendarCheck, Wrench } from "lucide-react";
 import { SHOWROOM } from "@/config/showroom";
+import { useBooking } from "@/components/modals/BookingContext";
 
 interface NavbarProps {
   onBookTestRide?: () => void;
@@ -20,6 +21,9 @@ const NAV_LINKS = [
 
 export default function Navbar({ onBookTestRide, onBookService }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const { openTestRide, openService } = useBooking();
+  const handleTestRide = () => (onBookTestRide ? onBookTestRide() : openTestRide());
+  const handleService = () => (onBookService ? onBookService() : openService());
 
   return (
     <header className="fixed top-0 right-0 left-0 z-50 border-b border-white/10 bg-[#05070B]/75 backdrop-blur-xl">
@@ -56,7 +60,7 @@ export default function Navbar({ onBookTestRide, onBookService }: NavbarProps) {
         <div className="hidden items-center gap-3 md:flex">
           <button
             type="button"
-            onClick={onBookService}
+            onClick={handleService}
             className="inline-flex items-center gap-1.5 rounded-lg border border-white/15 bg-white/5 px-3.5 py-2 text-xs font-semibold text-slate-200 transition hover:border-[#00E5FF]/50 hover:text-white"
           >
             <Wrench className="h-3.5 w-3.5 text-[#00E5FF]" />
@@ -64,7 +68,7 @@ export default function Navbar({ onBookTestRide, onBookService }: NavbarProps) {
           </button>
           <button
             type="button"
-            onClick={onBookTestRide}
+            onClick={handleTestRide}
             className="inline-flex items-center gap-1.5 rounded-lg bg-[#0033FF] px-4 py-2 text-xs font-semibold text-white shadow-[0_0_24px_rgba(0,51,255,0.45)] transition hover:bg-[#1D4ED8]"
           >
             <CalendarCheck className="h-3.5 w-3.5" />
@@ -102,7 +106,7 @@ export default function Navbar({ onBookTestRide, onBookService }: NavbarProps) {
                 type="button"
                 onClick={() => {
                   setMobileOpen(false);
-                  onBookService?.();
+                  handleService();
                 }}
                 className="rounded-lg border border-white/15 bg-white/5 py-2.5 text-xs font-semibold text-white"
               >
@@ -112,7 +116,7 @@ export default function Navbar({ onBookTestRide, onBookService }: NavbarProps) {
                 type="button"
                 onClick={() => {
                   setMobileOpen(false);
-                  onBookTestRide?.();
+                  handleTestRide();
                 }}
                 className="rounded-lg bg-[#0033FF] py-2.5 text-xs font-semibold text-white"
               >

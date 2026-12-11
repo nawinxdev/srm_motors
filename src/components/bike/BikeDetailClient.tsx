@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft, CalendarCheck, CheckCircle2, Gauge } from "lucide-react";
 import { formatInr, type BikeModel } from "@/data/bikes";
 import BikeStageImage from "@/components/bike/BikeStageImage";
+import { useBooking } from "@/components/modals/BookingContext";
 
 interface BikeDetailClientProps {
   bike: BikeModel;
@@ -15,6 +16,7 @@ export default function BikeDetailClient({
   bike,
   onBookTestRide,
 }: BikeDetailClientProps) {
+  const { openTestRide } = useBooking();
   const [colorIdx, setColorIdx] = useState(0);
   const activeColor = bike.colors[colorIdx] ?? bike.colors[0];
 
@@ -101,7 +103,11 @@ export default function BikeDetailClient({
           <div className="mt-8 flex flex-wrap gap-3">
             <button
               type="button"
-              onClick={() => onBookTestRide?.(bike, activeColor.name)}
+              onClick={() =>
+                onBookTestRide
+                  ? onBookTestRide(bike, activeColor.name)
+                  : openTestRide(bike, activeColor.name)
+              }
               className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#0033FF] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_0_28px_rgba(0,51,255,0.45)] transition hover:bg-[#1D4ED8]"
             >
               <CalendarCheck className="h-4 w-4" />

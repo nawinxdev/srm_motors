@@ -23,7 +23,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-surface)]/55 py-24 backdrop-blur-[2px] transition-colors duration-300"
+      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-surface)] py-24 transition-colors duration-300"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:items-center">

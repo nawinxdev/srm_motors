@@ -85,7 +85,7 @@ export default function TelemetrySection() {
     <section
       id="telemetry"
       ref={sectionRef}
-      className="relative overflow-hidden border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)]/45 py-24 backdrop-blur-[2px] transition-colors duration-300"
+      className="relative overflow-hidden border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)] py-24 transition-colors duration-300"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="max-w-2xl">

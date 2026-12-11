@@ -6,7 +6,7 @@ export default function Footer() {
   return (
     <footer
       id="contact"
-      className="border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)]/75 py-16 text-[var(--text-secondary)] backdrop-blur-md transition-colors duration-300"
+      className="border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)] py-16 text-[var(--text-secondary)] transition-colors duration-300"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-12">

@@ -51,7 +51,7 @@ export default function ServiceSection({ onBookService }: ServiceSectionProps) {
   return (
     <section
       id="service"
-      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)]/45 py-24 backdrop-blur-[2px] transition-colors duration-300"
+      className="relative border-t border-[var(--border-hud)] bg-[var(--bg-obsidian)] py-24 transition-colors duration-300"
     >
       <div className="mx-auto max-w-7xl px-6 sm:px-10 lg:px-16">
         <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">

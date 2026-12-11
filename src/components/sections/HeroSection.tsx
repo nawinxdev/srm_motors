@@ -1,11 +1,11 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown } from "lucide-react";
+import { ChevronDown, Play, SkipForward } from "lucide-react";
 import { getHeroBikes } from "@/data/bikes";
 import { useTheme } from "@/components/layout/ThemeContext";
 
@@ -32,8 +32,10 @@ export default function HeroSection() {
     heroBikes[0].colors.findIndex((c) => c.name.toLowerCase().includes("white"))
   );
 
+  const [showIntro, setShowIntro] = useState(true);
   const [bikeIndex, setBikeIndex] = useState(0);
   const [colorIndex, setColorIndex] = useState(whiteIdx);
+  const videoRef = useRef<HTMLVideoElement>(null);
 
   const activeBike = heroBikes[bikeIndex] ?? heroBikes[0];
   const activeColor = activeBike.colors[colorIndex] ?? activeBike.colors[0];
@@ -43,11 +45,69 @@ export default function HeroSection() {
     setColorIndex(idx === 0 ? whiteIdx : 0);
   };
 
+  const handleReplayIntro = () => {
+    setShowIntro(true);
+    requestAnimationFrame(() => {
+      if (videoRef.current) {
+        videoRef.current.currentTime = 0;
+        videoRef.current.play().catch(() => {});
+      }
+    });
+  };
+
   return (
     <section
       id="hero"
       className="relative flex min-h-screen flex-col items-center justify-between overflow-hidden bg-[var(--bg-obsidian)] px-4 pt-24 pb-8 transition-colors duration-300 sm:px-6 lg:px-8"
     >
+      {/* Fullscreen Cinematic Intro Video (fades seamlessly from black tunnel into the 3D Showroom) */}
+      <AnimatePresence>
+        {showIntro && (
+          <motion.div
+            initial={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
+            className="absolute inset-0 z-30 flex items-center justify-center bg-black"
+          >
+            <video
+              ref={videoRef}
+              src="/videos/r2-hero-intro.mp4"
+              autoPlay
+              muted
+              playsInline
+              onEnded={() => setShowIntro(false)}
+              onError={() => setShowIntro(false)}
+              className="h-full w-full object-cover"
+            />
+
+            {/* Opening Tagline Overlay */}
+            <motion.div
+              initial={{ opacity: 0, y: 12 }}
+              animate={{ opacity: [0, 1, 1, 0], y: [12, 0, 0, -8] }}
+              transition={{ duration: 2.6, times: [0, 0.2, 0.75, 1] }}
+              className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center px-6 text-center"
+            >
+              <span className="font-mono text-xs tracking-[0.42em] text-[#00E5FF]">
+                YAMAHA YZF-R2
+              </span>
+              <p className="mt-2 font-display text-3xl font-extrabold tracking-tight text-white drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)] sm:text-5xl">
+                REVS YOUR HEART
+              </p>
+            </motion.div>
+
+            {/* Minimal Skip Button */}
+            <button
+              type="button"
+              onClick={() => setShowIntro(false)}
+              className="absolute right-6 bottom-6 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/55 px-4 py-2 font-mono text-xs text-white/85 backdrop-blur-md transition hover:border-[#00E5FF] hover:text-white"
+            >
+              Skip
+              <SkipForward className="h-3.5 w-3.5" />
+            </button>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
       {/* Live Blender-sculpted 3D Showroom Stage (.glb) */}
       <ShowroomStage accentHex={activeColor.hex} theme={theme} />
 
@@ -118,7 +178,7 @@ export default function HeroSection() {
         </div>
       </div>
 
-      {/* Bottom Minimal Color Swatches & Scroll Cue */}
+      {/* Bottom Minimal Color Swatches, Replay & Scroll Cue */}
       <div className="relative z-10 flex flex-col items-center gap-4">
         <div className="glass-hud flex items-center gap-3.5 rounded-full px-5 py-2.5">
           <div className="flex items-center gap-2.5">
@@ -152,6 +212,17 @@ export default function HeroSection() {
           >
             Specs
           </Link>
+          <span className="h-4 w-px bg-[var(--border-hud)]" />
+          <button
+            type="button"
+            onClick={handleReplayIntro}
+            title="Replay intro video"
+            aria-label="Replay intro video"
+            className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--text-secondary)] transition hover:text-[#00E5FF]"
+          >
+            <Play className="h-3.5 w-3.5" />
+            <span className="hidden sm:inline">Intro</span>
+          </button>
         </div>
 
         <a

@@ -48,6 +48,7 @@ status: complete
 - [[2026-12-12-Phase-9-Real-R2-Hero-Video]] — Attached & web-optimized user's 4K `r2_video.mp4` (28.12 MB → 2.96 MB + poster) with pure playback & Unmute/Skip/Replay controls
 - [[2026-12-12-Phase-10-Editorial-Reference-Hero]] — Matched editorial Dribbble reference layout (`PASSION FOR RIDING, PERFECTED`), pill theme switch + compact Menu, zero video/price
 - [[2026-12-12-Phase-11-Unified-Editorial-Monochrome]] — Clickable Hero bike → monochrome Blender 3D Podium, unified editorial monochrome theme across all sections
+- [[2026-12-12-Phase-12-Podium-360-and-Exploded-Parts]] — Dual-mode 360° Podium: slow Guided Parts Tour on photo + 1-click 3D Explode View (`yamaha-r2-parts.glb`)
 
 > [!tip] How to Use This Vault
 > Open `N:\Projects\srm_motors\vault` as a vault in **Obsidian**. Make sure the **Bases** core plugin is enabled (*Settings → Core plugins → Bases*) so [[Task-Tracker.base]] renders as an interactive Kanban board and table.

@@ -8,10 +8,9 @@ import BikeStageImage from "./BikeStageImage";
 
 interface BikeCardProps {
   bike: BikeModel;
-  onBookTestRide?: (bike: BikeModel, colorName: string) => void;
 }
 
-export default function BikeCard({ bike, onBookTestRide }: BikeCardProps) {
+export default function BikeCard({ bike }: BikeCardProps) {
   const [colorIdx, setColorIdx] = useState(0);
   const activeColor = bike.colors[colorIdx] ?? bike.colors[0];
 
@@ -72,22 +71,15 @@ export default function BikeCard({ bike, onBookTestRide }: BikeCardProps) {
         </div>
       </div>
 
-      {/* Actions */}
-      <div className="mt-5 grid grid-cols-2 gap-2.5">
+      {/* Action */}
+      <div className="mt-5">
         <Link
           href={`/bikes/${bike.slug}`}
-          className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/5 py-2.5 text-xs font-semibold text-white transition hover:border-[#00E5FF]/50 hover:bg-white/10"
+          className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl border border-white/15 bg-white/5 py-2.5 text-xs font-semibold text-white transition hover:border-[#00E5FF]/50 hover:bg-white/10"
         >
           View Specs
           <ArrowUpRight className="h-3.5 w-3.5" />
         </Link>
-        <button
-          type="button"
-          onClick={() => onBookTestRide?.(bike, activeColor.name)}
-          className="rounded-xl bg-[#0033FF] py-2.5 text-xs font-semibold text-white transition hover:bg-[#1D4ED8]"
-        >
-          Test Ride
-        </button>
       </div>
     </article>
   );

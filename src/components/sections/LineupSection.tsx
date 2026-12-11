@@ -1,21 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import {
-  BIKES,
-  BIKE_CATEGORIES,
-  type BikeCategory,
-  type BikeModel,
-} from "@/data/bikes";
+import { BIKES, BIKE_CATEGORIES, type BikeCategory } from "@/data/bikes";
 import BikeCard from "@/components/bike/BikeCard";
-import { useBooking } from "@/components/modals/BookingContext";
 
-interface LineupSectionProps {
-  onBookTestRide?: (bike: BikeModel, colorName: string) => void;
-}
-
-export default function LineupSection({ onBookTestRide }: LineupSectionProps) {
-  const { openTestRide } = useBooking();
+export default function LineupSection() {
   const [selectedCategory, setSelectedCategory] = useState<
     "All" | BikeCategory
   >("All");
@@ -34,12 +23,11 @@ export default function LineupSection({ onBookTestRide }: LineupSectionProps) {
               The Yamaha showroom lineup
             </h2>
             <p className="mt-3 text-base text-slate-400">
-              Switch colors live, inspect technical telemetry, and book a test
-              ride straight from the floor.
+              Switch colors live and inspect full technical telemetry for every
+              model on the showroom floor.
             </p>
           </div>
 
-          {/* Category Filter Pills */}
           <div className="flex flex-wrap gap-2">
             {BIKE_CATEGORIES.map((category) => {
               const active = selectedCategory === category;
@@ -61,14 +49,9 @@ export default function LineupSection({ onBookTestRide }: LineupSectionProps) {
           </div>
         </div>
 
-        {/* Cards Grid */}
         <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((bike) => (
-            <BikeCard
-              key={bike.slug}
-              bike={bike}
-              onBookTestRide={onBookTestRide ?? openTestRide}
-            />
+            <BikeCard key={bike.slug} bike={bike} />
           ))}
         </div>
       </div>

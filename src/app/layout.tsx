@@ -3,7 +3,6 @@ import { SHOWROOM } from "@/config/showroom";
 import SmoothScroll from "@/components/layout/SmoothScroll";
 import { BookingProvider } from "@/components/modals/BookingContext";
 import { ThemeProvider } from "@/components/layout/ThemeContext";
-import SiteDotField from "@/components/background/SiteDotField";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -35,12 +34,9 @@ export default function RootLayout({
       </head>
       <body className="min-h-screen bg-[var(--bg-obsidian)] text-[var(--text-primary)] antialiased selection:bg-[#0033FF] selection:text-white">
         <ThemeProvider>
-          <SiteDotField />
-          <div className="relative z-10">
-            <BookingProvider>
-              <SmoothScroll>{children}</SmoothScroll>
-            </BookingProvider>
-          </div>
+          <BookingProvider>
+            <SmoothScroll>{children}</SmoothScroll>
+          </BookingProvider>
         </ThemeProvider>
       </body>
     </html>

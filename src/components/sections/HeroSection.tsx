@@ -80,7 +80,7 @@ export default function HeroSection() {
             initial={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-            className="absolute inset-0 z-30 flex items-center justify-center bg-black"
+            className="fixed inset-0 z-40 flex items-center justify-center bg-black"
           >
             <video
               ref={videoRef}
@@ -92,7 +92,7 @@ export default function HeroSection() {
               preload="auto"
               onEnded={() => setShowIntro(false)}
               onError={() => setShowIntro(false)}
-              className="h-full w-full object-cover"
+              className="h-full w-full object-contain"
             />
 
             {/* Sleek Bottom-Right Controls: Unmute Sound + Skip */}

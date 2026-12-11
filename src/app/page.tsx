@@ -9,7 +9,7 @@ import EmiCalculatorSection from "@/components/sections/EmiCalculatorSection";
 
 export default function HomePage() {
   return (
-    <div className="min-h-screen bg-[var(--bg-obsidian)]">
+    <div className="min-h-screen bg-transparent">
       <Navbar />
       <main>
         <HeroSection />

@@ -45,3 +45,6 @@ next-env.d.ts
 # obsidian workspace state
 vault/.obsidian/workspace.json
 vault/.obsidian/workspace-mobile.json
+
+# raw high-bitrate video masters (optimized web copy lives in public/videos/)
+/hero_section_video/

@@ -5,7 +5,7 @@ import dynamic from "next/dynamic";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
-import { ChevronDown, Play, SkipForward } from "lucide-react";
+import { ChevronDown, Play, SkipForward, Volume2, VolumeX } from "lucide-react";
 import { getHeroBikes } from "@/data/bikes";
 import { useTheme } from "@/components/layout/ThemeContext";
 
@@ -33,6 +33,7 @@ export default function HeroSection() {
   );
 
   const [showIntro, setShowIntro] = useState(true);
+  const [muted, setMuted] = useState(true);
   const [bikeIndex, setBikeIndex] = useState(0);
   const [colorIndex, setColorIndex] = useState(whiteIdx);
   const videoRef = useRef<HTMLVideoElement>(null);
@@ -45,11 +46,23 @@ export default function HeroSection() {
     setColorIndex(idx === 0 ? whiteIdx : 0);
   };
 
+  const handleToggleMute = () => {
+    const nextMuted = !muted;
+    setMuted(nextMuted);
+    if (videoRef.current) {
+      videoRef.current.muted = nextMuted;
+      if (!nextMuted && videoRef.current.paused) {
+        videoRef.current.play().catch(() => {});
+      }
+    }
+  };
+
   const handleReplayIntro = () => {
     setShowIntro(true);
     requestAnimationFrame(() => {
       if (videoRef.current) {
         videoRef.current.currentTime = 0;
+        videoRef.current.muted = muted;
         videoRef.current.play().catch(() => {});
       }
     });
@@ -60,7 +73,7 @@ export default function HeroSection() {
       id="hero"
       className="relative flex min-h-screen flex-col items-center justify-between overflow-hidden bg-[var(--bg-obsidian)] px-4 pt-24 pb-8 transition-colors duration-300 sm:px-6 lg:px-8"
     >
-      {/* Fullscreen Cinematic Intro Video (fades seamlessly from black tunnel into the 3D Showroom) */}
+      {/* Fullscreen Pure Cinematic Video Intro -> Seamless Crossfade into 3D Showroom */}
       <AnimatePresence>
         {showIntro && (
           <motion.div
@@ -72,38 +85,46 @@ export default function HeroSection() {
             <video
               ref={videoRef}
               src="/videos/r2-hero-intro.mp4"
+              poster="/videos/r2-hero-poster.jpg"
               autoPlay
-              muted
+              muted={muted}
               playsInline
+              preload="auto"
               onEnded={() => setShowIntro(false)}
               onError={() => setShowIntro(false)}
               className="h-full w-full object-cover"
             />
 
-            {/* Opening Tagline Overlay */}
-            <motion.div
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: [0, 1, 1, 0], y: [12, 0, 0, -8] }}
-              transition={{ duration: 2.6, times: [0, 0.2, 0.75, 1] }}
-              className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center px-6 text-center"
-            >
-              <span className="font-mono text-xs tracking-[0.42em] text-[#00E5FF]">
-                YAMAHA YZF-R2
-              </span>
-              <p className="mt-2 font-display text-3xl font-extrabold tracking-tight text-white drop-shadow-[0_6px_28px_rgba(0,0,0,0.85)] sm:text-5xl">
-                REVS YOUR HEART
-              </p>
-            </motion.div>
+            {/* Sleek Bottom-Right Controls: Unmute Sound + Skip */}
+            <div className="absolute right-6 bottom-6 flex items-center gap-2.5">
+              <button
+                type="button"
+                onClick={handleToggleMute}
+                aria-label={muted ? "Unmute sound" : "Mute sound"}
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/25 bg-black/60 px-4 py-2 font-mono text-xs text-white backdrop-blur-md transition hover:border-[#00E5FF]"
+              >
+                {muted ? (
+                  <>
+                    <VolumeX className="h-3.5 w-3.5 text-[#00E5FF]" />
+                    Unmute Sound
+                  </>
+                ) : (
+                  <>
+                    <Volume2 className="h-3.5 w-3.5 text-[#00E5FF]" />
+                    Sound On
+                  </>
+                )}
+              </button>
 
-            {/* Minimal Skip Button */}
-            <button
-              type="button"
-              onClick={() => setShowIntro(false)}
-              className="absolute right-6 bottom-6 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/55 px-4 py-2 font-mono text-xs text-white/85 backdrop-blur-md transition hover:border-[#00E5FF] hover:text-white"
-            >
-              Skip
-              <SkipForward className="h-3.5 w-3.5" />
-            </button>
+              <button
+                type="button"
+                onClick={() => setShowIntro(false)}
+                className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/55 px-4 py-2 font-mono text-xs text-white/85 backdrop-blur-md transition hover:border-[#00E5FF] hover:text-white"
+              >
+                Skip
+                <SkipForward className="h-3.5 w-3.5" />
+              </button>
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
@@ -221,7 +242,7 @@ export default function HeroSection() {
             className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--text-secondary)] transition hover:text-[#00E5FF]"
           >
             <Play className="h-3.5 w-3.5" />
-            <span className="hidden sm:inline">Intro</span>
+            <span className="hidden sm:inline">Replay</span>
           </button>
         </div>
 

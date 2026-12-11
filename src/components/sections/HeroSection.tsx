@@ -36,7 +36,7 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-[var(--bg-obsidian)] px-6 pt-24 pb-10 transition-colors duration-300 sm:px-10 lg:px-16"
+      className="relative flex min-h-screen flex-col justify-between overflow-hidden bg-transparent px-6 pt-24 pb-10 transition-colors duration-300 sm:px-10 lg:px-16"
     >
       {/* Subtle Matte Studio Radial Sheen */}
       <div

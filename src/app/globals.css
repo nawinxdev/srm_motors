@@ -2,18 +2,20 @@
 
 :root,
 html.dark {
-  --bg-obsidian: #111214;
-  --bg-surface: #0c0d0f;
-  --bg-carbon: #16181c;
-  --bg-glass: rgba(24, 26, 31, 0.72);
-  --nav-bg: rgba(17, 18, 20, 0.78);
+  --bg-obsidian: #0c0d10;
+  --bg-surface: #0a0b0e;
+  --bg-carbon: #14161c;
+  --bg-glass: rgba(18, 20, 26, 0.74);
+  --nav-bg: rgba(12, 13, 16, 0.78);
+  --yamaha-blue: #2563eb;
+  --yamaha-glow: #60a5fa;
   --accent-primary: #f4f7fc;
   --accent-muted: #a1a1aa;
   --text-primary: #f4f7fc;
   --text-secondary: #a1a1aa;
   --text-muted: #71717a;
   --border-hud: rgba(255, 255, 255, 0.11);
-  --border-active: rgba(255, 255, 255, 0.35);
+  --border-active: rgba(96, 165, 250, 0.48);
 }
 
 html.light {
@@ -22,13 +24,15 @@ html.light {
   --bg-carbon: #ffffff;
   --bg-glass: rgba(255, 255, 255, 0.84);
   --nav-bg: rgba(245, 247, 250, 0.84);
+  --yamaha-blue: #0033ff;
+  --yamaha-glow: #0033ff;
   --accent-primary: #111214;
   --accent-muted: #52525b;
   --text-primary: #111214;
   --text-secondary: #52525b;
   --text-muted: #71717a;
   --border-hud: rgba(17, 18, 20, 0.12);
-  --border-active: rgba(17, 18, 20, 0.35);
+  --border-active: rgba(0, 51, 255, 0.45);
 }
 
 @theme inline {
@@ -107,10 +111,10 @@ body {
 .btn-editorial:hover {
   background: linear-gradient(
     to bottom,
-    rgba(255, 255, 255, 0.34),
-    rgba(255, 255, 255, 0.16)
+    rgba(37, 99, 235, 0.45),
+    rgba(0, 51, 255, 0.25)
   );
-  border-color: rgba(255, 255, 255, 0.42);
+  border-color: rgba(96, 165, 250, 0.65);
 }
 
 html.light .btn-editorial {
@@ -119,8 +123,8 @@ html.light .btn-editorial {
   border-color: #111214;
 }
 html.light .btn-editorial:hover {
-  background: #27272a;
-  border-color: #27272a;
+  background: #0033ff;
+  border-color: #0033ff;
 }
 
 ::-webkit-scrollbar {
@@ -130,11 +134,11 @@ html.light .btn-editorial:hover {
   background: var(--bg-obsidian);
 }
 ::-webkit-scrollbar-thumb {
-  background: rgba(161, 161, 170, 0.4);
+  background: rgba(37, 99, 235, 0.55);
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: rgba(244, 247, 252, 0.65);
+  background: rgba(96, 165, 250, 0.85);
 }
 
 @media (prefers-reduced-motion: reduce) {

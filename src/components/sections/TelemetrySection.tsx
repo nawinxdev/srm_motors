@@ -135,7 +135,7 @@ export default function TelemetrySection() {
                   </div>
                   <div className="mt-1.5 h-1 w-full overflow-hidden rounded-full bg-[var(--border-hud)]">
                     <div
-                      className="telemetry-bar-fill h-full rounded-full bg-[var(--text-primary)]"
+                      className="telemetry-bar-fill h-full rounded-full bg-gradient-to-r from-[#0033FF] to-[#60A5FA]"
                       style={{ width: `${item.score}%` }}
                     />
                   </div>

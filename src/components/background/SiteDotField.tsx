@@ -13,14 +13,16 @@ export default function SiteDotField() {
       className="pointer-events-none fixed inset-0 z-0 h-screen w-screen"
     >
       <DotField
-        gradientFrom={isLight ? "#18181b" : "#000000"}
-        gradientTo={isLight ? "#3b82f6" : "#3b82f6"}
+        gradientFrom={isLight ? "#111827" : "#1e3a8a"}
+        gradientTo={isLight ? "#0033ff" : "#2563eb"}
         dotRadius={1.5}
         dotSpacing={14}
         cursorRadius={240}
         bulgeStrength={0.6}
         glowRadius={160}
-        glowColor={isLight ? "#18181b" : "#000000"}
+        glowColor={isLight ? "#0033ff" : "#60a5fa"}
+        glowIntensity={0.85}
+        baseOpacity={isLight ? 0.5 : 0.55}
         lightMode={isLight}
       />
     </div>

@@ -22,10 +22,10 @@ function EditorialBlenderPodium({ theme }: { theme: "dark" | "light" }) {
 
       const name = (child.name || "").toLowerCase();
       if (name.includes("neon") || name.includes("led")) {
-        mat.color.set(isLight ? "#475569" : "#E4E4E7");
-        mat.emissive.set(isLight ? "#64748B" : "#D4D4D8");
-        mat.emissiveIntensity = isLight ? 0.85 : 1.45;
-        mat.roughness = 0.25;
+        mat.color.set(isLight ? "#0033FF" : "#60A5FA");
+        mat.emissive.set(isLight ? "#0033FF" : "#2563EB");
+        mat.emissiveIntensity = isLight ? 1.1 : 2.1;
+        mat.roughness = 0.22;
       } else if (name.includes("podium")) {
         mat.color.set(isLight ? "#E2E8F0" : "#181A1F");
         mat.metalness = isLight ? 0.35 : 0.82;

@@ -189,7 +189,7 @@ export default function BikeDetailClient({ bike }: BikeDetailClientProps) {
                   </div>
                   <div className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-[var(--border-hud)]">
                     <div
-                      className="h-full rounded-full bg-[var(--text-primary)]"
+                      className="h-full rounded-full bg-gradient-to-r from-[#0033FF] to-[#60A5FA]"
                       style={{ width: `${row.value}%` }}
                     />
                   </div>

@@ -44,7 +44,7 @@ export default function LineupSection() {
                   onClick={() => setSelectedCategory(category)}
                   className={`rounded-full px-4 py-2 text-xs font-semibold transition ${
                     active
-                      ? "bg-[var(--text-primary)] text-[var(--bg-obsidian)]"
+                      ? "bg-[var(--yamaha-blue)] text-white shadow-[0_0_18px_rgba(37,99,235,0.4)]"
                       : "border border-[var(--border-hud)] bg-[var(--bg-glass)] text-[var(--text-secondary)] hover:border-[var(--border-active)] hover:text-[var(--text-primary)]"
                   }`}
                 >

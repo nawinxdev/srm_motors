@@ -23,6 +23,7 @@ All 5 project skills are installed locally under `.agents/skills/` and pinned in
 | **ponytail** | `DietrichGebert/ponytail` | `.agents/skills/ponytail/SKILL.md` | Lazy senior dev discipline — smallest complete diff, zero unnecessary abstractions or bloat |
 | **frontend-design** | `anthropics/skills` | `.agents/skills/frontend-design/SKILL.md` | Distinctive, non-templated visual direction, intentional typography, restrained motion, and crisp copywriting |
 | **ui-ux-pro-max** | `nextlevelbuilder/ui-ux-pro-max-skill` | `.agents/skills/ui-ux-pro-max/SKILL.md` | Searchable local UI/UX intelligence (`scripts/search.py`) with styles, palettes, font pairings, GSAP presets, Next.js & Three.js stack rules |
+| **ego-browser** | `citrolabs/ego-lite` | `.agents/skills/ego-browser/SKILL.md` | Ego Lite browser automation skill (installed via `citrolabs/ego-lite@ego-browser`) |
 
 ## Pinned Commits (`skills-lock.json`)
 

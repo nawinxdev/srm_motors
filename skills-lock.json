@@ -21,6 +21,13 @@
       "source": "belt-sh/cli",
       "sourceType": "github"
     },
+    "ego-browser": {
+      "commit": "aa6659cf86bb3e0e16625baa1d5785bbad0e38f5",
+      "computedHash": "4d293e4fdc8418585cb788e40adc6d12f646f7cb1c4ea0c97a373fbd24c88eca",
+      "skillPath": "skills/ego-browser/SKILL.md",
+      "source": "citrolabs/ego-lite",
+      "sourceType": "github"
+    },
     "frontend-design": {
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",

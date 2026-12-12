@@ -1,7 +1,20 @@
-import { randomInt } from "node:crypto";
-import { NextResponse } from "next/server";
 import { z } from "zod";
-import { getMailConfig, isMailConfigured } from "@/config/mail";
+
+interface BookingEnv {
+  MAIL_PROVIDER?: string;
+  MAIL_FROM?: string;
+  MAIL_TO_SALES?: string;
+  MAIL_TO_SERVICE?: string;
+  RESEND_API_KEY?: string;
+}
+
+interface PagesFunctionContext {
+  request: Request;
+  env: BookingEnv;
+}
+
+const DEFAULT_SALES_EMAIL = "sales@srmmotors.example";
+const DEFAULT_SERVICE_EMAIL = "service@srmmotors.example";
 
 const bookingSchema = z.object({
   type: z.enum(["test-ride", "service"]),
@@ -14,29 +27,46 @@ const bookingSchema = z.object({
   notes: z.string().trim().max(500).optional(),
 });
 
-export async function POST(request: Request) {
+function generateFourDigitCode(): number {
+  const buf = new Uint32Array(1);
+  crypto.getRandomValues(buf);
+  return 1000 + (buf[0] % 9000);
+}
+
+function jsonResponse(body: unknown, status = 200): Response {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8" },
+  });
+}
+
+export async function onRequestPost(context: PagesFunctionContext): Promise<Response> {
   try {
-    const json = await request.json();
+    const json = await context.request.json();
     const parsed = bookingSchema.safeParse(json);
 
     if (!parsed.success) {
-      return NextResponse.json(
+      return jsonResponse(
         {
           ok: false,
           error: parsed.error.issues[0]?.message || "Invalid booking details",
         },
-        { status: 400 }
+        400
       );
     }
 
     const data = parsed.data;
     const prefix = data.type === "test-ride" ? "SRM-TR" : "SRM-SV";
-    const referenceId = `${prefix}-${randomInt(1000, 10000)}`;
+    const referenceId = `${prefix}-${generateFourDigitCode()}`;
 
-    const mailCfg = getMailConfig();
-    const recipientEmail =
-      data.type === "test-ride" ? mailCfg.toSales : mailCfg.toService;
+    const env = context.env || {};
+    const provider = (env.MAIL_PROVIDER || "none").toLowerCase();
+    const from = env.MAIL_FROM || `SRM Motors Yamaha <${DEFAULT_SALES_EMAIL}>`;
+    const toSales = env.MAIL_TO_SALES || DEFAULT_SALES_EMAIL;
+    const toService = env.MAIL_TO_SERVICE || DEFAULT_SERVICE_EMAIL;
+    const resendApiKey = env.RESEND_API_KEY || "";
 
+    const recipientEmail = data.type === "test-ride" ? toSales : toService;
     const safeBikeModel = data.bikeModel.replace(/[\r\n]+/g, " ");
     const subject =
       data.type === "test-ride"
@@ -61,16 +91,15 @@ export async function POST(request: Request) {
 
     let mailDelivered = false;
 
-    // Live email delivery when configured in .env.local (see .env.example)
-    if (isMailConfigured(mailCfg) && mailCfg.provider === "resend") {
+    if (provider === "resend" && resendApiKey) {
       const res = await fetch("https://api.resend.com/emails", {
         method: "POST",
         headers: {
-          Authorization: `Bearer ${mailCfg.resendApiKey}`,
+          Authorization: `Bearer ${resendApiKey}`,
           "Content-Type": "application/json",
         },
         body: JSON.stringify({
-          from: mailCfg.from,
+          from,
           to: [recipientEmail],
           reply_to: data.email,
           subject,
@@ -79,9 +108,8 @@ export async function POST(request: Request) {
       });
       mailDelivered = res.ok;
     }
-    // shortcut: SMTP transport requires adding `nodemailer` when MAIL_PROVIDER=smtp is enabled in .env.local.
 
-    return NextResponse.json({
+    return jsonResponse({
       ok: true,
       referenceId,
       mailDelivered,
@@ -90,9 +118,9 @@ export async function POST(request: Request) {
       textBody,
     });
   } catch {
-    return NextResponse.json(
+    return jsonResponse(
       { ok: false, error: "Unable to process booking request." },
-      { status: 500 }
+      500
     );
   }
 }
